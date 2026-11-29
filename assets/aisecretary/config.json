@@ -7,5 +7,6 @@
   "price_now": 2200000,
   "installment_months": 12,
   "pay_url": "https://www.latpeed.com/products/7JL2R/pay?theme=dark",
-  "kakao_url": "https://pf.kakao.com/_NxjnPxj/chat"
+  "kakao_url": "https://pf.kakao.com/_NxjnPxj/chat",
+  "event_prefix": "AiSecretary"
 }

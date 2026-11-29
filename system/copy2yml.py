@@ -177,6 +177,7 @@ def convert(md_text):
         tag, text = m.group(1), m.group(2)
         text = text.split(" ← ")[0].split("←")[0].strip()
         text = re.sub(r"^>\s*", "", text)     # 마크다운 인용 「>」 표시는 뗌
+        text = re.sub(r"^-\s+", "", text)     # 목록 글머리 「- 」는 틀이 그려서 뗌
         raw_text = text
         if MARK_RE.search(text):
             notes.append(f"L{i} {MARK_RE.search(text).group(1)}")
@@ -244,6 +245,35 @@ def main():
     for s in secs:
         s.pop("_from", None); s.pop("_role", None)
         f = s["fields"]
+        pat = s["pattern"]
+        for d in [f] + [x for v in f.values() if isinstance(v, list) for x in v if isinstance(x, dict)]:
+            if isinstance(d.get("before"), str):   # t-case 라벨: 틀이 [ ] 를 붙이니 카피의 [ ] 는 뗌
+                d["before"] = d["before"].strip().lstrip("[").rstrip("]")
+        if pat == "t-offer":                     # 「제목 / 설명」 한 줄 → title·desc
+            for it in f.get("items", []):
+                t = it.get("title")
+                if isinstance(t, str) and " / " in t and not it.get("desc"):
+                    it["title"], it["desc"] = [x.strip() for x in t.split(" / ", 1)]
+        if pat == "t-proof":                     # 슬라이드 그림은 캡션 이름으로 다시 짝지음(재료 지도)
+            for sl in f.get("slides", []):
+                pth, _ = resolve_asset(str(sl.get("cap", "")) + " " + str(sl.get("num", "")), ASSETS)
+                if pth:
+                    sl["img"] = pth
+                elif not sl.get("img"):
+                    sl.pop("img", None)
+        if pat == "t-info":                      # 마크다운 표 줄 → 「칸 · 굵은 칸」, 첫 줄은 소제목
+            for bl in f.get("blocks", []):
+                its = bl.get("items", [])
+                rows = [r for r in its if isinstance(r, str) and r.strip().startswith("|")]
+                if rows:
+                    cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in rows if not re.fullmatch(r"[\s|:-]+", r)]
+                    if cells and not bl.get("h"):
+                        bl["h"] = " · ".join(cells[0]); cells = cells[1:]
+                    bl["items"] = [c[0] + (" · <b>" + " · ".join(c[1:]) + "</b>" if len(c) > 1 else "") for c in cells]
+        if pat == "t-final" and f.get("cta") and not f.get("kakao") and re.search(r"문의|상담", str(f["cta"])):
+            f["kakao"] = f.pop("cta")            # 문의·상담 버튼은 결제가 아니라 카톡 상담으로
+        for k, v in (head.get("defaults", {}).get(pat, {}) or {}).items():
+            f.setdefault(k, v)                   # 상품 머리 파일 기본값(예: t-profile 사진)
         if s["pattern"] == "t-flip" and len(f.get("guess", [])) == 1 and not (f.get("ans") or f.get("word")):
             f["ans"] = f.pop("guess")[0]       # 오답 후보가 하나뿐이고 답 칸이 비면 그건 답
             print(f"  ↺ t-flip guess 한 개 → ans 로 옮김: {f['ans']}")

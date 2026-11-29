@@ -804,3 +804,6 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .t-pricebox .wh{margin:10px 0 0;font-size:14px;font-weight:700;color:var(--tp-ink)}
 .t-pricebox .fts:empty{display:none}
 .t-pricebox .fts .ft{margin:6px 0 0}
+/* v20 검수 반영: 제목 낱말 안 끊기, 카톡 버튼 하단 바 바로 위로 작게 */
+.tp-main,.t-hero .tp-main{word-break:keep-all}
+.tp-float{width:48px;height:48px;font-size:11px;bottom:calc(104px + env(safe-area-inset-bottom,0px))}
