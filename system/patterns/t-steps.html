@@ -1,0 +1,8 @@
+<!-- meta: bg=white pad=md id=steps -->
+<!-- 구획 템플릿 t-steps · 번호 단계(커리큘럼): 세로 선으로 잇고 번호 동그라미 + 얻는 것 굵게 + 하는 일 작게 + 시간 칩 (핏크닉 F8·F10) -->
+<div class="tp t-steps{{#edge}} edge-{{edge}}{{/edge}}{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-steps 번호 단계</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  {{#tag}}<span class="tp-tag">{{tag}}</span>{{/tag}}
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">{{{main}}}</h2>
+  <ol>{{#items}}<li><span class="k">{{n}}</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">{{title}}</h3><p data-slot="서브 1줄">{{sub}}{{#time}}<span class="t">{{time}}</span>{{/time}}</p></div></li>{{/items}}</ol>
+  {{#note}}<p class="tp-sub tp-c">{{note}}</p>{{/note}}
+</div></div>

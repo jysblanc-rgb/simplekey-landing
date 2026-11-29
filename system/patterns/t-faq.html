@@ -1,0 +1,6 @@
+<!-- meta: bg=warm pad=md id=faq -->
+<!-- 구획 템플릿 t-faq · 자주 묻는 질문: Q. 오렌지 + 질문 1줄, 눌러 열면 답 1~3줄 (세모 s04~05 고객 말투 질문, landing-builder ⑧) -->
+<div class="tp t-faq{{#edge}} edge-{{edge}}{{/edge}} tp-c"><span class="tp-type">t-faq 질문</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  <h2 class="tp-main" data-slot="메인 1줄">{{{main}}}</h2>
+  <div class="qs">{{#items}}<details><summary data-slot="질문 1줄">{{q}}</summary><p data-slot="답 1~3줄">{{{a}}}</p></details>{{/items}}</div>
+</div></div>

@@ -1,0 +1,6 @@
+<!-- meta: bg=warm pad=md id=lit -->
+<!-- 구획 템플릿 t-lit · 켜진 카드 하나: 단계 3칸 중 하나만 오렌지 테두리로 켜고 나머지는 흐리게, 사이에 ↓ (리얼코치 /18·/19 켜진 카드) -->
+<div class="tp t-lit{{#edge}} edge-{{edge}}{{/edge}} tp-c{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-lit 켜진 카드</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">{{{main}}}</h2>
+  <div class="lit" data-slot="카드 3장·각 1~2줄">{{#items}}<div class="c{{#lit}} on{{/lit}}"><small>{{tag}}</small><p>{{body}}</p></div>{{/items}}</div>
+</div></div>

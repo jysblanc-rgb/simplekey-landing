@@ -1,0 +1,7 @@
+<!-- meta: bg=dark pad=md id=numgrid -->
+<!-- 구획 템플릿 t-numgrid · 같은 틀 반복: 업종별 숫자 칸 2열. 칸마다 누구(작게) + 전→후 숫자(뒤 숫자만 오렌지) (핏크닉 F14·F16) -->
+<div class="tp t-numgrid{{#edge}} edge-{{edge}}{{/edge}} tp-c{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-numgrid 숫자 칸</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">{{{main}}}</h2>
+  <div class="g" data-slot="칸 4~6개·누구 1줄 + 숫자 1~2줄">{{#items}}<div><small>{{s}}</small><b>{{{b}}}</b></div>{{/items}}</div>
+  {{#fine}}<p class="tp-fine">{{fine}}</p>{{/fine}}
+</div></div>

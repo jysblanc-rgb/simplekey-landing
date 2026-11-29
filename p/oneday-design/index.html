@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-9219240308812173">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>디자인 견본 (가짜 카피) · 그룹 원데이</title>
+<meta name="description" content="그룹 원데이 상세페이지 디자인 견본(가짜 카피)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simplekey.kr/p/oneday-design/">
+<meta property="og:title" content="디자인 견본 (가짜 카피) · 그룹 원데이">
+<meta property="og:description" content="그룹 원데이 상세페이지 디자인 견본(가짜 카피)">
+<meta property="og:image" content="https://simplekey.kr/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://simplekey.kr/p/oneday-design/">
+<meta name="robots" content="noindex, nofollow">
+<!-- Meta Pixel (simplekey.kr · 647144813979261) — 시스템 보호 영역: 빌더가 존재를 기계 검증. 수동 삭제 금지 -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','647144813979261');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=647144813979261&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
+<!-- Google Tag Manager (GTM-WX8R8ZB) — 시스템 보호 영역: 빌더가 존재를 기계 검증. 수동 삭제 금지 -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WX8R8ZB');</script>
+<!-- End Google Tag Manager -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="/system/tokens.css">
+<link rel="stylesheet" href="/system/base.css">
+<link rel="stylesheet" href="/system/patterns.css">
+<link rel="stylesheet" href="/system/oneday.css">
+<link rel="stylesheet" href="/system/tpl.css">
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WX8R8ZB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<nav class="nav">
+  <a class="logo" href="/">SIMPLE KEY<span class="dot">.</span></a>
+  <a class="nav-cta" href="#apply" data-od-cta="nav">결제하기</a>
+</nav>
+
+<div class="od-layout">
+<main class="od-main">
+<section id="slotbar" class="sec bg-dark pad-md" data-pattern="t-slotbar">
+<!-- 구획 템플릿 t-slotbar · 견본 페이지 맨 위 띠(자리 표시 켜기/끄기). 실제 페이지에는 넣지 않는다 -->
+<div class="tp-slotbar"><span>디자인 견본 · 가짜 카피 · 점선 칸 = 메인/서브 자리</span><button type="button" onclick="document.body.classList.toggle('tpl-slots')">자리 표시 켜기/끄기</button></div>
+<script>document.body.classList.add('tpl-slots')</script>
+
+</section>
+
+<section id="top" class="sec bg-dark pad-md" data-pattern="t-hero">
+<!-- 구획 템플릿 t-hero · 첫 화면: 사람 사진 배경 + 꼬리표 1 + 메인 2줄 + 서브 1줄 + 버튼 1. 한 화면 안에 끝남 (리얼코치 P1: 메인 28px 2~4줄 26~35자, 서브 18px 1~2줄) -->
+<div class="tp t-hero"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·얼굴 폭 18% 안)"><span class="tp-type">t-hero 첫 화면</span>
+  <div class="tw">
+    <span class="tp-pill" data-slot="꼬리표 1줄·15자 안">꼬리표 자리 열두 자예요</span>
+    <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px"><span class="ln thin">메인 첫 줄 자리 열 자</span><span class="ln">마지막 줄 굵게 열 자</span></h1>
+    <p class="tp-sub" data-slot="서브 1줄·25자 안·17px">서브 한 줄 자리, 스물두 자쯤 들어가요</p>
+    <a class="tp-btn" href="#final" data-od-cta="hero">버튼 자리 (결제하기)</a>
+  </div>
+</div>
+<script src="/system/tpl.js" defer></script>
+
+</section>
+
+<section id="facts" class="sec bg-white pad-md" data-pattern="t-facts">
+<!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
+<div class="tp t-facts"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름"><li><b>12/12 · 12/19</b>날짜 자리</li><li><b>회차당 0명</b>인원 자리</li><li><b>1기 00만 원</b>값 자리</li></ul></div></div>
+
+</section>
+
+<section id="quote" class="sec bg-warm pad-md" data-pattern="t-quote">
+<!-- 구획 템플릿 t-quote · 증거 한 장: 숫자 든 고객 말 3줄, 숫자 하나만 오렌지 (리얼코치 메인 2번) -->
+<div class="tp t-quote tp-c"><span class="tp-type">t-quote 증거 한 장</span><div class="tw">
+  
+  <div class="card" data-slot="고객 말 3줄·70자 안·숫자 1곳"><div class="who"></div><p>고객 말 자리 첫 줄이에요<br><strong>숫자 0시간 → 0시간</strong>만 오렌지로<br>세 줄 안에서 끝나요</p><small>업종 · 인원 자리 대표님</small></div>
+</div></div>
+
+</section>
+
+<section id="results" class="sec bg-warm pad-md" data-pattern="t-results">
+<!-- 구획 템플릿 t-results · 숫자 결과 카드: 큰 번호 + 숫자 든 굵은 제목 2~3줄 + 회색 설명 2~3줄 + 오른쪽 위 그림 (리얼코치 P6) -->
+<div class="tp t-results hl-chip"><span class="tp-type">t-results 숫자 결과 카드</span><div class="tw">
+  
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자·24px">메인 자리 <em>열세 자예요</em></h2>
+  
+  <div class="cards"><div class="rc"><span class="n">01</span><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/laptop.png" alt="" data-slot="그림(3D)"><h3 data-slot="카드 제목 2~3줄·숫자 포함">카드 제목 자리<br>숫자 0개 포함</h3><p data-slot="서브 2~3줄·40자 안">카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요.</p></div><div class="rc"><span class="n">02</span><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/check.png" alt="" data-slot="그림(3D)"><h3 data-slot="카드 제목 2~3줄·숫자 포함">카드 제목 자리<br>두 줄로 끝나요</h3><p data-slot="서브 2~3줄·40자 안">카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요.</p></div><div class="rc"><span class="n">03</span><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/rocket.png" alt="" data-slot="그림(3D)"><h3 data-slot="카드 제목 2~3줄·숫자 포함">카드 제목 자리<br>두 줄로 끝나요</h3><p data-slot="서브 2~3줄·40자 안">카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요.</p></div></div>
+  <p class="tp-sub tp-c" data-slot="서브 1줄">아래 작은 줄 자리, 한 줄이에요</p>
+</div></div>
+
+</section>
+
+<section id="profile" class="sec bg-dark pad-md" data-pattern="t-profile">
+<!-- 구획 템플릿 t-profile · 만든 사람: 어두운 배경 + 누끼 인물 오른쪽 아래(폭 55%·얼굴 폭 21~27%) + 왼쪽에 메인·이력 + 숫자 칩 3칸 (핏크닉 I2·I3, 이미지-패턴-분해표 인물 사용 규칙) -->
+<div class="tp t-profile"><span class="tp-type">t-profile 만든 사람</span><div class="tw">
+  <div class="stage"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·폭 55%)">
+    <div class="tx"><span class="tp-tag">WHO</span><h2 class="tp-main" data-slot="메인 2줄·줄당 8자">인사 자리<br>이름 자리</h2><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p></div></div>
+  <div class="stats" data-slot="숫자 칩 3칸"><div class="stat"><b><span data-count="5">0</span>년차</b><span>숫자 자리</span></div><div class="stat"><b><span data-count="150">0</span>곳+</b><span>숫자 자리</span></div><div class="stat"><b>0명</b><span>숫자 자리</span></div></div>
+</div></div>
+
+</section>
+
+<section id="ask" class="sec bg-warm pad-md" data-pattern="t-bubbles">
+<!-- 구획 템플릿 t-bubbles · 문제 공감: 메인 1줄 + 말풍선 3개(각 1줄) + 결론 한 줄 굵게 (공여사 s03, 핏크닉 F13 질문 먼저) -->
+<div class="tp t-bubbles tp-c"><span class="tp-type">t-bubbles 말풍선</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/sweat.png" alt="" loading="lazy">
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">메인 자리 <b>열세 자예요</b></h2>
+  <div class="bub" data-slot="말풍선 3개·각 1줄 20자 안"><div>말풍선 자리 한 줄, 스무 자쯤</div><div>말풍선 자리 한 줄, 스무 자쯤</div><div>말풍선 자리 한 줄, 스무 자쯤</div></div>
+  
+</div></div>
+
+</section>
+
+<section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
+<div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-minutes.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
+
+</section>
+
+<section id="flip" class="sec bg-orange pad-md" data-pattern="t-flip">
+<!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
+<div class="tp t-flip edge-v tp-c hl-under"><span class="tp-type">t-flip 반전</span><div class="tw">
+  <span class="word box" data-slot="한 단어 2~6자">한단어</span>
+  <h2 class="tp-main" data-slot="메인 1줄·13자 안">메인 자리 <em>열세 자예요</em></h2>
+  <div class="xs" data-slot="착각 카드 3개·각 1줄"><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div></div>
+  <p class="ans" data-slot="답 1줄·13자 안">답 한 줄 자리, 굵게</p>
+  <p class="tp-sub" data-slot="서브 1~2줄·45자 안">서브 자리, 착각을 푸는 한두 줄이에요</p>
+</div></div>
+
+</section>
+
+<section id="vs" class="sec bg-warm pad-md" data-pattern="t-vs">
+<!-- 구획 템플릿 t-vs · 두 칸 대비: 왼쪽 회색(남·과거) / 오른쪽 흰+오렌지 테두리(우리·지금). 긴 설명을 그림 하나로 (리얼코치 P9, 핏크닉 F16·부동산 VS) -->
+<div class="tp t-vs tp-c hl-chip"><span class="tp-type">t-vs 두 칸 대비</span><div class="tw"><i class="tp-line"></i>
+  
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">대비 위 메인 <em>자리예요</em></h2>
+  <div class="two" data-slot="대비 2칸·각 2줄"><div class="l"><small>남이 말하는 것</small><p>왼쪽 자리<br>회색 두 줄</p></div><div class="r"><small>우리가 말하는 것</small><p>오른쪽 자리<br>굵게 두 줄</p></div></div>
+  
+</div></div>
+
+</section>
+
+<section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
+<div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-inquiry-board.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
+
+</section>
+
+<section id="steps" class="sec bg-white pad-md" data-pattern="t-steps">
+<!-- 구획 템플릿 t-steps · 번호 단계(커리큘럼): 세로 선으로 잇고 번호 동그라미 + 얻는 것 굵게 + 하는 일 작게 + 시간 칩 (핏크닉 F8·F10) -->
+<div class="tp t-steps"><span class="tp-type">t-steps 번호 단계</span><div class="tw"><img class="tp-emoji obj" src="/assets/tpl-emoji/alarm.png" alt="" loading="lazy">
+  <span class="tp-tag">CURRICULUM</span>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">메인 자리 열두 자예요<br><b>하루 0걸음 자리</b></h2>
+  <ol><li><span class="k">01</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">02</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">03</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">04</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">05</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">06</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li><li><span class="k">07</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">얻는 것 자리, 굵게 한두 줄이에요</h3><p data-slot="서브 1줄">하는 일 자리<span class="t">00분</span></p></div></li></ol>
+  <p class="tp-sub tp-c">아래 작은 줄 자리 (점심·커피)</p>
+</div></div>
+
+</section>
+
+<section id="lit" class="sec bg-warm pad-md" data-pattern="t-lit">
+<!-- 구획 템플릿 t-lit · 켜진 카드 하나: 단계 3칸 중 하나만 오렌지 테두리로 켜고 나머지는 흐리게, 사이에 ↓ (리얼코치 /18·/19 켜진 카드) -->
+<div class="tp t-lit tp-c"><span class="tp-type">t-lit 켜진 카드</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
+  <div class="lit" data-slot="카드 3장·각 1~2줄"><div class="c on"><small>STEP 1</small><p>단계 자리 한 줄, 굵게 켜져요</p></div><div class="c"><small>STEP 2</small><p>단계 자리 한 줄, 흐리게 둬요</p></div><div class="c"><small>STEP 3</small><p>단계 자리 한 줄, 흐리게 둬요</p></div></div>
+</div></div>
+
+</section>
+
+<section id="proof" class="sec bg-dark pad-md" data-pattern="t-proof">
+<!-- 구획 템플릿 t-proof · 캡처 증거: 폰 틀 안 원본 캡처 + 볼 곳 오렌지 네모 + 아래 숫자 한 줄, 옆으로 넘김. 위엔 주장 한 문장만 (리얼코치 P10·P11, 핏크닉 F4·F5) -->
+<div class="tp t-proof"><span class="tp-type">t-proof 캡처 증거</span><div class="tw">
+  <span class="tp-tag">REVIEW</span>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자·마지막 줄 굵게">주장 메인 자리 열 자<br><b>마지막 줄 굵게 열 자</b></h2>
+  <p class="tp-sub" data-slot="서브 2줄·50자 안">서브 자리예요. 회색 두 줄 안에서<br>이번 클래스 결과가 아님을 밝혀요.</p>
+  <div class="slider"><div class="sl"><div class="phone" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-phone.png" alt="" loading="lazy"><span class="box" style="left:6%;top:30%;width:88%;height:18%"></span><span class="zoom" style="left:10%;top:52%">숫자 0 → 0</span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div><div class="sl"><div class="phone laptop" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-followup-mail.jpg" alt="" loading="lazy"><span class="box" style="left:20%;top:30%;width:60%;height:22%"></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div><div class="sl"><div class="phone laptop" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-cs.jpg" alt="" loading="lazy"><span class="box" style="left:8%;top:40%;width:50%;height:20%"></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div></div>
+  <div class="dots"><i></i><i></i><i></i></div>
+  <p class="fine">각주 자리 (캡처는 예시 화면)</p>
+</div></div>
+
+</section>
+
+<section id="numgrid" class="sec bg-dark pad-md" data-pattern="t-numgrid">
+<!-- 구획 템플릿 t-numgrid · 같은 틀 반복: 업종별 숫자 칸 2열. 칸마다 누구(작게) + 전→후 숫자(뒤 숫자만 오렌지) (핏크닉 F14·F16) -->
+<div class="tp t-numgrid tp-c"><span class="tp-type">t-numgrid 숫자 칸</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">업종별 결과 메인 자리<br><b>둘째 줄 굵게 자리</b></h2>
+  <div class="g" data-slot="칸 4~6개·누구 1줄 + 숫자 1~2줄"><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div></div>
+  <p class="tp-fine">각주 자리 (컨설팅 기록이며 이번 클래스 결과가 아님)</p>
+</div></div>
+
+</section>
+
+<section id="story" class="sec bg-warm pad-md" data-pattern="t-story">
+<!-- 구획 템플릿 t-story · 서사: 장마다 연도 꼬리표 + 장면 사진 1장 + 3~4줄, 장 사이 따옴표 한 줄 띠, 끝에 연도별 숫자 3칸 (공여사 창업자 스토리, 핏크닉 F16) -->
+<div class="tp t-story"><span class="tp-type">t-story 서사</span><div class="tw">
+  <span class="tp-tag">STORY</span>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 질문 자리 열한 자<br><b>둘째 줄 굵게 열한 자</b></h2>
+  <span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div><span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div><span class="yr">지금</span><p class="body" data-slot="서브 3~4줄·한 장">성장 숫자는 글 대신 아래 칸으로 보여 줘요.</p>
+  <div class="years" data-slot="연도별 숫자 3칸"><div><small>0000년</small><b>00곳</b></div><div><small>0000년</small><b>00곳</b></div><div><small>0000년</small><b>00곳</b></div></div>
+</div></div>
+
+</section>
+
+<section id="points" class="sec bg-dark pad-md" data-pattern="t-points">
+<!-- 구획 템플릿 t-points · 의심해도 좋다: 메인 한 줄(테두리 알약) + Point 카드(위에 사진·캡처 + 라벨 + 제목 1~2줄) (리얼코치 /20 10번, /19 의심) -->
+<div class="tp t-points tp-c hl-pill"><span class="tp-type">t-points 포인트 카드</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1줄·13자 안"><em>메인 자리 열두 자예요</em></h2>
+  <div class="ps"><div class="p"><div class="tp-ph" data-slot="사진·캡처 1장">진행 사진 자리</div><div class="tx"><small>Point 01</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tx"><small>Point 02</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tx"><small>Point 03</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tp-ph" data-slot="사진·캡처 1장">사진·캡처 자리</div><div class="tx"><small>Point 04</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3><p data-slot="서브 1줄">작은 설명 한 줄 자리</p></div></div><div class="p"><div class="tx"><small>Point 05</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3><p data-slot="서브 1줄">작은 설명 한 줄 자리</p></div></div></div>
+</div></div>
+
+</section>
+
+<section id="offer" class="sec bg-warm pad-md" data-pattern="t-offer">
+<!-- 구획 템플릿 t-offer · 오퍼: 포함 쌓기(그림 + 번호 + 이름 + 한 줄) → 값 카드(어둡게, 취소선 정가, 버튼 1) → 셈 카드(색 상자) (세모 s04, CCFM 16, 핏크닉 F10) -->
+<div class="tp t-offer tp-c hl-chip"><span class="tp-type">t-offer 오퍼</span><div class="tw"><img class="tp-emoji mock" src="/assets/tpl-emoji/books.png" alt="" loading="lazy"><span class="tp-hot">1기 가격 안내 자리</span>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열 자예요<br><em>강조 자리 열 자예요</em></h2>
+  <p class="tp-sub" data-slot="서브 1줄·25자 안">서브 자리 한 줄, 스물다섯 자 안이에요</p>
+  <div class="stack"><div class="it"><span class="tp-ico ico-screen" data-slot="그림"></span><div><small>01</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-key" data-slot="그림"></span><div><small>02</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-doc" data-slot="그림"></span><div><small>03</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-box" data-slot="그림"></span><div><small>04</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-chat" data-slot="그림"></span><div><small>05</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div></div>
+  <div class="price" data-slot="값 카드"><s>정가 자리 0,000,000원</s><p class="now">1기 <strong>000,000원</strong></p><ul><li>조건 자리 한 줄</li><li>조건 자리 한 줄</li></ul><a class="tp-btn" href="#final" data-od-cta="offer">버튼 자리 (결제하기)</a><a class="tp-link" href="#final">작은 글 버튼 자리 (카톡)</a></div>
+  <div class="calc" data-slot="셈 카드"><p>질문 자리 한 줄</p><b><span class="tp-em-box">000원 ÷ 000일 = 하루 0,000원</span></b><p class="tp-fine">가정 각주 자리</p></div>
+</div></div>
+
+</section>
+
+<section id="checks" class="sec bg-white pad-md" data-pattern="t-checks">
+<!-- 구획 템플릿 t-checks · 이런 분께 추천: 메인 2줄 + 체크 카드 3~5장(굵게 1~2줄) (리얼코치 메인 8번, 핏크닉 F10) -->
+<div class="tp t-checks tp-c"><span class="tp-type">t-checks 체크 카드</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
+  <div class="cs" data-slot="체크 카드 3~5장·각 1~2줄 30자 안"><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div></div>
+</div></div>
+
+</section>
+
+<section id="notfor" class="sec bg-warm pad-md" data-pattern="t-notfor">
+<!-- 구획 템플릿 t-notfor · 신청하지 마세요: 꽉 찬 어두운 큰 카드(번호 + 제목 2줄 + 가로줄 + 설명 2~3줄, 마지막 문장 굵게) (리얼코치 P14) -->
+<div class="tp t-notfor tp-c"><span class="tp-type">t-notfor 안 맞는 분</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/stop.png" alt="" loading="lazy">
+  <p class="tp-sub" style="margin:0 0 6px" data-slot="서브 1줄(앞 꼬리)">앞 꼬리 자리 한 줄</p>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
+  <div class="nfs"><div class="nf"><span class="n">01</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div><div class="nf"><span class="n">02</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div><div class="nf"><span class="n">03</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div></div>
+</div></div>
+
+</section>
+
+<section id="info" class="sec bg-white pad-md" data-pattern="t-info">
+<!-- 구획 템플릿 t-info · 안내: 소제목 + 줄 목록 카드 2~4장 (본이 없는 구획: 리얼코치 P3 「구획 하나 = 한 가지 말」만 적용) -->
+<div class="tp t-info tp-c"><span class="tp-type">t-info 안내</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1줄">안내 메인 자리</h2>
+  <div class="bl"><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div></div>
+</div></div>
+
+</section>
+
+<section id="faq" class="sec bg-warm pad-md" data-pattern="t-faq">
+<!-- 구획 템플릿 t-faq · 자주 묻는 질문: Q. 오렌지 + 질문 1줄, 눌러 열면 답 1~3줄 (세모 s04~05 고객 말투 질문, landing-builder ⑧) -->
+<div class="tp t-faq tp-c"><span class="tp-type">t-faq 질문</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1줄">질문 메인 자리</h2>
+  <div class="qs"><details><summary data-slot="질문 1줄">질문 자리 한 줄이에요</summary><p data-slot="답 1~3줄">답 자리예요. 한두 줄로 짧게 답해요.</p></details><details><summary data-slot="질문 1줄">질문 자리 한 줄이에요</summary><p data-slot="답 1~3줄">답 자리예요.</p></details><details><summary data-slot="질문 1줄">질문 자리 한 줄이에요</summary><p data-slot="답 1~3줄">답 자리예요.</p></details></div>
+</div></div>
+
+</section>
+
+<section id="letter" class="sec bg-white pad-md" data-pattern="t-letter">
+<!-- 구획 템플릿 t-letter · 편지: 큰 따옴표 + 문단(2~4줄씩, 문단 사이 넉넉히) + 가운데 핵심 한두 줄만 색 상자 + 맺음 한 줄 (에센셜 s16 인용 선언) -->
+<div class="tp t-letter"><span class="tp-type">t-letter 편지</span><div class="tw">
+  <div class="q">“</div>
+  <div class="paras" data-slot="서브 문단 4~6개·문단당 2~4줄"><p>편지 문단 자리예요. 두세 줄씩 끊고<br>문단 사이를 넉넉히 띄워요.</p><p>편지 문단 자리예요. 두세 줄씩 끊어요.</p><p><em>가운데 핵심 한두 줄만 색 상자 자리</em></p><p>편지 문단 자리예요. 두세 줄씩 끊어요.</p></div>
+  <p class="tp-main sign" data-slot="메인 1줄(맺음)"><b>맺음 한 줄 자리</b></p>
+</div></div>
+
+</section>
+
+<section id="urgency" class="sec bg-dark pad-md" data-pattern="t-urgency">
+<!-- 구획 템플릿 t-urgency · 마감·남은 자리: 마감 임박 알약 + 회차별 남은 자리 점(●●●○○) + 결제 마감까지 카운트다운 + 최근 신청 한 줄. 숫자는 config.json 진짜 값만(지어내면 전자상거래법 다크패턴) (핏크닉 F15, 이커머스 남은 수량) -->
+<div class="tp t-urgency tp-c hl-chip"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
+  <span class="tp-hot">마감 임박 자리</span>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">남은 자리 메인 자리<br><em>둘째 줄 칩 자리</em></h2>
+  <div class="seats" data-slot="회차별 남은 자리"><div class="rd"><b>12/12(토)</b><span class="dots"><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i></span><em>남은 자리 <strong>2</strong> / 5</em></div><div class="rd"><b>12/19(토)</b><span class="dots"><i class="x"></i><i></i><i></i><i></i><i></i></span><em>남은 자리 <strong>4</strong> / 5</em></div></div>
+  <div class="cd" data-deadline="2026-12-10T23:59:00+09:00" data-slot="카운트다운"><span>12/12 회차 결제 마감까지 (가짜 값)</span><b><i data-u="d">0</i>일 <i data-u="h">00</i>:<i data-u="m">00</i>:<i data-u="s">00</i></b></div>
+  <p class="recent" data-slot="최근 신청 1줄(진짜 데이터일 때만)">최근 신청 한 줄 자리 (진짜 결제가 있을 때만)</p>
+  <a class="tp-btn" href="#final" data-od-cta="urgency">버튼 자리 (결제하기)</a>
+</div></div>
+
+</section>
+
+<section id="final" class="sec bg-orange pad-md" data-pattern="t-final">
+<!-- 구획 템플릿 t-final · 마지막: 회색 상자 한 줄 → 큰 질문 2줄 → 버튼 1개 → 신청 카드 (리얼코치 P12, 핏크닉 F15) -->
+<div class="tp t-final tp-c"><span class="tp-type">t-final 마지막</span><div class="tw">
+  <div class="box" data-slot="서브 1줄(회색 상자)">회색 둥근 상자 안 한 줄 자리</div>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">마지막 질문 자리 열두 자<br><b>둘째 줄 굵게 열두 자</b></h2>
+  <a class="tp-btn" href="#final" data-od-cta="final">버튼 자리 (결제하기, 하나만)</a>
+  <div class="slot">신청 카드 자리 (날짜 고르기 · 남은 자리 · 결제)<br>지금 페이지의 카드를 그대로 붙여요</div>
+</div></div>
+
+</section>
+</main>
+<aside class="od-aside" id="odAside" aria-label="신청"></aside>
+</div>
+
+<footer class="footer od-footer">
+  <div class="f-logo">SIMPLE KEY<span class="dot">.</span></div>
+  <div style="margin-top:8px">대표이사 서지영 · 문의 ceo@simplekey.kr</div>
+  <div>사업자등록번호 772-24-01890 · 통신판매업 신고 2024-서울강남-06693</div>
+  <div>서울특별시 송파구 오금로 111, 801-B10호(방이동, 세기빌딩)</div>
+  <div style="margin-top:4px">Copyright © 2026 심플키. All rights reserved.</div>
+</footer>
+
+<div class="od-sticky" id="odSticky" hidden>
+  <div class="od-sticky-in">
+    <div class="od-sticky-tx"><b data-od-sticky-price></b><span data-od-sticky-seats></span></div>
+    <a class="btn od-sticky-btn" href="#apply" data-od-cta="sticky">결제하기</a>
+  </div>
+</div>
+
+<script src="/assets/oneday/oneday.js" defer></script>
+</body>
+</html>

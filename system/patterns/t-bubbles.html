@@ -1,0 +1,7 @@
+<!-- meta: bg=white pad=md id=ask -->
+<!-- 구획 템플릿 t-bubbles · 문제 공감: 메인 1줄 + 말풍선 3개(각 1줄) + 결론 한 줄 굵게 (공여사 s03, 핏크닉 F13 질문 먼저) -->
+<div class="tp t-bubbles{{#edge}} edge-{{edge}}{{/edge}} tp-c{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-bubbles 말풍선</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">{{{main}}}</h2>
+  <div class="bub" data-slot="말풍선 3개·각 1줄 20자 안">{{#items}}<div>{{.}}</div>{{/items}}</div>
+  {{#closing}}<p class="tp-sub" style="font-weight:700;color:var(--text-strong)" data-slot="결론 1줄">{{closing}}</p>{{/closing}}
+</div></div>

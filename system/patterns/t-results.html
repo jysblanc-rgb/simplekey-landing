@@ -1,0 +1,9 @@
+<!-- meta: bg=warm pad=md id=results -->
+<!-- 구획 템플릿 t-results · 숫자 결과 카드: 큰 번호 + 숫자 든 굵은 제목 2~3줄 + 회색 설명 2~3줄 + 오른쪽 위 그림 (리얼코치 P6) -->
+<div class="tp t-results{{#edge}} edge-{{edge}}{{/edge}}{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-results 숫자 결과 카드</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  {{#tag}}<span class="tp-tag">{{tag}}</span>{{/tag}}
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자·24px">{{{main}}}</h2>
+  {{#sub}}<p class="tp-sub" data-slot="서브 2줄·50자 안·16px 회색">{{sub}}</p>{{/sub}}
+  <div class="cards">{{#items}}<div class="rc"><span class="n">{{n}}</span>{{#em}}<img class="tp-ico tp-em3d" src="/assets/tpl-emoji/{{em}}.png" alt="" data-slot="그림(3D)">{{/em}}{{#ico}}<span class="tp-ico ico-{{ico}}" data-slot="그림"></span>{{/ico}}<h3 data-slot="카드 제목 2~3줄·숫자 포함">{{{title}}}</h3><p data-slot="서브 2~3줄·40자 안">{{{desc}}}</p></div>{{/items}}</div>
+  {{#note}}<p class="tp-sub tp-c" data-slot="서브 1줄">{{note}}</p>{{/note}}
+</div></div>

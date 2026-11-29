@@ -1,0 +1,299 @@
+# ============================================================
+# 그룹 원데이 상세페이지 디자인 견본 (가짜 카피, 2026-11-29 밤, 세스 디자인 세션)
+# 목적: 레이아웃·리듬·메인/서브 크기·강조·시각 요소만 먼저 지영님께 확인받기(지영님 22:12 「가짜 카피로 디자인 먼저 컨펌」).
+# 글은 전부 「자리」 글이에요. 글자 수는 레퍼런스 실측(리얼코치 메인 22~28px 2~3줄, 서브 2~4줄 90자 안 / 핏크닉 메인 중앙값 10자·서브 20자)에 맞춤.
+# 구획 = 지금 /p/oneday 15구획 순서 그대로, 구획마다 템플릿 t-* 하나(대응표 = 볼트 시각 패턴 정본 「구획 템플릿」 절).
+# OK 나면 웹 제작 세션이 content/oneday.yml 의 pattern 을 t-* 로 바꾸고 v13 카피를 칸에 옮김. 신청 카드·결제·카톡·추적은 그 세션 몫.
+# ============================================================
+page:
+  slug: oneday-design
+  title: 디자인 견본 (가짜 카피) · 그룹 원데이
+  description: 그룹 원데이 상세페이지 디자인 견본(가짜 카피)
+  base: base-product.html
+  nav_cta: 결제하기
+  extra_css:
+    - /system/tpl.css
+  noindex: true
+
+sections:
+  - pattern: t-slotbar
+    fields: {note: "디자인 견본 · 가짜 카피 · 점선 칸 = 메인/서브 자리"}
+
+  # [1 맨 위 화면] 리얼코치 P1
+  - pattern: t-hero
+    fields:
+      person: /assets/founder-cutout.png
+      tag: 꼬리표 자리 열두 자예요
+      main: <span class="ln thin">메인 첫 줄 자리 열 자</span><span class="ln">마지막 줄 굵게 열 자</span>
+      sub: 서브 한 줄 자리, 스물두 자쯤 들어가요
+      cta: 버튼 자리 (결제하기)
+      href: "#final"
+  - pattern: t-facts
+    fields:
+      items:
+      - {b: "12/12 · 12/19", s: 날짜 자리}
+      - {b: 회차당 0명, s: 인원 자리}
+      - {b: 1기 00만 원, s: 값 자리}
+
+  # [증거 한 장] 리얼코치 P2. 지금 카피엔 없는 자리(넣을지는 카피 세션 몫)
+  - pattern: t-quote
+    bg: warm
+    fields:
+      quote: 고객 말 자리 첫 줄이에요<br><strong>숫자 0시간 → 0시간</strong>만 오렌지로<br>세 줄 안에서 끝나요
+      who: 업종 · 인원 자리 대표님
+
+  # [2 이날 가져가는 것] 리얼코치 P6
+  - pattern: t-results
+    bg: warm
+    pad: md
+    fields:
+      main: 메인 자리 <em>열세 자예요</em>
+      hl: chip
+      items:
+      - {n: "01", em: laptop, title: 카드 제목 자리<br>숫자 0개 포함, desc: "카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요."}
+      - {n: "02", em: check, title: 카드 제목 자리<br>두 줄로 끝나요, desc: "카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요."}
+      - {n: "03", em: rocket, title: 카드 제목 자리<br>두 줄로 끝나요, desc: "카드 설명 자리예요.<br>회색 두 줄, 마흔 자 안이에요."}
+      note: 아래 작은 줄 자리, 한 줄이에요
+
+  # [3 이걸 만든 사람]
+  - pattern: t-profile
+    bg: dark
+    fields:
+      tag: WHO
+      photo: /assets/founder-cutout.png
+      main: 인사 자리<br>이름 자리
+      lines: [이력 한 줄 자리, 이력 한 줄 자리, 이력 한 줄 자리]
+      stats:
+      - {b: "<span data-count=\"5\">0</span>년차", s: 숫자 자리}
+      - {b: "<span data-count=\"150\">0</span>곳+", s: 숫자 자리}
+      - {b: 0명, s: 숫자 자리}
+
+  # [4 문제 공감] 공여사 말풍선, 핏크닉 F13
+  - pattern: t-bubbles
+    bg: warm
+    fields:
+      emoji: sweat
+      main: 메인 자리 <b>열세 자예요</b>
+      items:
+      - 말풍선 자리 한 줄, 스무 자쯤
+      - 말풍선 자리 한 줄, 스무 자쯤
+      - 말풍선 자리 한 줄, 스무 자쯤
+  - pattern: t-band
+    fields:
+      photo: /assets/oneday/demo-minutes.jpg
+      line1: 반전 띠 첫 줄 자리예요
+      line2: 둘째 줄만 크고 굵게
+
+  # [5 착각 반박] 핏크닉 F12, 리얼코치 「잠깐!」
+  - pattern: t-flip
+    bg: orange
+    fields:
+      edge: v
+      word: 한단어
+      word_box: true
+      main: 메인 자리 <em>열세 자예요</em>
+      hl: under
+      items: [착각 자리 한 줄, 착각 자리 한 줄, 착각 자리 한 줄]
+      ans: 답 한 줄 자리, 굵게
+      sub: 서브 자리, 착각을 푸는 한두 줄이에요
+  - pattern: t-vs
+    bg: warm
+    fields:
+      connect: true
+      main: 대비 위 메인 <em>자리예요</em>
+      hl: chip
+      l_label: 남이 말하는 것
+      l_text: 왼쪽 자리<br>회색 두 줄
+      r_label: 우리가 말하는 것
+      r_text: 오른쪽 자리<br>굵게 두 줄
+  - pattern: t-band
+    fields:
+      photo: /assets/oneday/demo-inquiry-board.jpg
+      line1: 반전 띠 첫 줄 자리예요
+      line2: 둘째 줄만 크고 굵게
+
+  # [6 커리큘럼] 핏크닉 F8·F10
+  - pattern: t-steps
+    bg: white
+    fields:
+      tag: CURRICULUM
+      emoji: alarm
+      emoji_size: obj
+      main: 메인 자리 열두 자예요<br><b>하루 0걸음 자리</b>
+      items:
+      - {n: "01", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "02", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "03", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "04", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "05", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "06", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      - {n: "07", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
+      note: 아래 작은 줄 자리 (점심·커피)
+
+  # [7 이정표] 리얼코치 켜진 카드
+  - pattern: t-lit
+    bg: warm
+    fields:
+      main: 메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b>
+      items:
+      - {tag: STEP 1, body: "단계 자리 한 줄, 굵게 켜져요", lit: true}
+      - {tag: STEP 2, body: "단계 자리 한 줄, 흐리게 둬요"}
+      - {tag: STEP 3, body: "단계 자리 한 줄, 흐리게 둬요"}
+
+  # [8 후기] 리얼코치 P10·P11, 핏크닉 F4·F14
+  - pattern: t-proof
+    bg: dark
+    fields:
+      tag: REVIEW
+      main: 주장 메인 자리 열 자<br><b>마지막 줄 굵게 열 자</b>
+      sub: 서브 자리예요. 회색 두 줄 안에서<br>이번 클래스 결과가 아님을 밝혀요.
+      slides:
+      - {img: /assets/oneday/demo-phone.png, box: "left:6%;top:30%;width:88%;height:18%", zoom: "숫자 0 → 0", zoom_pos: "left:10%;top:52%", cap: 캡처 아래 한 줄 자리, num: 숫자 0 → 0}
+      - {img: /assets/oneday/demo-followup-mail.jpg, laptop: true, box: "left:20%;top:30%;width:60%;height:22%", cap: 캡처 아래 한 줄 자리, num: 숫자 0 → 0}
+      - {img: /assets/oneday/demo-cs.jpg, laptop: true, box: "left:8%;top:40%;width:50%;height:20%", cap: 캡처 아래 한 줄 자리, num: 숫자 0 → 0}
+      fine: 각주 자리 (캡처는 예시 화면)
+  - pattern: t-numgrid
+    bg: dark
+    pad: md
+    fields:
+      main: 업종별 결과 메인 자리<br><b>둘째 줄 굵게 자리</b>
+      items:
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
+      fine: 각주 자리 (컨설팅 기록이며 이번 클래스 결과가 아님)
+
+  # [9 대표 서사] 공여사 창업자 스토리, 핏크닉 F16
+  - pattern: t-story
+    bg: warm
+    fields:
+      tag: STORY
+      main: 메인 질문 자리 열한 자<br><b>둘째 줄 굵게 열한 자</b>
+      chapters:
+      - {yr: 0000년, photo: 장면 사진 자리, body: "장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.", pull: 따옴표 문장 자리 한 줄}
+      - {yr: 0000년, photo: 장면 사진 자리, body: "장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.", pull: 따옴표 문장 자리 한 줄}
+      - {yr: 지금, body: 성장 숫자는 글 대신 아래 칸으로 보여 줘요.}
+      years_on: true
+      years:
+      - {s: 0000년, b: 00곳}
+      - {s: 0000년, b: 00곳}
+      - {s: 0000년, b: 00곳}
+
+  # [10 신뢰] 리얼코치 /19·/20
+  - pattern: t-points
+    bg: dark
+    fields:
+      main: <em>메인 자리 열두 자예요</em>
+      hl: pill
+      items:
+      - {photo: 진행 사진 자리, label: Point 01, title: "포인트 제목 자리, 굵게 한두 줄"}
+      - {label: Point 02, title: "포인트 제목 자리, 굵게 한두 줄"}
+      - {label: Point 03, title: "포인트 제목 자리, 굵게 한두 줄"}
+      - {photo: 사진·캡처 자리, label: Point 04, title: "포인트 제목 자리, 굵게 한두 줄", sub: 작은 설명 한 줄 자리}
+      - {label: Point 05, title: "포인트 제목 자리, 굵게 한두 줄", sub: 작은 설명 한 줄 자리}
+
+  # [11 오퍼] 세모 s04, 핏크닉 F19
+  - pattern: t-offer
+    bg: warm
+    fields:
+      emoji: books
+      emoji_size: mock
+      urgent: 1기 가격 안내 자리
+      main: 메인 자리 열 자예요<br><em>강조 자리 열 자예요</em>
+      hl: chip
+      sub: 서브 자리 한 줄, 스물다섯 자 안이에요
+      items:
+      - {n: "01", ico: screen, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
+      - {n: "02", ico: key, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
+      - {n: "03", ico: doc, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
+      - {n: "04", ico: box, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
+      - {n: "05", ico: chat, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
+      was: 정가 자리 0,000,000원
+      now: 1기 <strong>000,000원</strong>
+      facts: [조건 자리 한 줄, 조건 자리 한 줄]
+      cta: 버튼 자리 (결제하기)
+      href: "#final"
+      link: 작은 글 버튼 자리 (카톡)
+      link_href: "#final"
+      ask: 질문 자리 한 줄
+      calc: 000원 ÷ 000일 = 하루 0,000원
+      calc_note: 가정 각주 자리
+
+  # [12 추천 대상]
+  - pattern: t-checks
+    bg: white
+    fields:
+      main: 메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b>
+      items: ["추천 대상 자리, 굵게 한두 줄", "추천 대상 자리, 굵게 한두 줄", "추천 대상 자리, 굵게 한두 줄", "추천 대상 자리, 굵게 한두 줄"]
+
+  # [12 신청하지 마세요] 리얼코치 P14
+  - pattern: t-notfor
+    bg: warm
+    fields:
+      emoji: stop
+      lead: 앞 꼬리 자리 한 줄
+      main: 메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b>
+      items:
+      - {n: "01", title: 카드 제목 자리<br>두 줄이에요, body: "설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b>"}
+      - {n: "02", title: 카드 제목 자리<br>두 줄이에요, body: "설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b>"}
+      - {n: "03", title: 카드 제목 자리<br>두 줄이에요, body: "설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b>"}
+
+  # [13 안내 · 사전 과제 · 환불]
+  - pattern: t-info
+    bg: white
+    fields:
+      main: 안내 메인 자리
+      blocks:
+      - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리, 안내 줄 자리]}
+      - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리]}
+      - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리]}
+
+  # [13 자주 묻는 질문]
+  - pattern: t-faq
+    bg: warm
+    fields:
+      main: 질문 메인 자리
+      items:
+      - {q: 질문 자리 한 줄이에요, a: "답 자리예요. 한두 줄로 짧게 답해요."}
+      - {q: 질문 자리 한 줄이에요, a: 답 자리예요.}
+      - {q: 질문 자리 한 줄이에요, a: 답 자리예요.}
+
+  # [14 서지영의 생각] 에센셜 s16
+  - pattern: t-letter
+    bg: white
+    fields:
+      paras:
+      - 편지 문단 자리예요. 두세 줄씩 끊고<br>문단 사이를 넉넉히 띄워요.
+      - 편지 문단 자리예요. 두세 줄씩 끊어요.
+      - <em>가운데 핵심 한두 줄만 색 상자 자리</em>
+      - 편지 문단 자리예요. 두세 줄씩 끊어요.
+      sign: 맺음 한 줄 자리
+
+  # [15 마지막] 리얼코치 P12, 핏크닉 F15
+  - pattern: t-urgency
+    bg: dark
+    fields:
+      emoji: hourglass
+      emoji_size: obj
+      urgent: 마감 임박 자리
+      main: 남은 자리 메인 자리<br><em>둘째 줄 칩 자리</em>
+      hl: chip
+      rounds:
+      - {date: 12/12(토), taken: [1,1,1], left: [1,1], left_n: 2, cap: 5}
+      - {date: 12/19(토), taken: [1], left: [1,1,1,1], left_n: 4, cap: 5}
+      deadline: "2026-12-10T23:59:00+09:00"
+      deadline_label: 12/12 회차 결제 마감까지 (가짜 값)
+      recent: 최근 신청 한 줄 자리 (진짜 결제가 있을 때만)
+      cta: 버튼 자리 (결제하기)
+      href: "#final"
+  - pattern: t-final
+    bg: orange
+    fields:
+      box: 회색 둥근 상자 안 한 줄 자리
+      main: 마지막 질문 자리 열두 자<br><b>둘째 줄 굵게 열두 자</b>
+      cta: 버튼 자리 (결제하기, 하나만)
+      href: "#final"
+      slot: 신청 카드 자리 (날짜 고르기 · 남은 자리 · 결제)<br>지금 페이지의 카드를 그대로 붙여요

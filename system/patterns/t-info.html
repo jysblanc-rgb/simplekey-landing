@@ -1,0 +1,6 @@
+<!-- meta: bg=white pad=md id=info -->
+<!-- 구획 템플릿 t-info · 안내: 소제목 + 줄 목록 카드 2~4장 (본이 없는 구획: 리얼코치 P3 「구획 하나 = 한 가지 말」만 적용) -->
+<div class="tp t-info{{#edge}} edge-{{edge}}{{/edge}} tp-c"><span class="tp-type">t-info 안내</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  {{#main}}<h2 class="tp-main" data-slot="메인 1줄">{{{main}}}</h2>{{/main}}
+  <div class="bl">{{#blocks}}<div><h3 data-slot="소제목 1줄">{{h}}</h3><ul>{{#items}}<li>{{{.}}}</li>{{/items}}</ul></div>{{/blocks}}</div>
+</div></div>
