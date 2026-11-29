@@ -186,7 +186,9 @@ def convert(md_text):
             mk = MARK_RE.search(text)
             notes.append(f"L{i} {mk.group(1)}")
             if mk.group(1) == "확인 전":           # 화면에 작은 「확인 전」 표시를 남길 자리(표시 바로 앞 글자들)
-                UNCONF.append((i, re.sub(r"<[^>]+>", "", text[:mk.start()]).strip()[-12:]))
+                pre = re.sub(r"<[^>]+>", "", text[:mk.start()]).strip().rstrip("]」) ").strip()   # 틀이 떼는 [ ] 는 대조에서 뺌
+                rest = re.sub(r"<[^>]+>", "", MARK_RE.sub("", text)).strip().strip("[]「」 ")
+                UNCONF.append((i, pre[-12:] if pre else "", rest[:12]))   # 표시가 줄 맨 앞이면 뒤 글자로 찾아 그 칸 끝에 붙임
             text = MARK_RE.sub("", text).strip()
         tag = tag.strip()
         fld = tag.split("·", 1)[1].strip() if "·" in tag else ""
@@ -323,12 +325,15 @@ def main():
             for n, v in enumerate(o):
                 if isinstance(v, str): yield o, n
                 else: yield from walk(v)
-    for ln, needle in UNCONF:                   # 「확인 전」 줄: 그 값 바로 뒤에 표시 자리를 남긴다
+    for ln, needle, alt in UNCONF:                   # 「확인 전」 줄: 그 값 바로 뒤에 표시 자리를 남긴다
         hit = next(((o, k) for o, k in walk([x["fields"] for x in body]) if needle and needle in o[k] and k not in PIC_KEYS), None)
+        if not hit and alt:                     # 줄 맨 앞 표시: 뒤 글자가 든 칸 끝에 붙임
+            hit = next(((o, k) for o, k in walk([x["fields"] for x in body]) if alt in o[k] and k not in PIC_KEYS), None)
+            if hit: needle = hit[0][hit[1]]
         if hit:
             o, k = hit; at = o[k].index(needle) + len(needle); o[k] = o[k][:at] + UNCONF_TOKEN + o[k][at:]
         else:
-            gaps.append(f"L{ln} 「확인 전」 표시를 화면에 못 붙임(값이 든 칸을 못 찾음): {needle}")
+            gaps.append(f"L{ln} 「확인 전」 표시를 화면에 못 붙임(그림 줄이거나 값이 든 칸을 못 찾음): {needle or alt}")
     page = dict(head["page"])
     if a.slug:
         page["slug"] = a.slug
