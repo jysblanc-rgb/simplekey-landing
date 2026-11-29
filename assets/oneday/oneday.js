@@ -9,8 +9,12 @@
    - 시험용: 주소에 ?od_now=2026-12-11T00:00:00+09:00 를 붙이면 그 시각인 것처럼 그린다 */
 (function () {
   "use strict";
-  var CONFIG_URL = "/assets/oneday/config.json";
-  var CONTENT = "group-oneday";
+  /* 상품별 설정: 바탕 틀이 window.SK_PRODUCT 로 넘겨 준다(system/products.yml). 없으면 그룹 원데이. */
+  var P = window.SK_PRODUCT || {};
+  var CONFIG_URL = P.config || "/assets/oneday/config.json";
+  var CONTENT = P.content || "group-oneday";
+  var PID = P.id || "oneday";
+  var EV = P.event_prefix || "Oneday";
   var qs = new URLSearchParams(location.search);
   var PASS_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"];
   var state = { cfg: null, selected: null, type: "group" };
@@ -27,7 +31,7 @@
   function track(kind, name, params) {
     params = params || {};
     try { if (typeof fbq === "function") fbq(kind, name, params); } catch (e) {}
-    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: "oneday_" + name }, params)); } catch (e) {}
+    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: (PID === "oneday" ? "oneday" : PID) + "_" + name }, params)); } catch (e) {}
     try { (window.__odEvents = window.__odEvents || []).push({ kind: kind, name: name, params: params, at: Date.now() }); } catch (e) {}
   }
 
@@ -116,7 +120,7 @@
     var changed = state.selected !== id;
     state.selected = id;
     render();
-    if (changed) track("trackCustom", "OnedaySelectDate", { content_name: CONTENT, date: s.id, seats_left: sessionState(s).left });
+    if (changed) track("trackCustom", EV + "SelectDate", { content_name: CONTENT, date: s.id, seats_left: sessionState(s).left });
   }
 
   function onPay(e) {
@@ -124,13 +128,13 @@
     if (!anyOpen()) { goKakao("waitlist"); return; }
     if (!s || !s.pay_url || !sessionState(s).open) { render(); return; }
     var url = withParams(s.pay_url);
-    track("track", "InitiateCheckout", { content_name: CONTENT, content_ids: ["oneday-" + s.id], value: cfg.price_now, currency: "KRW", date: s.id, source: src.odApply || "" });
+    track("track", "InitiateCheckout", { content_name: CONTENT, content_ids: [PID + "-" + s.id], value: cfg.price_now, currency: "KRW", date: s.id, source: src.odApply || "" });
     setTimeout(function () { location.href = url; }, 250);
   }
 
   /* ---------- 카톡 상담 ---------- */
   function goKakao(source) {
-    track("trackCustom", "OnedayKakaoClick", { content_name: CONTENT, source: source || "" });
+    track("trackCustom", EV + "KakaoClick", { content_name: CONTENT, source: source || "" });
     var url = kakaoUrl();
     if (url) window.open(url, "_blank", "noopener");
   }
@@ -161,7 +165,7 @@
           var g = $('[data-od-pane="group"]', c), p = $('[data-od-pane="one"]', c);
           if (g) g.hidden = t[0] !== "group"; if (p) p.hidden = t[0] !== "one";
         });
-        track("trackCustom", "OnedayTypeSelect", { type: t[0] });
+        track("trackCustom", EV + "TypeSelect", { type: t[0] });
       });
       bar.appendChild(b);
     });
@@ -202,7 +206,7 @@
     vids.forEach(function (v) { io.observe(v); });
     $all("video[data-od-video]").forEach(function (v) {
       var sent = false;
-      v.addEventListener("play", function () { if (!sent) { sent = true; track("trackCustom", "OnedayReviewPlay", { video: v.dataset.odVideo }); } });
+      v.addEventListener("play", function () { if (!sent) { sent = true; track("trackCustom", EV + "ReviewPlay", { video: v.dataset.odVideo }); } });
     });
   }
 
@@ -216,17 +220,34 @@
     new IntersectionObserver(function (es) { atApply = es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(apply);
   }
 
+  /* ---------- 상시 판매(회차 없음): 결제하기가 pay_url 로 바로 간다 ---------- */
+  function setupOpenSale() {
+    var cfg = state.cfg;
+    setupKakao();
+    $all("[data-od-pay]").forEach(function (b) {
+      b.disabled = !cfg.pay_url;
+      b.addEventListener("click", function () {
+        if (!cfg.pay_url) return;
+        var params = { content_name: CONTENT, content_ids: [PID], currency: "KRW", source: (b.closest("[data-od-apply]") || {}).dataset ? (b.closest("[data-od-apply]").dataset.odApply || "") : "" };
+        if (cfg.price_now) params.value = cfg.price_now;
+        track("track", "InitiateCheckout", params);
+        location.href = withParams(cfg.pay_url);
+      });
+    });
+  }
+
   function init() {
     passParams();
     setupVideos();
     $all("[data-od-cta]").forEach(function (a) {
-      a.addEventListener("click", function () { track("trackCustom", "OnedayApplyClick", { source: a.dataset.odCta }); });
+      a.addEventListener("click", function () { track("trackCustom", EV + "ApplyClick", { source: a.dataset.odCta }); });
     });
     fetch(CONFIG_URL + "?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (cfg) {
         state.cfg = cfg;
-        track("track", "ViewContent", { content_name: CONTENT, content_ids: ["oneday"], value: cfg.price_now, currency: "KRW" });
+        track("track", "ViewContent", { content_name: CONTENT, content_ids: [PID], value: cfg.price_now, currency: "KRW" });
+        if (!cfg.sessions || !cfg.sessions.length) { setupOpenSale(); return; }
         setupAside();
         $all("[data-od-apply]").forEach(function (card) {
           setupType(card);

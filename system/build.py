@@ -15,6 +15,7 @@
 안전 장치: 빌드 후 Meta Pixel(647144813979261)·GTM(GTM-WX8R8ZB) 존재를 기계 검증.
 하나라도 없으면 빌드 실패(exit 1) — 파일을 쓰지 않는다.
 """
+import json
 import sys, re, html, pathlib
 import yaml
 
@@ -66,6 +67,26 @@ def render(tpl, ctx):
     tpl = RAW_RE.sub(lambda m: str(lookup(ctx, m.group(1)) or ""), tpl)
     tpl = VAR_RE.sub(lambda m: html.escape(str(lookup(ctx, m.group(1)) or ""), quote=False), tpl)
     return tpl
+
+# ---------- 상품 설정 (base-product.html 의 {{{product_boot}}}) ----------
+def product_boot(page):
+    """page.product 키로 system/products.yml 에서 그 상품의 설정을 찾아 스크립트 두 줄을 만든다. 키가 없으면 oneday."""
+    path = SYSTEM / "products.yml"
+    if not path.exists():
+        return ""
+    table = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    key = page.get("product", "oneday")
+    if key not in table:
+        sys.exit(f"[빌드 실패] system/products.yml 에 없는 상품 키: {key}")
+    p = dict(table[key]); p["key"] = key
+    for k in ("config", "script"):
+        if k == "script" and not p.get(k):
+            continue
+        if not re.fullmatch(r"/assets/[a-z0-9-]+/[a-z0-9.-]+\.(json|js)", p.get(k, "")):
+            sys.exit(f"[빌드 실패] 상품 {key} 의 {k} 주소 규칙 위반: {p.get(k)}")
+    boot = json.dumps({k: p[k] for k in ("key", "content", "id", "event_prefix", "config")}, ensure_ascii=False)
+    tag = f'\n<script src="{p["script"]}" defer></script>' if p.get("script") else ""
+    return f'<script>window.SK_PRODUCT={boot};</script>{tag}'
 
 # ---------- 패턴 로드 ----------
 META_RE = re.compile(r"<!--\s*meta:\s*(.*?)\s*-->")
@@ -131,6 +152,7 @@ def build_page(yml_path):
         "nav_cta": page.get("nav_cta", "무료 상담"),
         "extra_css": "\n".join(f'<link rel="stylesheet" href="{html.escape(u)}">' for u in page.get("extra_css", []) if re.fullmatch(r"/system/[a-z0-9-]+\.css", u)),
         "sections": "\n\n".join(sections_html),
+        "product_boot": product_boot(page),
     }
     out = render(base, ctx)
 

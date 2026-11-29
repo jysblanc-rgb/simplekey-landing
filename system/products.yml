@@ -1,0 +1,19 @@
+# 상품 표: 상품 yml 의 page.product 에 여기 키를 적으면 그 상품의 설정·추적 이름·스크립트만 붙는다(base-product.html).
+# page.product 를 안 적으면 oneday 로 본다(옛 파일 그대로 움직이게).
+#   content      = 픽셀 이벤트의 content_name
+#   id           = content_ids 앞머리(회차가 있으면 「id-회차」)
+#   event_prefix = 맞춤 이벤트 이름 앞머리(SelectDate·KakaoClick·ApplyClick·ReviewPlay·TypeSelect 앞에 붙음)
+#   config       = 값·결제 주소·카톡 주소 파일(/assets/<상품>/config.json). sessions 가 없으면 상시 판매로 보고 결제하기가 pay_url 로 바로 감
+#   script       = 동작 스크립트. 비우면 상품 스크립트를 안 붙인다(틀 스크립트 tpl.js 가 config 를 읽어 결제·추적을 맡는 상품)
+oneday:
+  content: group-oneday
+  id: oneday
+  event_prefix: Oneday
+  config: /assets/oneday/config.json
+  script: /assets/oneday/oneday.js
+aisecretary:
+  content: ai-secretary
+  id: ai-secretary
+  event_prefix: AiSecretary
+  config: /assets/aisecretary/config.json
+  script: ""   # 상시 판매(mode=direct)는 system/tpl.js 가 맡는다
