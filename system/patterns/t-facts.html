@@ -1,4 +1,5 @@
 <!-- meta: bg=white pad=md id=facts -->
+<!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
 <div class="tp t-facts{{#edge}} edge-{{edge}}{{/edge}}"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름">{{#items}}<li><b>{{b}}</b>{{s}}</li>{{/items}}</ul></div></div>
 {{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
