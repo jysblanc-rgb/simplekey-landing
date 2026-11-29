@@ -35,6 +35,15 @@ sections:
       - {b: 회차당 0명, s: 인원 자리}
       - {b: 1기 00만 원, s: 값 자리}
 
+  # [고정 탭] 프드프 D15
+  - pattern: t-tabs
+    fields:
+      items:
+      - {name: 소개, to: top}
+      - {name: 커리큘럼, to: steps}
+      - {name: "후기(0)", to: proof}
+      - {name: 안내, to: info}
+
   # [증거 한 장] 리얼코치 P2. 지금 카피엔 없는 자리(넣을지는 카피 세션 몫)
   - pattern: t-quote
     bg: warm
@@ -86,9 +95,8 @@ sections:
 
   # [5 착각 반박] 핏크닉 F12, 리얼코치 「잠깐!」
   - pattern: t-flip
-    bg: orange
+    bg: white
     fields:
-      edge: v
       word: 한단어
       word_box: true
       main: 메인 자리 <em>열세 자예요</em>
@@ -118,7 +126,6 @@ sections:
     fields:
       tag: CURRICULUM
       emoji: alarm
-      emoji_size: obj
       main: 메인 자리 열두 자예요<br><b>하루 0걸음 자리</b>
       items:
       - {n: "01", title: "얻는 것 자리, 굵게 한두 줄이에요", sub: 하는 일 자리, time: 00분}
@@ -140,9 +147,22 @@ sections:
       - {tag: STEP 2, body: "단계 자리 한 줄, 흐리게 둬요"}
       - {tag: STEP 3, body: "단계 자리 한 줄, 흐리게 둬요"}
 
+  # [자가진단 2×2] 프드프 D9 (넣을지는 카피 몫)
+  - pattern: t-grid2
+    bg: white
+    fields:
+      kind: memo
+      main: 진단 메인 자리<br><em>칩 강조 자리</em>
+      hl: chip
+      items:
+      - {label: LEVEL 1, text: 단계 한 줄 자리}
+      - {label: LEVEL 2, text: 단계 한 줄 자리}
+      - {label: LEVEL 3, text: 단계 한 줄 자리}
+      - {label: LEVEL 4, text: 단계 한 줄 자리}
+
   # [8 후기] 리얼코치 P10·P11, 핏크닉 F4·F14
   - pattern: t-proof
-    bg: dark
+    bg: warm
     fields:
       tag: REVIEW
       main: 주장 메인 자리 열 자<br><b>마지막 줄 굵게 열 자</b>
@@ -152,8 +172,16 @@ sections:
       - {img: /assets/oneday/demo-followup-mail.jpg, laptop: true, box: "left:20%;top:30%;width:60%;height:22%", cap: 캡처 아래 한 줄 자리, num: 숫자 0 → 0}
       - {img: /assets/oneday/demo-cs.jpg, laptop: true, box: "left:8%;top:40%;width:50%;height:20%", cap: 캡처 아래 한 줄 자리, num: 숫자 0 → 0}
       fine: 각주 자리 (캡처는 예시 화면)
+  # [사례 틀] 크리투스 K3·K4 (비포 라벨 + 초대형 숫자 + 핵심만 선명한 캡처)
+  - pattern: t-case
+    bg: dark
+    fields:
+      items:
+      - {before: 비포 라벨 자리, when: 기간 한 줄 자리, big: "0시간 → <small>0분</small>", img: /assets/oneday/demo-cs.jpg, clip: "34% 6% 42% 6%", fine: 면책 자리}
+      - {before: 비포 라벨 자리, when: 기간 한 줄 자리, big: "00건 <small>문의</small>", img: /assets/oneday/demo-inquiry-board.jpg, clip: "8% 4% 72% 4%", fine: 면책 자리}
+
   - pattern: t-numgrid
-    bg: warm
+    bg: white
     pad: md
     fields:
       main: 업종별 결과 메인 자리<br><b>둘째 줄 굵게 자리</b>
@@ -165,6 +193,44 @@ sections:
       - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
       - {s: 업종 · 인원 자리, b: "항목 <s>0</s> → <strong>0</strong>"}
       fine: 각주 자리 (컨설팅 기록이며 이번 클래스 결과가 아님)
+
+  # [결과물 쇼케이스] 프드프 D1·D2·D3·D5·D13·D16 (이날 만드는 것·수강생 결과물)
+  - pattern: t-showcase
+    bg: dark
+    fields:
+      main: 결과물 메인 자리<br><em>칩 강조 자리예요</em>
+      hl: chip
+      sub: 서브 자리, 결과물을 먼저 보여 줘요
+      items:
+      - {emoji: laptop, label: 0교시 실습 자리, title: 블록 제목 자리, big: /assets/oneday/demo-minutes.jpg, big_video: /assets/oneday/demo-minutes.mp4, small: /assets/oneday/demo-phone.png, who: "1기 수강생 ○*○님 제작", result: "결과 한 줄 자리 <strong>0시간 → 0분</strong>", fine: 면책 자리 (수강생 사례이며 결과를 보장하지 않음)}
+      - {emoji: rocket, label: 0교시 실습 자리, title: 블록 제목 자리, big: /assets/oneday/demo-inquiry-board.jpg, big_video: /assets/oneday/demo-inquiry-board.mp4, small: /assets/oneday/demo-followup-mail.jpg, who: "1기 수강생 ○*○님 제작", result: "결과 한 줄 자리 <em>숫자 칩</em>", fine: 면책 자리}
+  - pattern: t-works
+    bg: warm
+    fields:
+      tag: WORKS
+      main: 수강생 작품 모음 자리
+      fine_top: 면책 한 줄 자리
+      items:
+      - {img: /assets/oneday/demo-cs.jpg, who: "○*○님 제작", title: 작품 제목 자리, desc: 설명 두 줄 자리예요.<br>성과 숫자를 한 줄로 넣어요.}
+      - {img: /assets/oneday/demo-telegram.jpg, who: "○*○님 제작", title: 작품 제목 자리, desc: 설명 두 줄 자리예요.<br>성과 숫자를 한 줄로 넣어요.}
+      - {img: /assets/oneday/hero-calendar.jpg, who: "○*○님 제작", title: 작품 제목 자리, desc: 설명 두 줄 자리예요.<br>성과 숫자를 한 줄로 넣어요.}
+      more: 후기·결과물 더 보러가기
+      more_href: "#proof"
+
+  # [후기 목록] 실제 받은 후기(워크샵 현장·카톡·1:1)를 게시판 꼴로. 출처 표시 필수 (지영님 11/30 00:34)
+  - pattern: t-reviews
+    bg: white
+    fields:
+      main: 후기 메인 자리
+      count: "★ 5.0 · 후기 <strong>00</strong>건 자리"
+      sources: [워크샵 현장, 카톡 후기, "1:1"]
+      items:
+      - {initial: ○, name: "공개 표기 자리 대표님", who: 인원 자리, date: "0000.00", product: 상품 배지 자리, stars: 5, stars_txt: "★★★★★", tags: [업종 태그, 인원 태그], head: "핵심 한 줄 굵게 자리", body: 본문 자리예요. 원문 그대로 두세 줄 옮겨요., img: /assets/oneday/demo-cs.jpg, src: "출처 자리 (카톡 후기 옮김 · 이번 클래스 후기 아님)"}
+      - {initial: ○, name: "공개 표기 자리 대표님", who: 인원 자리, tags: [업종 태그], date: "0000.00", product: 상품 배지 자리, stars: 5, stars_txt: "★★★★★", head: "핵심 한 줄 굵게 자리", body: 본문 자리예요., src: "출처 자리 (워크샵 현장 발언)"}
+      - {initial: ○, name: "공개 표기 자리 대표님", who: 인원 자리, tags: [업종 태그], date: "0000.00", product: 상품 배지 자리, stars: 5, stars_txt: "★★★★★", head: "핵심 한 줄 굵게 자리", body: 본문 자리예요., src: "출처 자리 (1:1 후기)"}
+      more: 후기 더 보기 자리
+      more_href: "#reviews"
+      fine: 실제 받은 후기를 옮긴 것이에요 (안내 자리)
 
   # [9 대표 서사] 공여사 창업자 스토리, 핏크닉 F16
   - pattern: t-story
@@ -195,12 +261,21 @@ sections:
       - {photo: 사진·캡처 자리, label: Point 04, title: "포인트 제목 자리, 굵게 한두 줄", sub: 작은 설명 한 줄 자리}
       - {label: Point 05, title: "포인트 제목 자리, 굵게 한두 줄", sub: 작은 설명 한 줄 자리}
 
+  # [신뢰 배지] 아누아 B6·B10 (숫자는 진짜 기록만, 기준일 각주)
+  - pattern: t-badges
+    bg: white
+    fields:
+      items:
+      - {v: "0년차", k: 숫자 이름 자리}
+      - {v: "000곳+", k: 숫자 이름 자리}
+      marks: [보장 마크 자리, 보장 마크 자리, 보장 마크 자리]
+      fine: 기준일 각주 자리 (0000.00 기준)
+
   # [11 오퍼] 세모 s04, 핏크닉 F19
   - pattern: t-offer
     bg: warm
     fields:
       emoji: books
-      emoji_size: mock
       urgent: 1기 가격 안내 자리
       main: 메인 자리 열 자예요<br><em>강조 자리 열 자예요</em>
       hl: chip
@@ -211,16 +286,46 @@ sections:
       - {n: "03", ico: doc, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
       - {n: "04", ico: box, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
       - {n: "05", ico: chat, title: 포함 이름 자리, desc: "한 줄 설명 자리, 서른 자 안이에요"}
-      was: 정가 자리 0,000,000원
+      next: 2기부터 0,000,000원 예정 자리 (취소선 대신 예고)
+      stack:
+      - {k: 1기 값 자리, v: "000,000원"}
+      - {k: 12개월 할부 자리, v: "월 00,000원"}
+      - {k: 결제 마감 자리, v: "12/00(목) 밤"}
       now: 1기 <strong>000,000원</strong>
+      monthly: "12개월 할부 시 <strong>월 00,000원</strong> 자리"
       facts: [조건 자리 한 줄, 조건 자리 한 줄]
       cta: 버튼 자리 (결제하기)
       href: "#final"
       link: 작은 글 버튼 자리 (카톡)
       link_href: "#final"
-      ask: 질문 자리 한 줄
-      calc: 000원 ÷ 000일 = 하루 0,000원
-      calc_note: 가정 각주 자리
+
+  # [가격 부담] 크리투스 PRICE 원리 (같은 단위 비교, 근거 숫자만)
+  - pattern: t-price
+    bg: dark
+    fields:
+      pill: PRICE
+      main: 가격 질문 메인 <strong>자리</strong>
+      sub: 서브 두 줄 자리예요.<br>부담을 먼저 알아줘요.
+      cmp:
+      - {ours: true, ico: key, name: 우리 클래스 자리, calc: "000,000원 ÷ 000일", val: "0,000원", unit: /하루}
+      - {ico: box, name: 일상 소비 자리, calc: "하루 한 번", val: "0,000원", unit: /하루}
+      concl: 결론 첫 줄 자리<br><strong>둘째 줄 굵게 자리</strong>
+      mpill: 할부 알약 자리
+      mtitle: 할부 카드 제목 자리
+      mval: "월 <b>00,000</b><small>원</small>"
+      mcalc: "000,000원 ÷ 12개월 근거 자리"
+      mnote: 각주 자리 (할부 조건은 결제 화면에서 확인)
+      after: 안내 두 줄 자리.<br><b>둘째 줄 굵게 자리</b>
+      ask: 1년 뒤 질문 자리<br><b>둘째 줄 굵게 자리</b><br>셋째 줄 자리
+      chips:
+      - {k: 소비 자리, v: "0,000원"}
+      - {k: 소비 자리, v: "0,000원"}
+      - {k: 소비 자리, v: "0,000원"}
+      chips_note: 칩 해설 한 줄 자리
+      end: 결론 첫 줄 자리<br>둘째 줄 자리<br><strong>셋째 줄 강조 자리</strong>
+      cta: 버튼 자리 (결제하기)
+      href: "#final"
+      cta_note: "버튼 아래 한 줄 자리 (12개월 할부 · 하루 0,000원)"
 
   # [12 추천 대상]
   - pattern: t-checks
@@ -252,14 +357,15 @@ sections:
       - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리]}
 
   # [13 자주 묻는 질문]
-  - pattern: t-faq
+  - pattern: t-faq2
     bg: warm
     fields:
       main: 질문 메인 자리
       items:
-      - {q: 질문 자리 한 줄이에요, a: "답 자리예요. 한두 줄로 짧게 답해요."}
-      - {q: 질문 자리 한 줄이에요, a: 답 자리예요.}
-      - {q: 질문 자리 한 줄이에요, a: 답 자리예요.}
+      - {i: 1, total: 4, q: "질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b>", a: "답 자리예요. 고객 말투 질문에<br>숫자 하나 이상으로 답해요.<br><br><strong>숫자 0개</strong> 같은 근거 자리"}
+      - {i: 2, total: 4, q: "질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b>", a: "답 자리예요. 세 줄에서 여덟 줄.<br><strong>숫자 0시간</strong> 근거 자리"}
+      - {i: 3, total: 4, q: "질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b>", a: "답 자리예요."}
+      - {i: 4, total: 4, q: "질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b>", a: "답 자리예요."}
 
   # [14 서지영의 생각] 에센셜 s16
   - pattern: t-letter
@@ -277,7 +383,6 @@ sections:
     bg: dark
     fields:
       emoji: hourglass
-      emoji_size: obj
       urgent: 마감 임박 자리
       main: 남은 자리 메인 자리<br><em>둘째 줄 칩 자리</em>
       hl: chip
@@ -297,3 +402,28 @@ sections:
       cta: 버튼 자리 (결제하기, 하나만)
       href: "#final"
       slot: 신청 카드 자리 (날짜 고르기 · 남은 자리 · 결제)<br>지금 페이지의 카드를 그대로 붙여요
+
+  # [하단 고정 바] 프드프 D12 + 이커머스 하단 바. 숫자는 config 진짜 값만(견본은 가짜 값)
+  - pattern: t-sticky
+    fields:
+      line: "1기 정원 회차당 <strong>5명</strong> · 선착순 결제 순 (가짜 값)"
+      left: "남은 자리<strong>0/5</strong>마감 D-00"
+      btn1: 결제하기 자리
+      float: 카톡 문의
+      float_href: "#final"
+      sheet_note: 환불 규정 한 줄 자리 (수업 0일 전까지 100%)
+      sheet_title: 회차 고르기 자리
+      rounds:
+      - {date: "12/12(토) 회차", time: "10:00~17:00", left: 남은 자리 0, pay: "https://www.latpeed.com/products/XiESp/pay?theme=dark"}
+      - {date: "12/19(토) 회차", time: "10:00~17:00", left: 남은 자리 0, pay: "https://www.latpeed.com/products/XiESp/pay?theme=dark"}
+      sum_label: 총 결제 금액 자리
+      sum: "000,000원"
+      monthly: "12개월 할부 시 <strong>월 00,000원</strong>"
+      next_btn: 다음 (주문 확인) 자리
+      btn2: 카톡으로 먼저 묻기 자리
+      href2: "#final"
+      confirm_title: 주문 확인 자리
+      product: 상품 이름 자리
+      agree: 환불 규정에 동의해요 자리 (수업 0일 전 100% · 0일 전 50%)
+      pay_note: 결제는 래피드 결제 화면에서 진행돼요. 이름·휴대폰 번호는 그 화면에서 넣어요 (안내 자리)
+      pay_btn: 결제하러 가기 자리

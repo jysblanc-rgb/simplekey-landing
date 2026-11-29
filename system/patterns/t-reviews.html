@@ -1,0 +1,9 @@
+<!-- meta: bg=white pad=md id=reviews -->
+<!-- 구획 템플릿 t-reviews · 후기 게시판 꼴: 맨 위 총 건수 + 출처 칩(워크샵 현장·카톡·1:1) → 카드(가린 이름·업종·상품 배지·날짜·핵심 줄 굵게·본문·원본 썸네일) → 더 보기. 실제 받은 후기만, 카드마다 출처 표시(「카톡 후기 옮김」 등), 이번 클래스 후기가 아니면 밝힘, 별점(stars)은 고객이 준 점수를 넣는다. 지난 워크샵·카톡 후기 고객은 모두 5점(지영님 11/30 00:38 「다 5점으로 줬다고」). 이름은 후기·포트폴리오 공개 표의 공개 표기대로, 업종은 tags. 원문은 후기·포트폴리오 공개 표에 있는 것만 (프드프 D14·크리투스 리뷰 탭·아누아 B5 원리, 지영님 11/30 00:34) -->
+<div class="tp t-reviews"><span class="tp-type">t-reviews 후기 목록</span><div class="tw">
+  <h2 class="tp-main tp-c" data-slot="메인 1~2줄">{{{main}}}</h2>
+  <div class="rv-top"><b>{{{count}}}</b><span class="rv-chips">{{#sources}}<i>{{.}}</i>{{/sources}}</span></div>
+  <div class="rv-list">{{#items}}<article class="rv"><header><span class="av">{{initial}}</span><div><b>{{name}}</b><small>{{who}} · {{date}}</small></div><span class="badge">{{product}}</span></header><span class="tags">{{#tags}}<i>{{.}}</i>{{/tags}}</span>{{#stars}}<span class="stars" aria-label="별점 {{stars}}">{{stars_txt}}</span>{{/stars}}<p class="hl">{{{head}}}</p><p class="bd">{{{body}}}</p>{{#img}}<img src="{{img}}" alt="" loading="lazy">{{/img}}<p class="src">{{src}}</p></article>{{/items}}</div>
+  {{#more}}<a class="tp-more" href="{{more_href}}">{{more}}<i>›</i></a>{{/more}}
+  {{#fine}}<p class="tp-fine tp-c">{{fine}}</p>{{/fine}}
+</div></div>

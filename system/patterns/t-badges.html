@@ -1,0 +1,8 @@
+<!-- meta: bg=white pad=md id=badges -->
+<!-- 구획 템플릿 t-badges · 신뢰 숫자 배지: 월계관 안 큰 숫자(진짜 기록만) + 작은 이름 + 기준일 각주, 아래 보장 마크 줄(환불 규정 공개 등 약속). (아누아 B6·B10, 티르티르 C5·C7: 배지는 근거가 있을 때만, 기준을 각주로) -->
+<div class="tp t-badges tp-c{{#edge}} edge-{{edge}}{{/edge}}"><span class="tp-type">t-badges 신뢰 배지</span><div class="tw">
+  {{#main}}<h2 class="tp-main" data-slot="메인 1줄">{{{main}}}</h2>{{/main}}
+  <div class="bd" data-slot="월계관 숫자 2~3개">{{#items}}<div class="b"><svg class="lf" viewBox="0 0 24 60" aria-hidden="true"><path d="M20 58C8 50 4 34 8 4" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="6" cy="12" rx="3" ry="6" transform="rotate(-25 6 12)"/><ellipse cx="5" cy="24" rx="3" ry="6" transform="rotate(-35 5 24)"/><ellipse cx="7" cy="36" rx="3" ry="6" transform="rotate(-45 7 36)"/><ellipse cx="11" cy="47" rx="3" ry="6" transform="rotate(-60 11 47)"/></g></svg><div class="v"><b>{{{v}}}</b><span>{{k}}</span></div><svg class="lf r" viewBox="0 0 24 60" aria-hidden="true"><path d="M20 58C8 50 4 34 8 4" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="6" cy="12" rx="3" ry="6" transform="rotate(-25 6 12)"/><ellipse cx="5" cy="24" rx="3" ry="6" transform="rotate(-35 5 24)"/><ellipse cx="7" cy="36" rx="3" ry="6" transform="rotate(-45 7 36)"/><ellipse cx="11" cy="47" rx="3" ry="6" transform="rotate(-60 11 47)"/></g></svg></div>{{/items}}</div>
+  <div class="mk" data-slot="보장 마크 2~3개">{{#marks}}<span>{{.}}</span>{{/marks}}</div>
+  {{#fine}}<p class="tp-fine">{{fine}}</p>{{/fine}}
+</div></div>

@@ -1,0 +1,9 @@
+<!-- meta: bg=white pad=md id=works -->
+<!-- 구획 템플릿 t-works · 수강생 작품 모음: 같은 틀 카드 반복(캡처 + 모서리 제작자 칩 + 제목 + 설명 2줄) → 「더 보러가기」 알약 (프드프 722 D7·D8·D2·D13) -->
+<div class="tp t-works tp-c{{#edge}} edge-{{edge}}{{/edge}}{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-works 작품 모음</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}
+  {{#tag}}<span class="tp-tag">{{tag}}</span>{{/tag}}
+  <h2 class="tp-main" data-slot="메인 1~2줄">{{{main}}}</h2>
+  {{#fine_top}}<p class="tp-fine">{{fine_top}}</p>{{/fine_top}}
+  <div class="wk">{{#items}}<div class="w"><div class="shot"><img src="{{img}}" alt="" loading="lazy">{{#who}}<span class="who">{{who}}</span>{{/who}}</div><h3 data-slot="제목 1줄">{{title}}</h3><p data-slot="서브 2줄·40자 안">{{{desc}}}</p></div>{{/items}}</div>
+  {{#more}}<a class="tp-more" href="{{more_href}}">{{more}}<i>›</i></a>{{/more}}
+</div></div>

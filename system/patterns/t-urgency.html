@@ -6,5 +6,5 @@
   <div class="seats" data-slot="회차별 남은 자리">{{#rounds}}<div class="rd"><b>{{date}}</b><span class="dots">{{#taken}}<i class="x"></i>{{/taken}}{{#left}}<i></i>{{/left}}</span><em>남은 자리 <strong>{{left_n}}</strong> / {{cap}}</em></div>{{/rounds}}</div>
   {{#deadline}}<div class="cd" data-deadline="{{deadline}}" data-slot="카운트다운"><span>{{deadline_label}}</span><b><i data-u="d">0</i>일 <i data-u="h">00</i>:<i data-u="m">00</i>:<i data-u="s">00</i></b></div>{{/deadline}}
   {{#recent}}<p class="recent" data-slot="최근 신청 1줄(진짜 데이터일 때만)">{{recent}}</p>{{/recent}}
-  {{#cta}}<a class="tp-btn" href="{{href}}" data-od-cta="urgency">{{cta}}</a>{{/cta}}
+  {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="urgency">{{cta}}</a>{{/cta}}
 </div></div>

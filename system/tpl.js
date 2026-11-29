@@ -8,5 +8,37 @@
     els.forEach(function(e){ stagger(e); io.observe(e); }); }
   function cd(){ document.querySelectorAll('.cd[data-deadline]').forEach(function(c){ var end=new Date(c.getAttribute('data-deadline')).getTime(); function tick(){ var s=Math.max(0,Math.floor((end-Date.now())/1000)); var v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60}; c.querySelectorAll('[data-u]').forEach(function(n){ var u=n.getAttribute('data-u'); n.textContent=u==='d'?v.d:String(v[u]).padStart(2,'0'); }); } tick(); setInterval(tick,1000); }); }
   document.addEventListener('DOMContentLoaded',cd); if(document.readyState!=='loading')cd();
+
+  /* 하단 고정 바: 첫 화면 버튼을 지나면 올라옴 / 탭: 지금 보는 구획에 밑줄 */
+  function bars(){ var st=document.querySelector('.tp-sticky'); var hb=document.querySelector('.t-hero .tp-btn');
+    if(st){ var f=function(){ var y=hb?hb.getBoundingClientRect().bottom:200; st.classList.toggle('show', y<0); }; addEventListener('scroll',f,{passive:true}); f(); }
+    var tabs=document.querySelector('.t-tabs'); if(tabs){ var links=[].slice.call(tabs.querySelectorAll('a')), bar=tabs.querySelector('.bar');
+      var g=function(){ var cur=links[0]; links.forEach(function(a){ var t=document.getElementById(a.getAttribute('data-to')); if(t&&t.getBoundingClientRect().top<120)cur=a; }); links.forEach(function(a){a.classList.toggle('on',a===cur)}); bar.style.left=cur.offsetLeft+'px'; bar.style.width=cur.offsetWidth+'px'; };
+      addEventListener('scroll',g,{passive:true}); g(); } }
+  function sheetStep(sh,n){ sh.querySelectorAll('.pg').forEach(function(p,i){ p.hidden=(i!==n-1); }); sh.querySelectorAll('.steps3 li').forEach(function(l,i){ l.classList.toggle('on',i<=n-1); }); }
+  document.addEventListener('change',function(e){ var sh=e.target.closest('.tp-sheet'); if(!sh)return;
+    if(e.target.name==='tp-round'){ sh.querySelector('.go2').disabled=false; sh.querySelector('.o-round').textContent=e.target.value; sh.dataset.pay=e.target.dataset.pay||''; }
+    if(e.target.classList.contains('ag')){ var b=sh.querySelector('.go3'); b.classList.toggle('off',!e.target.checked); b.href=e.target.checked?(sh.dataset.pay||'#'):'#'; } });
+  document.addEventListener('click',function(e){ var sh=e.target.closest('.tp-sheet'); if(sh){ if(e.target.closest('.go2')){ sheetStep(sh,2); return; } if(e.target.closest('.back')){ sheetStep(sh,1); return; } } });
+  document.addEventListener('DOMContentLoaded',function(){ if(document.querySelector('.tp-sheet')){ document.querySelectorAll('.nav .nav-cta,.nav a[href="#apply"]').forEach(function(a){ a.setAttribute('data-sheet','open'); }); } });
+  document.addEventListener('click',function(e){ var t=e.target.closest('[data-sheet]'); if(!t)return; var sh=document.querySelector('.tp-sheet'); if(!sh)return; var o=t.getAttribute('data-sheet')==='open'; if(o){ e.preventDefault(); sheetStep(sh,1); } else { var ag=sh.querySelector('.ag'); if(ag){ ag.checked=false; var g3=sh.querySelector('.go3'); if(g3){ g3.classList.add('off'); g3.setAttribute('href','#'); } } } sh.classList.toggle('open',o); sh.setAttribute('aria-hidden',o?'false':'true'); });
+  document.querySelectorAll('.t-faq2 .dots').forEach(function(d){ var n=+d.dataset.n,t=+d.dataset.t; for(var i=1;i<=t;i++){ var e=document.createElement('i'); if(i===n)e.className='on'; d.appendChild(e);} });
+
+  function won(n){ return Number(n).toLocaleString('ko-KR')+'원'; }
+  function bindConfig(){ var sh=document.querySelector('.tp-sheet[data-config]'); if(!sh)return;
+    fetch(sh.getAttribute('data-config'),{cache:'no-store'}).then(function(r){return r.json();}).then(function(c){
+      var cap=c.capacity||0, now=Date.now(), opts=sh.querySelector('.opts'), first=null, h='';
+      (c.sessions||[]).forEach(function(s){ var left=Math.max(0,cap-(s.sold||0)); var dl=s.deadline?Date.parse(s.deadline):0; var shut=left<=0||(dl&&dl<now)||!s.pay_url;
+        if(!shut&&!first)first={s:s,dl:dl,left:left};
+        h+='<label class="opt'+(shut?' off':'')+'"><input type="radio" name="tp-round" value="'+s.label+'" data-pay="'+(s.pay_url||'')+'"'+(shut?' disabled':'')+'><span class="d">'+s.label+'<small>'+(s.time||'')+(s.deadline_label?' · 결제 마감 '+s.deadline_label:'')+'</small></span><span class="r">'+(shut?'마감':'남은 자리 '+left+' / '+cap)+'</span></label>'; });
+      if(opts&&h)opts.innerHTML=h;
+      if(c.price_now){ sh.querySelectorAll('.sum b, .ord dd:nth-of-type(3)').forEach(function(e){ e.textContent=won(c.price_now); });
+        if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=c.installment_months+'개월 할부 시 월 '+m; }); } }
+      if(c.product){ var pd=sh.querySelector('.ord dd'); if(pd)pd.textContent=c.product; }
+      var info=document.querySelector('.tp-sticky .info');
+      if(info){ if(first){ var d=Math.max(0,Math.ceil((first.dl-now)/86400000)); info.innerHTML='남은 자리<strong>'+first.left+'/'+cap+'</strong>'+(first.dl?'마감 D-'+d:''); } else info.innerHTML='<strong>전 회차 마감</strong>'; }
+    }).catch(function(){}); }
+  if(document.readyState!=='loading')bars(); else document.addEventListener('DOMContentLoaded',bars);
+  if(document.readyState!=='loading')bindConfig(); else document.addEventListener('DOMContentLoaded',bindConfig);
   if(document.readyState!=='loading')go(); else document.addEventListener('DOMContentLoaded',go);
 })();
