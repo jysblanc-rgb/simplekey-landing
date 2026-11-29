@@ -147,7 +147,7 @@ sections:
       - {yr: 지금, body: "<strong>그 결과!</strong>현재는<br>내가 워크숍에 들어가 있어도, 여행을 가 있어도<strong>나머지 일은 멈추지 않습니다</strong><strong>한때 연구개발·미팅의 약 80%와 마케팅까지 직원에게 넘겼습니다</strong><strong>지금은 미팅 1건 준비 1시간과 정리 30분이 사라졌고, 미팅 10분 전에 AI가 브리핑을 먼저 보내 줍니다</strong>"}
       - {body: "일을 다 하는 사람에서<strong>시스템을 만드는 사람으로</strong><small>이번 클래스의 결과는 아닙니다</small><br><br>저는 이 길을 먼저 돌아왔지만,<br><b>대표님은 그렇게 고생할 필요 없습니다</b>"}
 
-  # [8 증거·사회적 증거] L138~L157 · 이름·업체명은 후기·포트폴리오 표 정본 공개 표기대로(지영님 11/30 01:06 「이름 기업명 다 넣어야지」): 라트로프·웰니스엠에스·굿필마케팅 실명 ✅, 멜루나는 표기 비○○슨 유지, 프로벨은 실명 ❌(이커머스 대표님), P사는 익명만. 캡처 = 공유 드라이브 「7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본
+  # [8 증거·사회적 증거] L138~L157 · 이름·업체명은 후기·포트폴리오 표 정본 공개 표기대로(지영님 11/30 01:06 「이름 기업명 다 넣어야지」): 라트로프·웰니스엠에스·굿필마케팅 실명 ✅, 멜루나는 표기 비○○슨 유지(캡처의 실명·「10배 이상」 줄은 판정 대기라 흐림, 부록 0번 예외), 프로벨은 실명 ❌(이커머스 대표님), P사는 익명만. 캡처 = 공유 드라이브 「7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본
   - pattern: t-case
     bg: dark
     fields:
@@ -162,7 +162,7 @@ sections:
       count: "★ 5.0"
       sources: [카톡 후기]
       items:
-      - {initial: 김, name: 비○○슨 김두한 대표님, who: 혼자 일하는 이커머스 대표님, date: "2026.10.01", stars: 5, stars_txt: "★★★★★", tags: [이커머스, 1인], head: "진짜 능력있는 경력자 직원 2~3명 데리고 있는거 같아요.", img: /assets/oneday-v13/rv-melluna.jpg, img_full: true, src: 카톡 후기 원본}
+      - {initial: 비, name: 비○○슨 대표님, who: 혼자 일하는 이커머스 대표님, date: "2026.10.01", stars: 5, stars_txt: "★★★★★", tags: [이커머스, 1인], head: "진짜 능력있는 경력자 직원 2~3명 데리고 있는거 같아요.", img: /assets/oneday-v13/rv-melluna.jpg, img_full: true, src: 카톡 후기 원본}
       - {initial: 황, name: 라트로프 황규형 대표님, who: 쇼핑몰 대표님, date: "2025.05.25", stars: 5, stars_txt: "★★★★★", tags: [쇼핑몰], head: "메뉴얼도 시스템도 없이 꾸역꾸역 일을 해나가던,, 저희를 구해주셨습니다", img: /assets/oneday-v13/rv-latrof.jpg, img_full: true, src: 카톡 후기 원본}
       - {initial: 정, name: 웰니스엠에스 정재훈 대표님, who: 건기식 대표님, stars: 5, stars_txt: "★★★★★", tags: [건기식], head: "진짜 핵심은 \"툴이 아니라 시스템\"이라는 걸 느꼈어요", img: /assets/oneday-v13/rv-wellness.jpg, img_full: true, src: 카톡 후기 원본}
   - pattern: t-flip
