@@ -56,6 +56,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="od-layout">
 <main class="od-main">
 <section id="slotbar" class="sec bg-dark pad-md" data-pattern="t-slotbar">
+<!-- tags: 역할 = 00 연결(다리) · 재료 꼴 = 견본 전용 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-slotbar · 견본 페이지 맨 위 띠(자리 표시 켜기/끄기). 실제 페이지에는 넣지 않는다 -->
 <div class="tp-slotbar"><span>디자인 견본 · 가짜 카피 · 점선 칸 = 메인/서브 자리</span><button type="button" onclick="document.body.classList.toggle('tpl-slots')">자리 표시 켜기/끄기</button></div>
 <script>document.body.classList.add('tpl-slots')</script>
@@ -63,6 +64,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="top" class="sec bg-dark pad-md" data-pattern="t-hero">
+<!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 질문·사진 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-hero · 첫 화면: 사람 사진 배경 + 꼬리표 1 + 메인 2줄 + 서브 1줄 + 버튼 1. 한 화면 안에 끝남 (리얼코치 P1: 메인 28px 2~4줄 26~35자, 서브 18px 1~2줄) -->
 <div class="tp t-hero"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·얼굴 폭 18% 안)"><span class="tp-type">t-hero 첫 화면</span>
   <div class="tw">
@@ -80,6 +82,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="facts" class="sec bg-white pad-md" data-pattern="t-facts">
+<!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
 <div class="tp t-facts"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름"><li><b>12/12 · 12/19</b>날짜 자리</li><li><b>회차당 0명</b>인원 자리</li><li><b>1기 00만 원</b>값 자리</li></ul></div></div>
 
@@ -87,12 +90,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="tabs" class="sec bg-white pad-md" data-pattern="t-tabs">
+<!-- tags: 역할 = 00 연결(다리) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-tabs · 상단 고정 탭: 소개 / 커리큘럼 / 후기 / 안내. 스크롤하면 위에 붙고 지금 보는 구획 탭에 밑줄 (프드프 722 D15) -->
 <nav class="tp t-tabs" data-slot="고정 탭 4개"><a href="#top" data-to="top">소개</a><a href="#steps" data-to="steps">커리큘럼</a><a href="#proof" data-to="proof">후기(0)</a><a href="#info" data-to="info">안내</a><i class="bar"></i></nav>
 
 </section>
 
 <section id="quote" class="sec bg-warm pad-md" data-pattern="t-quote">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 고객 말 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-quote · 증거 한 장: 숫자 든 고객 말 3줄, 숫자 하나만 오렌지 (리얼코치 메인 2번) -->
 <div class="tp t-quote tp-c"><span class="tp-type">t-quote 증거 한 장</span><div class="tw">
   
@@ -103,6 +108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="results" class="sec bg-warm pad-md" data-pattern="t-results">
+<!-- tags: 역할 = 07 증거(증거)·04 솔루션(답) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-results · 숫자 결과 카드: 큰 번호 + 숫자 든 굵은 제목 2~3줄 + 회색 설명 2~3줄 + 오른쪽 위 그림 (리얼코치 P6) -->
 <div class="tp t-results hl-chip"><span class="tp-type">t-results 숫자 결과 카드</span><div class="tw">
   
@@ -116,6 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="profile" class="sec bg-dark pad-md" data-pattern="t-profile">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 사진·숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-profile · 만든 사람: 어두운 배경 + 누끼 인물 오른쪽 아래(폭 55%·얼굴 폭 21~27%) + 왼쪽에 메인·이력 + 숫자 칩 3칸 (핏크닉 I2·I3, 이미지-패턴-분해표 인물 사용 규칙) -->
 <div class="tp t-profile"><span class="tp-type">t-profile 만든 사람</span><div class="tw">
   <div class="stage"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·폭 55%)">
@@ -127,6 +134,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="ask" class="sec bg-warm pad-md" data-pattern="t-bubbles">
+<!-- tags: 역할 = 02 문제 공감(공감) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-bubbles · 문제 공감: 메인 1줄 + 말풍선 3개(각 1줄) + 결론 한 줄 굵게 (공여사 s03, 핏크닉 F13 질문 먼저) -->
 <div class="tp t-bubbles tp-c"><span class="tp-type">t-bubbles 말풍선</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/sweat.png" alt="" loading="lazy">
   <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">메인 자리 <b>열세 자예요</b></h2>
@@ -138,6 +146,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="chain" class="sec bg-white pad-md" data-pattern="t-chain">
+<!-- tags: 역할 = 02 문제 공감(공감) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-chain · 실패가 쌓이는 원 3개 (리얼코치 p20-8 회색 원 → 회색 원 → 검은 원 ✕ + 강조 상자, 핏크닉 과일 #10·쇼츠 #8 원인 3칸 ▼). 역할 02 문제 공감 · 재료 꼴 목록. 원은 점점 진해지고 마지막에 ✕, 아래 상자 한 줄이 결론. 직관성: 원 하나에 4~10자, 결론 1줄 -->
 <div class="tp t-chain tp-c"><span class="tp-type">t-chain 실패 원 3개</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">실패 원 메인 자리<br><b>둘째 줄 굵게 자리</b></h2>
@@ -150,6 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
 <div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-minutes.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
 
@@ -157,6 +167,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="flip" class="sec bg-white pad-md" data-pattern="t-flip">
+<!-- tags: 역할 = 03 격화·반론선제(반전)·04 솔루션(답) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
 <div class="tp t-flip tp-c hl-under"><span class="tp-type">t-flip 반전</span><div class="tw">
   <div class="guess" data-slot="오답 후보 알약 2~3개"><s>오답 후보 1</s><s>오답 후보 2</s></div>
@@ -171,6 +182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="vs" class="sec bg-warm pad-md" data-pattern="t-vs">
+<!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 비교 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-vs · 두 칸 대비: 왼쪽 회색(남·과거) / 오른쪽 흰+오렌지 테두리(우리·지금). 긴 설명을 그림 하나로 (리얼코치 P9, 핏크닉 F16·부동산 VS) -->
 <div class="tp t-vs tp-c hl-chip"><span class="tp-type">t-vs 두 칸 대비</span><div class="tw"><i class="tp-line"></i>
   
@@ -183,6 +195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
 <div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-inquiry-board.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
 
@@ -190,6 +203,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="steps" class="sec bg-white pad-md" data-pattern="t-steps">
+<!-- tags: 역할 = 06 프로세스(과정) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-steps · 번호 단계(커리큘럼): 세로 선으로 잇고 번호 동그라미 + 얻는 것 굵게 + 하는 일 작게 + 시간 칩 (핏크닉 F8·F10) -->
 <div class="tp t-steps"><span class="tp-type">t-steps 번호 단계</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/alarm.png" alt="" loading="lazy">
   <span class="tp-tag">CURRICULUM</span>
@@ -202,6 +216,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="lit" class="sec bg-warm pad-md" data-pattern="t-lit">
+<!-- tags: 역할 = 06 프로세스(과정) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-lit · 켜진 카드 하나: 단계 3칸 중 하나만 오렌지 테두리로 켜고 나머지는 흐리게, 사이에 ↓ (리얼코치 /18·/19 켜진 카드) -->
 <div class="tp t-lit tp-c"><span class="tp-type">t-lit 켜진 카드</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
@@ -212,6 +227,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="grid2" class="sec bg-white pad-md" data-pattern="t-grid2">
+<!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 질문·목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-grid2 · 2×2 카드: 자가진단 메모지(테이프 + LEVEL 라벨 + 한 줄) 또는 증정 자료(위 큰 그림 + 번호 원 + 이름). kind: memo | bonus (프드프 722 D9·D10) -->
 <div class="tp t-grid2 tp-c k-memo hl-chip"><span class="tp-type">t-grid2 2×2 카드</span><div class="tw">
   
@@ -224,6 +240,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="proof" class="sec bg-warm pad-md" data-pattern="t-proof">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-proof · 캡처 속 고객 프로필 얼굴·이름은 반드시 흐림·가림(이미지 패턴 I5·R4, 후기·포트폴리오 공개 표 기준) · 캡처 증거: 폰 틀 안 원본 캡처 + 볼 곳 오렌지 네모 + 아래 숫자 한 줄, 옆으로 넘김. 위엔 주장 한 문장만 (리얼코치 P10·P11, 핏크닉 F4·F5) -->
 <div class="tp t-proof"><span class="tp-type">t-proof 캡처 증거</span><div class="tw">
   <span class="tp-tag">REVIEW</span>
@@ -239,6 +256,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="case" class="sec bg-dark pad-md" data-pattern="t-case">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 숫자·캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
 <!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
 <div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
@@ -251,6 +269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="numgrid" class="sec bg-white pad-md" data-pattern="t-numgrid">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-numgrid · 같은 틀 반복: 업종별 숫자 칸 2열. 칸마다 누구(작게) + 전→후 숫자(뒤 숫자만 오렌지) (핏크닉 F14·F16) -->
 <div class="tp t-numgrid tp-c"><span class="tp-type">t-numgrid 숫자 칸</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">업종별 결과 메인 자리<br><b>둘째 줄 굵게 자리</b></h2>
@@ -262,6 +281,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="showcase" class="sec bg-dark pad-md" data-pattern="t-showcase">
+<!-- tags: 역할 = 07 증거(증거)·06 프로세스(과정) · 재료 꼴 = 사진·영상 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-showcase · 결과물 쇼케이스: 구획 머리(3D 아이콘 + 작은 「몇 교시 실습」 라벨 + 큰 제목) → 큰 화면 위에 작은 화면을 엇갈려 겹친 결과물(영상은 자동재생 무음) + 모서리 「1기 수강생 ○*○님 제작」 칩 → 굵은 성과 한 줄 → 회색 면책 한 줄. 블록마다 반복 (프드프 722 D1·D2·D3·D4·D5·D13·D16) -->
 <div class="tp t-showcase hl-chip"><span class="tp-type">t-showcase 결과물</span><div class="tw">
   <h2 class="tp-main tp-c" data-slot="메인 2줄·줄당 12자">결과물 메인 자리<br><em>칩 강조 자리예요</em></h2>
@@ -291,6 +311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="works" class="sec bg-warm pad-md" data-pattern="t-works">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 사진·영상 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-works · 수강생 작품 모음: 같은 틀 카드 반복(캡처 + 모서리 제작자 칩 + 제목 + 설명 2줄) → 「더 보러가기」 알약 (프드프 722 D7·D8·D2·D13) -->
 <div class="tp t-works tp-c"><span class="tp-type">t-works 작품 모음</span><div class="tw">
   <span class="tp-tag">WORKS</span>
@@ -304,6 +325,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="reviews" class="sec bg-white pad-md" data-pattern="t-reviews">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 고객 말·캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
 <!-- 구획 템플릿 t-reviews · 후기 게시판 꼴: 맨 위 총 건수 + 출처 칩(워크샵 현장·카톡·1:1) → 카드(가린 이름·업종·상품 배지·날짜·핵심 줄 굵게·본문·원본 썸네일) → 더 보기. 실제 받은 후기만, 카드마다 출처 표시(「카톡 후기 옮김」 등), 이번 클래스 후기가 아니면 밝힘, 별점(stars)은 고객이 준 점수를 넣는다. 지난 워크샵·카톡 후기 고객은 모두 5점(지영님 11/30 00:38 「다 5점으로 줬다고」). 이름은 후기·포트폴리오 공개 표의 공개 표기대로, 업종은 tags. 원문은 후기·포트폴리오 공개 표에 있는 것만 (프드프 D14·크리투스 리뷰 탭·아누아 B5 원리, 지영님 11/30 00:34) -->
 <div class="tp t-reviews"><span class="tp-type">t-reviews 후기 목록</span><div class="tw">
@@ -318,6 +340,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="story" class="sec bg-warm pad-md" data-pattern="t-story">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-story · 서사: 장마다 연도 꼬리표 + 장면 사진 1장 + 3~4줄, 장 사이 따옴표 한 줄 띠, 끝에 연도별 숫자 3칸 (공여사 창업자 스토리, 핏크닉 F16) -->
 <div class="tp t-story"><span class="tp-type">t-story 서사</span><div class="tw">
   <span class="tp-tag">STORY</span>
@@ -331,6 +354,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="points" class="sec bg-dark pad-md" data-pattern="t-points">
+<!-- tags: 역할 = 04 솔루션(답)·05 신뢰 · 재료 꼴 = 목록·사진 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-points · 의심해도 좋다: 메인 한 줄(테두리 알약) + Point 카드(위에 사진·캡처 + 라벨 + 제목 1~2줄) (리얼코치 /20 10번, /19 의심) -->
 <div class="tp t-points tp-c hl-pill"><span class="tp-type">t-points 포인트 카드</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄·13자 안"><em>메인 자리 열두 자예요</em></h2>
@@ -341,6 +365,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="badges" class="sec bg-white pad-md" data-pattern="t-badges">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-badges · 신뢰 숫자 배지: 월계관 안 큰 숫자(진짜 기록만) + 작은 이름 + 기준일 각주, 아래 보장 마크 줄(환불 규정 공개 등 약속). (아누아 B6·B10, 티르티르 C5·C7: 배지는 근거가 있을 때만, 기준을 각주로) -->
 <div class="tp t-badges tp-c"><span class="tp-type">t-badges 신뢰 배지</span><div class="tw">
   
@@ -353,6 +378,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="offer" class="sec bg-warm pad-md" data-pattern="t-offer">
+<!-- tags: 역할 = 08 오퍼(오퍼) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-offer · was(취소선)는 그 값에 실제로 판 적이 있을 때만, 아니면 next(다음 기수 예고)를 쓴다(전자상거래법 거짓 할인, 구매유도-표시-조사.md) · 오퍼: 포함 쌓기(그림 + 번호 + 이름 + 한 줄) → 값 카드(어둡게, 취소선 정가, 버튼 1) → 셈 카드(색 상자) (세모 s04, CCFM 16, 핏크닉 F10) -->
 <div class="tp t-offer tp-c hl-chip"><span class="tp-type">t-offer 오퍼</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/books.png" alt="" loading="lazy"><span class="tp-hot">1기 가격 안내 자리</span>
   
@@ -367,6 +393,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="price" class="sec bg-dark pad-md" data-pattern="t-price">
+<!-- tags: 역할 = 08P 가격 부담(가격) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-price · 가격 부담: PRICE 알약 → 질문 메인 → 서브 2줄 → 세로선 → 같은 단위 비교 카드 2개(왼쪽 우리 = 오렌지 테두리, 오른쪽 일상 소비) → 결론 2줄 → 흰 카드 하나에 「월 ○○원」 페이지 최대 숫자 + 근거 식 → 「1년 뒤에도」 질문 → 일상 소비 칩 3개 → 결론 3줄 → 버튼 + 아래 한 줄. 단위는 같게(하루 대 하루), 근거 숫자만 (크리투스 169541 PRICE 원리, 「1일 대 1년」 비교는 쓰지 않음) -->
 <div class="tp t-price tp-c"><span class="tp-type">t-price 가격 부담</span><div class="tw">
   <span class="tp-pill pill-s">PRICE</span>
@@ -393,6 +420,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="checks" class="sec bg-white pad-md" data-pattern="t-checks">
+<!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-checks · 이런 분께 추천: 메인 2줄 + 체크 카드 3~5장(굵게 1~2줄) (리얼코치 메인 8번, 핏크닉 F10) -->
 <div class="tp t-checks tp-c"><span class="tp-type">t-checks 체크 카드</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
@@ -403,6 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="notfor" class="sec bg-warm pad-md" data-pattern="t-notfor">
+<!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-notfor · 신청하지 마세요: 꽉 찬 어두운 큰 카드(번호 + 제목 2줄 + 가로줄 + 설명 2~3줄, 마지막 문장 굵게) (리얼코치 P14) -->
 <div class="tp t-notfor tp-c"><span class="tp-type">t-notfor 안 맞는 분</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/stop.png" alt="" loading="lazy">
   <p class="tp-sub" style="margin:0 0 6px" data-slot="서브 1줄(앞 꼬리)">앞 꼬리 자리 한 줄</p>
@@ -414,6 +443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="info" class="sec bg-white pad-md" data-pattern="t-info">
+<!-- tags: 역할 = 08 오퍼(오퍼)·11 신청(행동) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-info · 안내: 소제목 + 줄 목록 카드 2~4장 (본이 없는 구획: 리얼코치 P3 「구획 하나 = 한 가지 말」만 적용) -->
 <div class="tp t-info tp-c"><span class="tp-type">t-info 안내</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">안내 메인 자리</h2>
@@ -424,6 +454,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="relief" class="sec bg-warm pad-md" data-pattern="t-relief">
+<!-- tags: 역할 = 12 FAQ(걱정 해소) · 재료 꼴 = 질문·숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-relief · 걱정 해소 사슬 (핏크닉 부동산1_02 「걱정마세요!」 + 꼬리 달린 검은 칸 2개가 숫자로 부담을 하나씩 깎음, 외주 #3~4 「걱정 NO」). 역할 12 걱정 해소 · 재료 꼴 질문+숫자. 걱정 한 줄(회색 말풍선) → 큰 안심 한 단어 → 꼬리 달린 칸 2~3개(칸마다 숫자 하나). 직관성: 칸 하나 = 부담 하나 -->
 <div class="tp t-relief tp-c"><span class="tp-type">t-relief 걱정 해소</span><div class="tw">
   <p class="worry" data-slot="걱정 1줄(고객 속말)">걱정 한 줄 자리 (고객 속말)</p>
@@ -437,6 +468,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="faq" class="sec bg-warm pad-md" data-pattern="t-faq2">
+<!-- tags: 역할 = 12 FAQ(걱정 해소) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-faq2 · 자주 묻는 질문(펼친 채 한 질문씩): 점 진행 표시 → 큰 「Q.」 → 질문 2줄(불안 낱말 굵게, 가운데) → ANSWER 알약 → 흰 답 카드(왼쪽 정렬, 숫자 하나 이상) → 넉넉한 간격. 접지 않음 (크리투스 169541 FAQ 원리) -->
 <div class="tp t-faq2 tp-c"><span class="tp-type">t-faq2 질문</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">질문 메인 자리</h2>
@@ -447,6 +479,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="letter" class="sec bg-white pad-md" data-pattern="t-letter">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-letter · 편지: 큰 따옴표 + 문단(2~4줄씩, 문단 사이 넉넉히) + 가운데 핵심 한두 줄만 색 상자 + 맺음 한 줄 (에센셜 s16 인용 선언) -->
 <div class="tp t-letter"><span class="tp-type">t-letter 편지</span><div class="tw">
   
@@ -459,6 +492,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="statement" class="sec bg-white pad-md" data-pattern="t-statement">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰)·03 반전 · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-statement · 한 문장 한 화면 (크리투스 K2 선언, 핏크닉 F8 세로선이 스크롤을 끔). 역할 05 신뢰·03 반전 · 재료 꼴 긴 글. 문장 하나씩 가운데, 사이 세로선과 넉넉한 빈칸. 강조 문장은 em(오렌지)·b(크게). 확정 글(예: 서지영의 생각)을 글자 그대로 한 줄씩 끊어 올림. 직관성: 한 화면에 한 문장만 -->
 <div class="tp t-statement tp-c"><span class="tp-type">t-statement 한 문장 한 화면</span><div class="tw">
   <span class="tp-pill pill-s" data-slot="구획 이름">구획 이름 자리</span>
@@ -471,6 +505,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="urgency" class="sec bg-dark pad-md" data-pattern="t-urgency">
+<!-- tags: 역할 = 10 긴급성·타이밍(마감) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-urgency · 마감·남은 자리: 마감 임박 알약 + 회차별 남은 자리 점(●●●○○) + 결제 마감까지 카운트다운 + 최근 신청 한 줄. 숫자는 config.json 진짜 값만(지어내면 전자상거래법 다크패턴) (핏크닉 F15, 이커머스 남은 수량) -->
 <div class="tp t-urgency tp-c hl-chip"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
   <span class="tp-hot">마감 임박 자리</span>
@@ -487,6 +522,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="final" class="sec bg-orange pad-md" data-pattern="t-final">
+<!-- tags: 역할 = 13 클로징(행동)·11 신청(행동) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-final · 마지막: 회색 상자 한 줄 → 큰 질문 2줄 → 버튼 1개 → 신청 카드 (리얼코치 P12, 핏크닉 F15) -->
 <div class="tp t-final tp-c"><span class="tp-type">t-final 마지막</span><div class="tw">
   <div class="box" data-slot="서브 1줄(회색 상자)">회색 둥근 상자 안 한 줄 자리</div>
@@ -501,6 +537,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="sticky" class="sec bg-white pad-md" data-pattern="t-sticky">
+<!-- tags: 역할 = 11 신청·리드폼(행동) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
 <a class="tp-float" href="#final" data-od-kakao="float" rel="noopener" aria-label="카톡 문의"><span>카톡 문의</span></a><div class="tp-sticky" data-slot="하단 고정 바">
   <p class="line"><span class="av"><i></i><i></i><i></i></span>1기 정원 회차당 <strong>5명</strong> · 선착순 결제 순 (가짜 값)</p>
