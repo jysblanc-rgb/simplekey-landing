@@ -11,7 +11,7 @@
 
   /* 하단 고정 바: 첫 화면 버튼을 지나면 올라옴 / 탭: 지금 보는 구획에 밑줄 */
   function bars(){ var st=document.querySelector('.tp-sticky'); var hb=document.querySelector('.t-hero .tp-btn');
-    if(st){ var f=function(){ var y=hb?hb.getBoundingClientRect().bottom:200; st.classList.toggle('show', y<0); }; addEventListener('scroll',f,{passive:true}); f(); }
+    if(st){ var f=function(){ var y=hb?hb.getBoundingClientRect().bottom:200; st.classList.toggle('show', y<0); var fl=document.querySelector('.tp-float'); if(fl)fl.classList.toggle('show', y<0); }; addEventListener('scroll',f,{passive:true}); f(); }
     var tabs=document.querySelector('.t-tabs'); if(tabs){ var links=[].slice.call(tabs.querySelectorAll('a')), bar=tabs.querySelector('.bar');
       var g=function(){ var cur=links[0]; links.forEach(function(a){ var t=document.getElementById(a.getAttribute('data-to')); if(t&&t.getBoundingClientRect().top<120)cur=a; }); links.forEach(function(a){a.classList.toggle('on',a===cur)}); bar.style.left=cur.offsetLeft+'px'; bar.style.width=cur.offsetWidth+'px'; };
       addEventListener('scroll',g,{passive:true}); g(); } }
@@ -38,7 +38,7 @@
         if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=c.installment_months+'개월 할부 시 월 '+m; });
           if(sh.getAttribute('data-price-view')==='monthly'){ var sm=sh.querySelector('.sum'); if(sm)sm.innerHTML='<span>'+c.installment_months+'개월 할부 시</span><b>월 '+m+'</b>'; var mo=sh.querySelector('.mo'); if(mo)mo.textContent='총 '+won(c.price_now)+(sh.getAttribute('data-mo-note')?' · '+sh.getAttribute('data-mo-note'):''); } } }
       if(c.product){ var pd=sh.querySelector('.ord dd'); if(pd)pd.textContent=c.product; }
-      window.__tpCfg=c;
+      window.__tpCfg=c; document.body.classList.toggle('no-was', c.show_was===false);
       (c.sessions||[]).forEach(function(s){ var left=Math.max(0,cap-(s.sold||0)); var dl=s.deadline?Date.parse(s.deadline):0; var shut=left<=0||(dl&&dl<now)||!s.pay_url;
         document.querySelectorAll('.t-pricebox [data-sid="'+s.id+'"]').forEach(function(li){ li.classList.toggle('off',shut); var lf=li.querySelector('.lf'); if(lf)lf.textContent=shut?'마감':'남은 자리 '+left+' / '+cap; });
         document.querySelectorAll('.t-urgency .rd[data-sid="'+s.id+'"]').forEach(function(rd){ var d=rd.querySelector('.dots'); if(d){ var h=''; for(var i=0;i<cap;i++)h+=i<(cap-left)?'<i class="x"></i>':'<i></i>'; d.innerHTML=h; } var st=rd.querySelector('em strong'); if(st)st.textContent=shut?0:left; }); });

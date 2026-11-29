@@ -154,7 +154,8 @@ sections:
       items:
       - {before: 이커머스 대표님 · 위임 시스템 컨설팅 사례, when: 약 1년 반 만에, big: "연 10억대 → 80억대", quote: "「심플키 잡고 들어간게 신의한수였던거같아요」", img: /assets/oneday-v13/case-probel.jpg, clip: "0 0 0 0"}
       - {before: 뷰티 · 5인 (P사), when: 약 1.5개월 만에, big: "월 매출 7억 → 21억", note: 업무 효율 5배}
-      - {before: 마케팅 회사 · 굿필마케팅 이혜림 대표님, when: 컨설팅 뒤, big: "신입 교육 3달 → 2주", fine: "컨설팅 사례이며, 이번 클래스의 결과가 아닙니다"}
+      - {before: 마케팅 회사 · 굿필마케팅 이혜림 대표님, when: 컨설팅 뒤, big: "신입 교육 3달 → 2주"}
+      foot: "컨설팅 사례이며, 이번 클래스의 결과가 아닙니다"
   - pattern: t-reviews
     bg: white
     fields:
