@@ -71,3 +71,4 @@ sessions: ["1212", "1219"]
 capacity: 5
 defaults:
   t-profile: {photo: /assets/founder-cutout.png}
+  t-hero: {info: "12/12·12/19(토) · 월 82,500원(12개월 할부)"}

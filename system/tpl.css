@@ -807,3 +807,10 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* v20 검수 반영: 제목 낱말 안 끊기, 카톡 버튼 하단 바 바로 위로 작게 */
 .tp-main,.t-hero .tp-main{word-break:keep-all}
 .tp-float{width:48px;height:48px;font-size:11px;bottom:calc(104px + env(safe-area-inset-bottom,0px))}
+
+/* v21 묶음 검수 디자인 몫: t-flip 서브 순서, 카톡 버튼 하단 바 안, 첫 화면 정보 한 줄 */
+.t-flip .tp-sub.pre{margin:14px 0 0}
+.tp-float{display:none!important}
+.tp-sticky .bt:has(.kk){grid-template-columns:1fr 1.7fr 52px}
+.tp-sticky .bt .kk{height:50px;border-radius:12px;background:var(--tp-kakao);color:var(--tp-ink);font-size:11px;font-weight:800;line-height:1.2;text-align:center;padding:0 4px}
+.t-hero .hinfo{margin:12px 0 0;font-size:14px;font-weight:700;color:var(--tp-white);opacity:.92}

@@ -249,6 +249,8 @@ def main():
         for d in [f] + [x for v in f.values() if isinstance(v, list) for x in v if isinstance(x, dict)]:
             if isinstance(d.get("before"), str):   # t-case 라벨: 틀이 [ ] 를 붙이니 카피의 [ ] 는 뗌
                 d["before"] = d["before"].strip().lstrip("[").rstrip("]")
+        if pat == "t-flip" and isinstance(f.get("sub"), str) and re.search(r"아니라[.,]?$", f["sub"].strip()) and not f.get("pre"):
+            f["pre"] = f.pop("sub")              # 「그건 ○○가 아니라」는 답 앞 줄(pre)
         if pat == "t-offer":                     # 「제목 / 설명」 한 줄 → title·desc
             for it in f.get("items", []):
                 t = it.get("title")

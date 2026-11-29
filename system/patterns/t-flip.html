@@ -6,6 +6,7 @@
   {{#word}}<span class="word{{#word_box}} box{{/word_box}}" data-slot="한 단어 2~6자">{{word}}</span>{{/word}}
   <h2 class="tp-main" data-slot="메인 1줄·13자 안">{{{main}}}</h2>
   <div class="xs" data-slot="착각 카드 3개·각 1줄">{{#items}}<div><i>✕</i>{{.}}</div>{{/items}}</div>
+  {{#pre}}<p class="tp-sub pre" data-slot="답 앞 한 줄(「그건 ○○가 아니라」)">{{{pre}}}</p>{{/pre}}
   {{#ans}}<p class="ans" data-slot="답 1줄·13자 안">{{ans}}</p>{{/ans}}
   {{#sub}}<p class="tp-sub" data-slot="서브 1~2줄·45자 안">{{{sub}}}</p>{{/sub}}
 </div></div>

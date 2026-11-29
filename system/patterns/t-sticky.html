@@ -3,7 +3,7 @@
 <!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
 {{#float}}<a class="tp-float" href="{{float_href}}" data-od-kakao="float" rel="noopener" aria-label="{{float}}"><span>{{float}}</span></a>{{/float}}<div class="tp-sticky" data-slot="하단 고정 바">
   {{#line}}<p class="line"><span class="av"><i></i><i></i><i></i></span>{{{line}}}</p>{{/line}}
-  <div class="bt"><div class="info">{{{left}}}</div><button type="button" class="b1" data-sheet="open">{{btn1}}</button></div>
+  <div class="bt"><div class="info">{{{left}}}</div><button type="button" class="b1" data-sheet="open">{{btn1}}</button>{{#float}}<a class="kk" href="{{float_href}}" data-od-kakao="bar" rel="noopener" aria-label="{{float}}">{{float}}</a>{{/float}}</div>
 </div>
 <div class="tp-sheet" aria-hidden="true"{{#config}} data-config="{{config}}"{{/config}}{{#mo_note}} data-mo-note="{{mo_note}}"{{/mo_note}}{{#price_view}} data-price-view="{{price_view}}"{{/price_view}}><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="{{sheet_title}}">
   <i class="grip"></i>
