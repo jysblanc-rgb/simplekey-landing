@@ -818,3 +818,4 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .tp-main,.tp .tp-main,.t-hero .tp-main,.tp h2,.tp h3,.tp-sub,.t-hero .tp-sub,.t-flip .ans,.t-flip .word,.tp-next p,.tp-doubt,.t-final .tp-main,.t-statement .lines p{word-break:keep-all;text-wrap:balance}
 /* 비공개 빌드에서만 보이는 「확인 전」 표시(공개 빌드는 이 줄이 있으면 빌드가 멈춘다) */
 .unconf{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;background:#FFE08A;color:#231815;font-size:10px;font-weight:700;line-height:1.5;letter-spacing:0;vertical-align:super;white-space:nowrap;-webkit-text-fill-color:#231815}
+.t-profile .tx{max-width:60%;position:relative;z-index:1}
