@@ -1,0 +1,10 @@
+<!-- meta: bg=warm pad=md id=relief -->
+<!-- 구획 템플릿 t-relief · 걱정 해소 사슬 (핏크닉 부동산1_02 「걱정마세요!」 + 꼬리 달린 검은 칸 2개가 숫자로 부담을 하나씩 깎음, 외주 #3~4 「걱정 NO」). 역할 12 걱정 해소 · 재료 꼴 질문+숫자. 걱정 한 줄(회색 말풍선) → 큰 안심 한 단어 → 꼬리 달린 칸 2~3개(칸마다 숫자 하나). 직관성: 칸 하나 = 부담 하나 -->
+<div class="tp t-relief tp-c"><span class="tp-type">t-relief 걱정 해소</span><div class="tw">
+  <p class="worry" data-slot="걱정 1줄(고객 속말)">{{{worry}}}</p>
+  <p class="calm" data-slot="안심 한 단어·2~8자">{{calm}}</p>
+  <div class="tails" data-slot="꼬리 칸 2~3개·숫자 하나씩">{{#items}}<div class="tl"><b>{{{b}}}</b><span>{{{s}}}</span></div>{{/items}}</div>
+  {{#sub}}<p class="tp-sub" data-slot="서브 1줄">{{{sub}}}</p>{{/sub}}
+</div></div>
+
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

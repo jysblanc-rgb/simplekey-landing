@@ -1,6 +1,9 @@
 <!-- meta: bg=dark pad=md id=case -->
+<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
 <!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
 <div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
   {{#main}}<h2 class="tp-main" data-slot="메인 2줄">{{{main}}}</h2>{{/main}}
   {{#items}}<div class="cs"><span class="br" data-slot="비포 라벨">[{{before}}]</span><p class="when">{{when}}</p><p class="big" data-slot="초대형 숫자">{{{big}}}</p>{{#note}}<p class="nt">{{note}}</p>{{/note}}{{#quote}}<p class="qt">{{{quote}}}</p>{{/quote}}{{#img}}<div class="shot" data-slot="캡처(핵심만 선명)"><img src="{{img}}" alt="" loading="lazy"><img class="sharp" src="{{img}}" alt="" style="clip-path:inset({{clip}} round 6px)"><span class="focus" style="inset:{{clip}}"></span></div>{{/img}}{{#fine}}<p class="tp-fine">{{fine}}</p>{{/fine}}</div><i class="tp-line"></i>{{/items}}
+  {{#doubt}}<p class="tp-doubt" data-slot="반문 한 줄(다음 서사로)">{{{doubt}}}</p>{{/doubt}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

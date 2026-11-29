@@ -9,7 +9,9 @@
       <div class="big">{{#big_video}}<video muted loop playsinline autoplay preload="metadata" poster="{{big}}"><source src="{{big_video}}" type="video/mp4"></video>{{/big_video}}<img src="{{big}}" alt="" loading="lazy"></div>
       {{#small}}<div class="small"><img src="{{small}}" alt="" loading="lazy">{{#who}}<span class="who">{{who}}</span>{{/who}}</div>{{/small}}
     </div>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸">{{#flow}}<span>{{.}}</span>{{/flow}}</div>
     <p class="sc-res" data-slot="성과 한 줄·굵게">{{{result}}}</p>
     {{#fine}}<p class="tp-fine">{{fine}}</p>{{/fine}}
   </div>{{/items}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

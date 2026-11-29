@@ -28,6 +28,7 @@ sections:
       sub: 서브 한 줄 자리, 스물두 자쯤 들어가요
       cta: 버튼 자리 (결제하기)
       href: "#final"
+      cta_note: 버튼 아래 한 줄 자리 (월 00,000원 · 6시간이면 끝)
   - pattern: t-facts
     fields:
       items:
@@ -50,6 +51,7 @@ sections:
     fields:
       quote: 고객 말 자리 첫 줄이에요<br><strong>숫자 0시간 → 0시간</strong>만 오렌지로<br>세 줄 안에서 끝나요
       who: 업종 · 인원 자리 대표님
+      next: 다리 한 줄 자리, 다음 구획을 예고해요
 
   # [2 이날 가져가는 것] 리얼코치 P6
   - pattern: t-results
@@ -87,6 +89,14 @@ sections:
       - 말풍선 자리 한 줄, 스무 자쯤
       - 말풍선 자리 한 줄, 스무 자쯤
       - 말풍선 자리 한 줄, 스무 자쯤
+  # [실패 원 3개] 리얼코치 p20-8, 핏크닉 원인 3칸 (점검 #8)
+  - pattern: t-chain
+    bg: white
+    fields:
+      main: 실패 원 메인 자리<br><b>둘째 줄 굵게 자리</b>
+      items: [첫 시도 자리, 둘째 시도 자리, 결과 자리]
+      box: 결론 상자 한 줄 자리, 원 세 개가 왜 실패인지
+      next: 다리 한 줄 자리 (반전 띠로)
   - pattern: t-band
     fields:
       photo: /assets/oneday/demo-minutes.jpg
@@ -97,6 +107,7 @@ sections:
   - pattern: t-flip
     bg: white
     fields:
+      guess: [오답 후보 1, 오답 후보 2]
       word: 한단어
       word_box: true
       main: 메인 자리 <em>열세 자예요</em>
@@ -179,6 +190,7 @@ sections:
       items:
       - {before: 비포 라벨 자리, when: 기간 한 줄 자리, big: "0시간 → <small>0분</small>", img: /assets/oneday/demo-cs.jpg, clip: "34% 6% 42% 6%", fine: 면책 자리}
       - {before: 비포 라벨 자리, when: 기간 한 줄 자리, big: "00건 <small>문의</small>", img: /assets/oneday/demo-inquiry-board.jpg, clip: "8% 4% 72% 4%", fine: 면책 자리}
+      doubt: 반문 한 줄 자리, 「이 사람들이 특별해서 된 거 아냐?」 꼴
 
   - pattern: t-numgrid
     bg: white
@@ -202,7 +214,7 @@ sections:
       hl: chip
       sub: 서브 자리, 결과물을 먼저 보여 줘요
       items:
-      - {emoji: laptop, label: 0교시 실습 자리, title: 블록 제목 자리, big: /assets/oneday/demo-minutes.jpg, big_video: /assets/oneday/demo-minutes.mp4, small: /assets/oneday/demo-phone.png, who: "1기 수강생 ○*○님 제작", result: "결과 한 줄 자리 <strong>0시간 → 0분</strong>", fine: 면책 자리 (수강생 사례이며 결과를 보장하지 않음)}
+      - {flow: [단계 1 자리, 단계 2 자리, 넘어간 결과 자리], emoji: laptop, label: 0교시 실습 자리, title: 블록 제목 자리, big: /assets/oneday/demo-minutes.jpg, big_video: /assets/oneday/demo-minutes.mp4, small: /assets/oneday/demo-phone.png, who: "1기 수강생 ○*○님 제작", result: "결과 한 줄 자리 <strong>0시간 → 0분</strong>", fine: 면책 자리 (수강생 사례이며 결과를 보장하지 않음)}
       - {emoji: rocket, label: 0교시 실습 자리, title: 블록 제목 자리, big: /assets/oneday/demo-inquiry-board.jpg, big_video: /assets/oneday/demo-inquiry-board.mp4, small: /assets/oneday/demo-followup-mail.jpg, who: "1기 수강생 ○*○님 제작", result: "결과 한 줄 자리 <em>숫자 칩</em>", fine: 면책 자리}
   - pattern: t-works
     bg: warm
@@ -238,10 +250,11 @@ sections:
     fields:
       tag: STORY
       main: 메인 질문 자리 열한 자<br><b>둘째 줄 굵게 열한 자</b>
+      answer: 아뇨!
       chapters:
+      - {past: true, yr: 0000년, photo: 장면 사진 자리, body: "장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.", pull: 따옴표 문장 자리 한 줄}
       - {yr: 0000년, photo: 장면 사진 자리, body: "장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.", pull: 따옴표 문장 자리 한 줄}
-      - {yr: 0000년, photo: 장면 사진 자리, body: "장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.", pull: 따옴표 문장 자리 한 줄}
-      - {yr: 지금, body: 성장 숫자는 글 대신 아래 칸으로 보여 줘요.}
+      - {turn: 전환 한 줄 자리 (그 결과!), yr: 지금, body: 성장 숫자는 글 대신 아래 칸으로 보여 줘요.}
       years_on: true
       years:
       - {s: 0000년, b: 00곳}
@@ -296,6 +309,8 @@ sections:
       facts: [조건 자리 한 줄, 조건 자리 한 줄]
       cta: 버튼 자리 (결제하기)
       href: "#final"
+      cta_note: 버튼 아래 한 줄 자리 (월 금액)
+      refund: 환불 한 줄 자리 (수업 0일 전까지 100%)
       link: 작은 글 버튼 자리 (카톡)
       link_href: "#final"
 
@@ -314,7 +329,7 @@ sections:
       mtitle: 할부 카드 제목 자리
       mval: "월 <b>00,000</b><small>원</small>"
       mcalc: "000,000원 ÷ 12개월 근거 자리"
-      mnote: 각주 자리 (할부 조건은 결제 화면에서 확인)
+      refund: 환불 한 줄 자리 (수업 0일 전까지 100%)
       after: 안내 두 줄 자리.<br><b>둘째 줄 굵게 자리</b>
       ask: 1년 뒤 질문 자리<br><b>둘째 줄 굵게 자리</b><br>셋째 줄 자리
       chips:
@@ -356,6 +371,17 @@ sections:
       - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리]}
       - {h: 소제목 자리, items: [안내 줄 자리, 안내 줄 자리]}
 
+  # [걱정 해소 사슬] 핏크닉 부동산1_02 (점검 #27)
+  - pattern: t-relief
+    bg: warm
+    fields:
+      worry: 걱정 한 줄 자리 (고객 속말)
+      calm: 안심 단어
+      items:
+      - {b: "숫자 <strong>0개</strong> 자리", s: 부담 하나를 깎는 설명 자리}
+      - {b: "숫자 <strong>0분</strong> 자리", s: 부담 하나를 깎는 설명 자리}
+      next: 다리 한 줄 자리 (남은 질문은 아래에)
+
   # [13 자주 묻는 질문]
   - pattern: t-faq2
     bg: warm
@@ -377,6 +403,16 @@ sections:
       - <em>가운데 핵심 한두 줄만 색 상자 자리</em>
       - 편지 문단 자리예요. 두세 줄씩 끊어요.
       sign: 맺음 한 줄 자리
+
+  # [한 문장 한 화면] 크리투스 K2, 핏크닉 F8 (점검 #26)
+  - pattern: t-statement
+    bg: white
+    fields:
+      title: 구획 이름 자리
+      lines:
+      - 첫 문장 자리, 한 화면에 한 문장
+      - 둘째 문장 자리, <em>강조 낱말</em>만 오렌지
+      - <b>마지막 문장 자리, 크게</b>
 
   # [15 마지막] 리얼코치 P12, 핏크닉 F15
   - pattern: t-urgency
@@ -401,6 +437,7 @@ sections:
       main: 마지막 질문 자리 열두 자<br><b>둘째 줄 굵게 열두 자</b>
       cta: 버튼 자리 (결제하기, 하나만)
       href: "#final"
+      cta_note: 버튼 아래 한 줄 자리 (회차당 0명 · 결제 마감 00/00)
       slot: 신청 카드 자리 (날짜 고르기 · 남은 자리 · 결제)<br>지금 페이지의 카드를 그대로 붙여요
 
   # [하단 고정 바] 프드프 D12 + 이커머스 하단 바. 숫자는 config 진짜 값만(견본은 가짜 값)

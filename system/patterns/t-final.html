@@ -5,6 +5,7 @@
   <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">{{{main}}}</h2>
   {{#body}}<div class="body">{{{body}}}</div>{{/body}}
   {{#kakao}}<a class="tp-btn kakao" href="#" data-od-kakao="final" rel="noopener">{{kakao}}</a>{{/kakao}}
-  {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="final">{{cta}}</a>{{/cta}}
+  {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="final">{{cta}}</a>{{#cta_note}}<p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">{{{cta_note}}}</p>{{/cta_note}}{{/cta}}
   {{#slot}}<div class="slot">{{{slot}}}</div>{{/slot}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

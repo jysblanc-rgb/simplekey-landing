@@ -3,6 +3,8 @@
 <div class="tp t-story{{#edge}} edge-{{edge}}{{/edge}}{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-story 서사</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
   {{#tag}}<span class="tp-tag">{{tag}}</span>{{/tag}}
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">{{{main}}}</h2>
-  {{#chapters}}<span class="yr">{{yr}}</span>{{#photo}}<div class="tp-ph" data-slot="사진 1장">{{photo}}</div>{{/photo}}<p class="body" data-slot="서브 3~4줄·한 장">{{{body}}}</p>{{#pull}}<div class="pull" data-slot="따옴표 1줄">「{{pull}}」</div>{{/pull}}{{/chapters}}
+  {{#answer}}<p class="tp-no" data-slot="한 단어 답(크게)">{{answer}}</p>{{/answer}}
+  {{#chapters}}<div class="ch{{#past}} past{{/past}}">{{#turn}}<p class="turn" data-slot="전환 한 줄(▼)">{{turn}}</p>{{/turn}}<span class="yr">{{yr}}</span>{{#photo}}<div class="tp-ph" data-slot="사진 1장">{{photo}}</div>{{/photo}}<p class="body" data-slot="서브 3~4줄·한 장">{{{body}}}</p>{{#pull}}<div class="pull" data-slot="따옴표 1줄">「{{pull}}」</div>{{/pull}}</div>{{/chapters}}
   {{#years_on}}<div class="years" data-slot="연도별 숫자 3칸">{{#years}}<div><small>{{s}}</small><b>{{b}}</b></div>{{/years}}</div>{{/years_on}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

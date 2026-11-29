@@ -7,4 +7,6 @@
   <div class="slider">{{#slides}}<div class="sl"><div class="phone{{#laptop}} laptop{{/laptop}}" data-slot="캡처(폰·노트북 틀)"><img src="{{img}}" alt="" loading="lazy"><span class="box" style="{{box}}"></span>{{#zoom}}<span class="zoom" style="{{zoom_pos}}">{{zoom}}</span>{{/zoom}}</div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">{{cap}}<b>{{num}}</b></p></div>{{/slides}}</div>
   <div class="dots">{{#slides}}<i></i>{{/slides}}</div>
   {{#fine}}<p class="fine">{{fine}}</p>{{/fine}}
+  {{#doubt}}<p class="tp-doubt" data-slot="반문 한 줄(다음 서사로)">{{{doubt}}}</p>{{/doubt}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

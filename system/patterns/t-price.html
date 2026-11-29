@@ -9,6 +9,7 @@
   {{#concl}}<p class="concl" data-slot="결론 2줄">{{{concl}}}</p>
   <i class="hair"></i>{{/concl}}
   <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)">{{#mpill}}<span class="mp">{{mpill}}</span>{{/mpill}}<p class="mt">{{{mtitle}}}</p><p class="mv">{{{mval}}}</p><p class="mf">{{mcalc}}</p>{{#mnote}}<p class="mn">{{mnote}}</p>{{/mnote}}</div>
+  {{#refund}}<p class="tp-refund" data-slot="환불 한 줄(실제 규정)">{{refund}}</p>{{/refund}}
   {{#after}}<p class="tp-sub">{{{after}}}</p>{{/after}}
   <i class="tp-line"></i>
   <p class="q" data-slot="시간 질문 3줄">{{{ask}}}</p>
@@ -19,3 +20,4 @@
   {{#cta}}<a class="tp-btn glow" href="{{href}}" data-sheet="open" data-od-cta="price">{{cta}}</a>{{/cta}}
   {{#cta_note}}<p class="tp-fine">{{{cta_note}}}</p>{{/cta_note}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

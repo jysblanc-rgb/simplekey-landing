@@ -7,7 +7,8 @@
     <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px">{{{main}}}</h1>
     {{#sub}}<p class="tp-sub" data-slot="서브 1줄·25자 안·17px">{{sub}}</p>{{/sub}}
     {{#product}}<p class="prod" data-slot="상품 이름">{{product}}</p>{{/product}}{{#meta}}<p class="meta">{{{.}}}</p>{{/meta}}
-    {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="hero">{{cta}}</a>{{/cta}}
+    {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="hero">{{cta}}</a>{{#cta_note}}<p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">{{{cta_note}}}</p>{{/cta_note}}{{/cta}}
   </div>
 </div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
 <script src="/system/tpl.js" defer></script>

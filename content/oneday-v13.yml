@@ -248,7 +248,6 @@ sections:
       mtitle: 12개월 할부 가능
       mval: "월 <b>82,500</b><small>원</small>"
       mcalc: "990,000원 ÷ 12개월"
-      mnote: "12개월 할부 기준 · 카드사 할부 수수료는 카드사 기준에 따라요"
       after: 한 번에 내기 부담되면 나눠서 내셔도 괜찮아요.
       ask: 1년 뒤에도 지금처럼<br><b>내 일을 전부 들고 계실 건가요?</b>
       cta: 날짜 고르고 결제하기 →
@@ -332,7 +331,6 @@ sections:
     fields:
       config: /assets/oneday/config.json
       price_view: monthly
-      mo_note: "12개월 할부 기준 · 카드사 할부 수수료는 카드사 기준에 따라요"
       left: "남은 자리<strong>5/5</strong>"
       btn1: 날짜 고르고 결제하기
       float: 카톡 상담

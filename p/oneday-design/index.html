@@ -71,9 +71,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px"><span class="ln thin">메인 첫 줄 자리 열 자</span><span class="ln">마지막 줄 굵게 열 자</span></h1>
     <p class="tp-sub" data-slot="서브 1줄·25자 안·17px">서브 한 줄 자리, 스물두 자쯤 들어가요</p>
     
-    <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="hero">버튼 자리 (결제하기)</a>
+    <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="hero">버튼 자리 (결제하기)</a><p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">버튼 아래 한 줄 자리 (월 00,000원 · 6시간이면 끝)</p>
   </div>
 </div>
+
 <script src="/system/tpl.js" defer></script>
 
 </section>
@@ -81,6 +82,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="facts" class="sec bg-white pad-md" data-pattern="t-facts">
 <!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
 <div class="tp t-facts"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름"><li><b>12/12 · 12/19</b>날짜 자리</li><li><b>회차당 0명</b>인원 자리</li><li><b>1기 00만 원</b>값 자리</li></ul></div></div>
+
 
 </section>
 
@@ -96,6 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   
   <div class="card" data-slot="고객 말 3줄·70자 안·숫자 1곳"><div class="who"></div><p>고객 말 자리 첫 줄이에요<br><strong>숫자 0시간 → 0시간</strong>만 오렌지로<br>세 줄 안에서 끝나요</p><small>업종 · 인원 자리 대표님</small></div>
 </div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>다리 한 줄 자리, 다음 구획을 예고해요</p></div>
 
 </section>
 
@@ -109,6 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="tp-sub tp-c" data-slot="서브 1줄">아래 작은 줄 자리, 한 줄이에요</p>
 </div></div>
 
+
 </section>
 
 <section id="profile" class="sec bg-dark pad-md" data-pattern="t-profile">
@@ -118,6 +122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="tx"><span class="tp-tag">WHO</span><h2 class="tp-main" data-slot="메인 2줄·줄당 8자">인사 자리<br>이름 자리</h2><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p><p class="ln" data-slot="이력 1줄씩">이력 한 줄 자리</p></div></div>
   <div class="stats" data-slot="숫자 칩 3칸"><div class="stat"><b><span data-count="5">0</span>년차</b><span>숫자 자리</span></div><div class="stat"><b><span data-count="150">0</span>곳+</b><span>숫자 자리</span></div><div class="stat"><b>0명</b><span>숫자 자리</span></div></div>
 </div></div>
+
 
 </section>
 
@@ -129,23 +134,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   
 </div></div>
 
+
+</section>
+
+<section id="chain" class="sec bg-white pad-md" data-pattern="t-chain">
+<!-- 구획 템플릿 t-chain · 실패가 쌓이는 원 3개 (리얼코치 p20-8 회색 원 → 회색 원 → 검은 원 ✕ + 강조 상자, 핏크닉 과일 #10·쇼츠 #8 원인 3칸 ▼). 역할 02 문제 공감 · 재료 꼴 목록. 원은 점점 진해지고 마지막에 ✕, 아래 상자 한 줄이 결론. 직관성: 원 하나에 4~10자, 결론 1줄 -->
+<div class="tp t-chain tp-c"><span class="tp-type">t-chain 실패 원 3개</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">실패 원 메인 자리<br><b>둘째 줄 굵게 자리</b></h2>
+  <ol class="rings" data-slot="원 3개·각 4~10자"><li><span>첫 시도 자리</span></li><li><span>둘째 시도 자리</span></li><li><span>결과 자리</span></li></ol>
+  <p class="box" data-slot="결론 상자 1줄">결론 상자 한 줄 자리, 원 세 개가 왜 실패인지</p>
+</div></div>
+
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>다리 한 줄 자리 (반전 띠로)</p></div>
+
 </section>
 
 <section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
 <!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
 <div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-minutes.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
 
+
 </section>
 
 <section id="flip" class="sec bg-white pad-md" data-pattern="t-flip">
 <!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
 <div class="tp t-flip tp-c hl-under"><span class="tp-type">t-flip 반전</span><div class="tw">
+  <div class="guess" data-slot="오답 후보 알약 2~3개"><s>오답 후보 1</s><s>오답 후보 2</s></div>
   <span class="word box" data-slot="한 단어 2~6자">한단어</span>
   <h2 class="tp-main" data-slot="메인 1줄·13자 안">메인 자리 <em>열세 자예요</em></h2>
   <div class="xs" data-slot="착각 카드 3개·각 1줄"><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div></div>
   <p class="ans" data-slot="답 1줄·13자 안">답 한 줄 자리, 굵게</p>
   <p class="tp-sub" data-slot="서브 1~2줄·45자 안">서브 자리, 착각을 푸는 한두 줄이에요</p>
 </div></div>
+
 
 </section>
 
@@ -158,11 +179,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   
 </div></div>
 
+
 </section>
 
 <section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
 <!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
 <div class="tp t-band"><span class="bgimg" style="background-image:url('/assets/oneday/demo-inquiry-board.jpg')"></span><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">반전 띠 첫 줄 자리예요<b>둘째 줄만 크고 굵게</b></p></div></div>
+
 
 </section>
 
@@ -175,6 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="tp-sub tp-c">아래 작은 줄 자리 (점심·커피)</p>
 </div></div>
 
+
 </section>
 
 <section id="lit" class="sec bg-warm pad-md" data-pattern="t-lit">
@@ -183,6 +207,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
   <div class="lit" data-slot="카드 3장·각 1~2줄"><div class="c on"><small>STEP 1</small><p>단계 자리 한 줄, 굵게 켜져요</p></div><div class="c"><small>STEP 2</small><p>단계 자리 한 줄, 흐리게 둬요</p></div><div class="c"><small>STEP 3</small><p>단계 자리 한 줄, 흐리게 둬요</p></div></div>
 </div></div>
+
 
 </section>
 
@@ -195,6 +220,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="g2"><div class="c"><small>LEVEL 1</small><p data-slot="카드 1~2줄">단계 한 줄 자리</p></div><div class="c"><small>LEVEL 2</small><p data-slot="카드 1~2줄">단계 한 줄 자리</p></div><div class="c"><small>LEVEL 3</small><p data-slot="카드 1~2줄">단계 한 줄 자리</p></div><div class="c"><small>LEVEL 4</small><p data-slot="카드 1~2줄">단계 한 줄 자리</p></div></div>
 </div></div>
 
+
 </section>
 
 <section id="proof" class="sec bg-warm pad-md" data-pattern="t-proof">
@@ -206,16 +232,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="slider"><div class="sl"><div class="phone" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-phone.png" alt="" loading="lazy"><span class="box" style="left:6%;top:30%;width:88%;height:18%"></span><span class="zoom" style="left:10%;top:52%">숫자 0 → 0</span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div><div class="sl"><div class="phone laptop" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-followup-mail.jpg" alt="" loading="lazy"><span class="box" style="left:20%;top:30%;width:60%;height:22%"></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div><div class="sl"><div class="phone laptop" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday/demo-cs.jpg" alt="" loading="lazy"><span class="box" style="left:8%;top:40%;width:50%;height:20%"></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">캡처 아래 한 줄 자리<b>숫자 0 → 0</b></p></div></div>
   <div class="dots"><i></i><i></i><i></i></div>
   <p class="fine">각주 자리 (캡처는 예시 화면)</p>
+  
 </div></div>
+
 
 </section>
 
 <section id="case" class="sec bg-dark pad-md" data-pattern="t-case">
+<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
 <!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
 <div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
   
   <div class="cs"><span class="br" data-slot="비포 라벨">[비포 라벨 자리]</span><p class="when">기간 한 줄 자리</p><p class="big" data-slot="초대형 숫자">0시간 → <small>0분</small></p><div class="shot" data-slot="캡처(핵심만 선명)"><img src="/assets/oneday/demo-cs.jpg" alt="" loading="lazy"><img class="sharp" src="/assets/oneday/demo-cs.jpg" alt="" style="clip-path:inset(34% 6% 42% 6% round 6px)"><span class="focus" style="inset:34% 6% 42% 6%"></span></div><p class="tp-fine">면책 자리</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[비포 라벨 자리]</span><p class="when">기간 한 줄 자리</p><p class="big" data-slot="초대형 숫자">00건 <small>문의</small></p><div class="shot" data-slot="캡처(핵심만 선명)"><img src="/assets/oneday/demo-inquiry-board.jpg" alt="" loading="lazy"><img class="sharp" src="/assets/oneday/demo-inquiry-board.jpg" alt="" style="clip-path:inset(8% 4% 72% 4% round 6px)"><span class="focus" style="inset:8% 4% 72% 4%"></span></div><p class="tp-fine">면책 자리</p></div><i class="tp-line"></i>
+  <p class="tp-doubt" data-slot="반문 한 줄(다음 서사로)">반문 한 줄 자리, 「이 사람들이 특별해서 된 거 아냐?」 꼴</p>
 </div></div>
+
 
 </section>
 
@@ -226,6 +257,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="g" data-slot="칸 4~6개·누구 1줄 + 숫자 1~2줄"><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div><div><small>업종 · 인원 자리</small><b>항목 <s>0</s> → <strong>0</strong></b></div></div>
   <p class="tp-fine">각주 자리 (컨설팅 기록이며 이번 클래스 결과가 아님)</p>
 </div></div>
+
 
 </section>
 
@@ -240,6 +272,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday/demo-minutes.jpg"><source src="/assets/oneday/demo-minutes.mp4" type="video/mp4"></video><img src="/assets/oneday/demo-minutes.jpg" alt="" loading="lazy"></div>
       <div class="small"><img src="/assets/oneday/demo-phone.png" alt="" loading="lazy"><span class="who">1기 수강생 ○*○님 제작</span></div>
     </div>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"><span>단계 1 자리</span><span>단계 2 자리</span><span>넘어간 결과 자리</span></div>
     <p class="sc-res" data-slot="성과 한 줄·굵게">결과 한 줄 자리 <strong>0시간 → 0분</strong></p>
     <p class="tp-fine">면책 자리 (수강생 사례이며 결과를 보장하지 않음)</p>
   </div><div class="sc">
@@ -248,10 +281,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday/demo-inquiry-board.jpg"><source src="/assets/oneday/demo-inquiry-board.mp4" type="video/mp4"></video><img src="/assets/oneday/demo-inquiry-board.jpg" alt="" loading="lazy"></div>
       <div class="small"><img src="/assets/oneday/demo-followup-mail.jpg" alt="" loading="lazy"><span class="who">1기 수강생 ○*○님 제작</span></div>
     </div>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"></div>
     <p class="sc-res" data-slot="성과 한 줄·굵게">결과 한 줄 자리 <em>숫자 칩</em></p>
     <p class="tp-fine">면책 자리</p>
   </div>
 </div></div>
+
 
 </section>
 
@@ -265,9 +300,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="tp-more" href="#proof">후기·결과물 더 보러가기<i>›</i></a>
 </div></div>
 
+
 </section>
 
 <section id="reviews" class="sec bg-white pad-md" data-pattern="t-reviews">
+<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
 <!-- 구획 템플릿 t-reviews · 후기 게시판 꼴: 맨 위 총 건수 + 출처 칩(워크샵 현장·카톡·1:1) → 카드(가린 이름·업종·상품 배지·날짜·핵심 줄 굵게·본문·원본 썸네일) → 더 보기. 실제 받은 후기만, 카드마다 출처 표시(「카톡 후기 옮김」 등), 이번 클래스 후기가 아니면 밝힘, 별점(stars)은 고객이 준 점수를 넣는다. 지난 워크샵·카톡 후기 고객은 모두 5점(지영님 11/30 00:38 「다 5점으로 줬다고」). 이름은 후기·포트폴리오 공개 표의 공개 표기대로, 업종은 tags. 원문은 후기·포트폴리오 공개 표에 있는 것만 (프드프 D14·크리투스 리뷰 탭·아누아 B5 원리, 지영님 11/30 00:34) -->
 <div class="tp t-reviews"><span class="tp-type">t-reviews 후기 목록</span><div class="tw">
   <h2 class="tp-main tp-c" data-slot="메인 1~2줄">후기 메인 자리</h2>
@@ -277,6 +314,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="tp-fine tp-c">실제 받은 후기를 옮긴 것이에요 (안내 자리)</p>
 </div></div>
 
+
 </section>
 
 <section id="story" class="sec bg-warm pad-md" data-pattern="t-story">
@@ -284,9 +322,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tp t-story"><span class="tp-type">t-story 서사</span><div class="tw">
   <span class="tp-tag">STORY</span>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 질문 자리 열한 자<br><b>둘째 줄 굵게 열한 자</b></h2>
-  <span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div><span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div><span class="yr">지금</span><p class="body" data-slot="서브 3~4줄·한 장">성장 숫자는 글 대신 아래 칸으로 보여 줘요.</p>
+  <p class="tp-no" data-slot="한 단어 답(크게)">아뇨!</p>
+  <div class="ch past"><span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div></div><div class="ch"><span class="yr">0000년</span><div class="tp-ph" data-slot="사진 1장">장면 사진 자리</div><p class="body" data-slot="서브 3~4줄·한 장">장 하나는 서너 줄이에요. 이야기 자리 첫 줄,<br>둘째 줄, 셋째 줄까지 쓰고<br>다음 장으로 넘어가요.</p><div class="pull" data-slot="따옴표 1줄">「따옴표 문장 자리 한 줄」</div></div><div class="ch"><p class="turn" data-slot="전환 한 줄(▼)">전환 한 줄 자리 (그 결과!)</p><span class="yr">지금</span><p class="body" data-slot="서브 3~4줄·한 장">성장 숫자는 글 대신 아래 칸으로 보여 줘요.</p></div>
   <div class="years" data-slot="연도별 숫자 3칸"><div><small>0000년</small><b>00곳</b></div><div><small>0000년</small><b>00곳</b></div><div><small>0000년</small><b>00곳</b></div></div>
 </div></div>
+
 
 </section>
 
@@ -296,6 +336,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 1줄·13자 안"><em>메인 자리 열두 자예요</em></h2>
   <div class="ps"><div class="p"><div class="tp-ph" data-slot="사진·캡처 1장">진행 사진 자리</div><div class="tx"><small>Point 01</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tx"><small>Point 02</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tx"><small>Point 03</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3></div></div><div class="p"><div class="tp-ph" data-slot="사진·캡처 1장">사진·캡처 자리</div><div class="tx"><small>Point 04</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3><p data-slot="서브 1줄">작은 설명 한 줄 자리</p></div></div><div class="p"><div class="tx"><small>Point 05</small><h3 data-slot="카드 제목 1~2줄·25자 안">포인트 제목 자리, 굵게 한두 줄</h3><p data-slot="서브 1줄">작은 설명 한 줄 자리</p></div></div></div>
 </div></div>
+
 
 </section>
 
@@ -308,6 +349,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="tp-fine">기준일 각주 자리 (0000.00 기준)</p>
 </div></div>
 
+
 </section>
 
 <section id="offer" class="sec bg-warm pad-md" data-pattern="t-offer">
@@ -317,9 +359,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열 자예요<br><em>강조 자리 열 자예요</em></h2>
   <p class="tp-sub" data-slot="서브 1줄·25자 안">서브 자리 한 줄, 스물다섯 자 안이에요</p>
   <div class="stack"><div class="it"><span class="tp-ico ico-screen" data-slot="그림"></span><div><small>01</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-key" data-slot="그림"></span><div><small>02</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-doc" data-slot="그림"></span><div><small>03</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-box" data-slot="그림"></span><div><small>04</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div><div class="it"><span class="tp-ico ico-chat" data-slot="그림"></span><div><small>05</small><h3 data-slot="이름 1줄">포함 이름 자리</h3><p data-slot="서브 1~2줄·35자 안">한 줄 설명 자리, 서른 자 안이에요</p></div></div></div>
-  <div class="price" data-slot="값 카드"><ul class="pst" data-slot="가격 쌓기 표"><li><span>1기 값 자리</span><b>000,000원</b></li><li><span>12개월 할부 자리</span><b>월 00,000원</b></li><li><span>결제 마감 자리</span><b>12/00(목) 밤</b></li></ul><p class="now">1기 <strong>000,000원</strong></p><p class="mo" data-slot="월 환산 박스">12개월 할부 시 <strong>월 00,000원</strong> 자리</p><p class="next" data-slot="다음 기수 값(예고, 취소선 X)">2기부터 0,000,000원 예정 자리 (취소선 대신 예고)</p><ul><li>조건 자리 한 줄</li><li>조건 자리 한 줄</li></ul><a class="tp-btn" href="#final" data-sheet="open" data-od-cta="offer">버튼 자리 (결제하기)</a><a class="tp-link" href="#final">작은 글 버튼 자리 (카톡)</a></div>
+  <div class="price" data-slot="값 카드"><ul class="pst" data-slot="가격 쌓기 표"><li><span>1기 값 자리</span><b>000,000원</b></li><li><span>12개월 할부 자리</span><b>월 00,000원</b></li><li><span>결제 마감 자리</span><b>12/00(목) 밤</b></li></ul><p class="now">1기 <strong>000,000원</strong></p><p class="mo" data-slot="월 환산 박스">12개월 할부 시 <strong>월 00,000원</strong> 자리</p><p class="next" data-slot="다음 기수 값(예고, 취소선 X)">2기부터 0,000,000원 예정 자리 (취소선 대신 예고)</p><ul><li>조건 자리 한 줄</li><li>조건 자리 한 줄</li></ul><a class="tp-btn" href="#final" data-sheet="open" data-od-cta="offer">버튼 자리 (결제하기)</a><p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">버튼 아래 한 줄 자리 (월 금액)</p><a class="tp-link" href="#final">작은 글 버튼 자리 (카톡)</a><p class="tp-refund" data-slot="환불 한 줄(실제 규정)">환불 한 줄 자리 (수업 0일 전까지 100%)</p></div>
   
 </div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>2기부터 0,000,000원 예정 자리 (취소선 대신 예고)</p></div>
 
 </section>
 
@@ -333,7 +376,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="cmp" data-slot="같은 단위 비교 카드 2개"><div class="c ours"><span class="tp-ico ico-key"></span><b>우리 클래스 자리</b><small>000,000원 ÷ 000일</small><p><strong>0,000원</strong><span>/하루</span></p></div><div class="c"><span class="tp-ico ico-box"></span><b>일상 소비 자리</b><small>하루 한 번</small><p><strong>0,000원</strong><span>/하루</span></p></div></div>
   <p class="concl" data-slot="결론 2줄">결론 첫 줄 자리<br><strong>둘째 줄 굵게 자리</strong></p>
   <i class="hair"></i>
-  <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)"><span class="mp">할부 알약 자리</span><p class="mt">할부 카드 제목 자리</p><p class="mv">월 <b>00,000</b><small>원</small></p><p class="mf">000,000원 ÷ 12개월 근거 자리</p><p class="mn">각주 자리 (할부 조건은 결제 화면에서 확인)</p></div>
+  <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)"><span class="mp">할부 알약 자리</span><p class="mt">할부 카드 제목 자리</p><p class="mv">월 <b>00,000</b><small>원</small></p><p class="mf">000,000원 ÷ 12개월 근거 자리</p></div>
+  <p class="tp-refund" data-slot="환불 한 줄(실제 규정)">환불 한 줄 자리 (수업 0일 전까지 100%)</p>
   <p class="tp-sub">안내 두 줄 자리.<br><b>둘째 줄 굵게 자리</b></p>
   <i class="tp-line"></i>
   <p class="q" data-slot="시간 질문 3줄">1년 뒤 질문 자리<br><b>둘째 줄 굵게 자리</b><br>셋째 줄 자리</p>
@@ -345,6 +389,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="tp-fine">버튼 아래 한 줄 자리 (12개월 할부 · 하루 0,000원)</p>
 </div></div>
 
+
 </section>
 
 <section id="checks" class="sec bg-white pad-md" data-pattern="t-checks">
@@ -353,6 +398,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">메인 자리 열두 자예요<br><b>둘째 줄 굵게 자리</b></h2>
   <div class="cs" data-slot="체크 카드 3~5장·각 1~2줄 30자 안"><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div><div><i>✓</i>추천 대상 자리, 굵게 한두 줄</div></div>
 </div></div>
+
 
 </section>
 
@@ -364,6 +410,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="nfs"><div class="nf"><span class="n">01</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div><div class="nf"><span class="n">02</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div><div class="nf"><span class="n">03</span><h3 data-slot="카드 제목 2줄">카드 제목 자리<br>두 줄이에요</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">설명 자리 두세 줄이에요. 회색으로 두고<br><b>마지막 문장만 흰 굵은 글씨.</b></p></div></div>
 </div></div>
 
+
 </section>
 
 <section id="info" class="sec bg-white pad-md" data-pattern="t-info">
@@ -373,6 +420,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="bl"><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div><div><h3 data-slot="소제목 1줄">소제목 자리</h3><ul><li>안내 줄 자리</li><li>안내 줄 자리</li></ul></div></div>
 </div></div>
 
+
+</section>
+
+<section id="relief" class="sec bg-warm pad-md" data-pattern="t-relief">
+<!-- 구획 템플릿 t-relief · 걱정 해소 사슬 (핏크닉 부동산1_02 「걱정마세요!」 + 꼬리 달린 검은 칸 2개가 숫자로 부담을 하나씩 깎음, 외주 #3~4 「걱정 NO」). 역할 12 걱정 해소 · 재료 꼴 질문+숫자. 걱정 한 줄(회색 말풍선) → 큰 안심 한 단어 → 꼬리 달린 칸 2~3개(칸마다 숫자 하나). 직관성: 칸 하나 = 부담 하나 -->
+<div class="tp t-relief tp-c"><span class="tp-type">t-relief 걱정 해소</span><div class="tw">
+  <p class="worry" data-slot="걱정 1줄(고객 속말)">걱정 한 줄 자리 (고객 속말)</p>
+  <p class="calm" data-slot="안심 한 단어·2~8자">안심 단어</p>
+  <div class="tails" data-slot="꼬리 칸 2~3개·숫자 하나씩"><div class="tl"><b>숫자 <strong>0개</strong> 자리</b><span>부담 하나를 깎는 설명 자리</span></div><div class="tl"><b>숫자 <strong>0분</strong> 자리</b><span>부담 하나를 깎는 설명 자리</span></div></div>
+  
+</div></div>
+
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>다리 한 줄 자리 (남은 질문은 아래에)</p></div>
+
 </section>
 
 <section id="faq" class="sec bg-warm pad-md" data-pattern="t-faq2">
@@ -381,6 +442,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 1줄">질문 메인 자리</h2>
   <div class="qa"><span class="dots" data-n="1" data-t="4"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">답 자리예요. 고객 말투 질문에<br>숫자 하나 이상으로 답해요.<br><br><strong>숫자 0개</strong> 같은 근거 자리</div></div><div class="qa"><span class="dots" data-n="2" data-t="4"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">답 자리예요. 세 줄에서 여덟 줄.<br><strong>숫자 0시간</strong> 근거 자리</div></div><div class="qa"><span class="dots" data-n="3" data-t="4"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">답 자리예요.</div></div><div class="qa"><span class="dots" data-n="4" data-t="4"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">질문 첫 줄 자리<br><b>불안 낱말 굵게 자리…</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">답 자리예요.</div></div>
 </div></div>
+
 
 </section>
 
@@ -392,6 +454,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="paras" data-slot="서브 문단 4~6개·문단당 2~4줄"><p>편지 문단 자리예요. 두세 줄씩 끊고<br>문단 사이를 넉넉히 띄워요.</p><p>편지 문단 자리예요. 두세 줄씩 끊어요.</p><p><em>가운데 핵심 한두 줄만 색 상자 자리</em></p><p>편지 문단 자리예요. 두세 줄씩 끊어요.</p></div>
   <p class="tp-main sign" data-slot="메인 1줄(맺음)"><b>맺음 한 줄 자리</b></p>
 </div></div>
+
+
+</section>
+
+<section id="statement" class="sec bg-white pad-md" data-pattern="t-statement">
+<!-- 구획 템플릿 t-statement · 한 문장 한 화면 (크리투스 K2 선언, 핏크닉 F8 세로선이 스크롤을 끔). 역할 05 신뢰·03 반전 · 재료 꼴 긴 글. 문장 하나씩 가운데, 사이 세로선과 넉넉한 빈칸. 강조 문장은 em(오렌지)·b(크게). 확정 글(예: 서지영의 생각)을 글자 그대로 한 줄씩 끊어 올림. 직관성: 한 화면에 한 문장만 -->
+<div class="tp t-statement tp-c"><span class="tp-type">t-statement 한 문장 한 화면</span><div class="tw">
+  <span class="tp-pill pill-s" data-slot="구획 이름">구획 이름 자리</span>
+  <div class="lines" data-slot="문장 한 줄씩(줄마다 한 화면)"><p>첫 문장 자리, 한 화면에 한 문장</p><p>둘째 문장 자리, <em>강조 낱말</em>만 오렌지</p><p><b>마지막 문장 자리, 크게</b></p></div>
+  
+</div></div>
+
+
 
 </section>
 
@@ -408,6 +483,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="urgency">버튼 자리 (결제하기)</a>
 </div></div>
 
+
 </section>
 
 <section id="final" class="sec bg-orange pad-md" data-pattern="t-final">
@@ -417,9 +493,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">마지막 질문 자리 열두 자<br><b>둘째 줄 굵게 열두 자</b></h2>
   
   
-  <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="final">버튼 자리 (결제하기, 하나만)</a>
+  <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="final">버튼 자리 (결제하기, 하나만)</a><p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">버튼 아래 한 줄 자리 (회차당 0명 · 결제 마감 00/00)</p>
   <div class="slot">신청 카드 자리 (날짜 고르기 · 남은 자리 · 결제)<br>지금 페이지의 카드를 그대로 붙여요</div>
 </div></div>
+
 
 </section>
 

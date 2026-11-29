@@ -1,9 +1,11 @@
 <!-- meta: bg=warm pad=md id=flip -->
 <!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
 <div class="tp t-flip{{#edge}} edge-{{edge}}{{/edge}} tp-c{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-flip 반전</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  <div class="guess" data-slot="오답 후보 알약 2~3개">{{#guess}}<s>{{.}}</s>{{/guess}}</div>
   {{#word}}<span class="word{{#word_box}} box{{/word_box}}" data-slot="한 단어 2~6자">{{word}}</span>{{/word}}
   <h2 class="tp-main" data-slot="메인 1줄·13자 안">{{{main}}}</h2>
   <div class="xs" data-slot="착각 카드 3개·각 1줄">{{#items}}<div><i>✕</i>{{.}}</div>{{/items}}</div>
   {{#ans}}<p class="ans" data-slot="답 1줄·13자 안">{{ans}}</p>{{/ans}}
   {{#sub}}<p class="tp-sub" data-slot="서브 1~2줄·45자 안">{{{sub}}}</p>{{/sub}}
 </div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
