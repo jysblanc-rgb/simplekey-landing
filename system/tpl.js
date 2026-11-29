@@ -33,7 +33,8 @@
         h+='<label class="opt'+(shut?' off':'')+'"><input type="radio" name="tp-round" value="'+s.label+'" data-pay="'+(s.pay_url||'')+'"'+(shut?' disabled':'')+'><span class="d">'+s.label+'<small>'+(s.time||'')+(s.deadline_label?' · 결제 마감 '+s.deadline_label:'')+'</small></span><span class="r">'+(shut?'마감':'남은 자리 '+left+' / '+cap)+'</span></label>'; });
       if(opts&&h)opts.innerHTML=h;
       if(c.price_now){ sh.querySelectorAll('.sum b, .ord dd:nth-of-type(3)').forEach(function(e){ e.textContent=won(c.price_now); });
-        if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=c.installment_months+'개월 할부 시 월 '+m; }); } }
+        if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=c.installment_months+'개월 할부 시 월 '+m; });
+          if(sh.getAttribute('data-price-view')==='monthly'){ var sm=sh.querySelector('.sum'); if(sm)sm.innerHTML='<span>'+c.installment_months+'개월 할부 시</span><b>월 '+m+'</b>'; var mo=sh.querySelector('.mo'); if(mo)mo.textContent='총 결제 금액 '+won(c.price_now)+' (결제 화면 기준)'; } } }
       if(c.product){ var pd=sh.querySelector('.ord dd'); if(pd)pd.textContent=c.product; }
       var info=document.querySelector('.tp-sticky .info');
       if(info){ if(first){ var d=Math.max(0,Math.ceil((first.dl-now)/86400000)); info.innerHTML='남은 자리<strong>'+first.left+'/'+cap+'</strong>'+(first.dl?'마감 D-'+d:''); } else info.innerHTML='<strong>전 회차 마감</strong>'; }

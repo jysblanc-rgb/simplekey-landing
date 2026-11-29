@@ -4,7 +4,7 @@
   {{#line}}<p class="line"><span class="av"><i></i><i></i><i></i></span>{{{line}}}</p>{{/line}}
   <div class="bt"><div class="info">{{{left}}}</div><button type="button" class="b1" data-sheet="open">{{btn1}}</button></div>
 </div>
-<div class="tp-sheet" aria-hidden="true"{{#config}} data-config="{{config}}"{{/config}}><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="{{sheet_title}}">
+<div class="tp-sheet" aria-hidden="true"{{#config}} data-config="{{config}}"{{/config}}{{#price_view}} data-price-view="{{price_view}}"{{/price_view}}><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="{{sheet_title}}">
   <i class="grip"></i>
   <ol class="steps3"><li class="on">회차</li><li>주문 확인</li><li>결제</li></ol>
   <div class="pg pg1">
