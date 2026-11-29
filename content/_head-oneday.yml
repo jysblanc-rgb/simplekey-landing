@@ -1,0 +1,57 @@
+# copy2yml 머리: 그룹 원데이 고정 부분(page 칸 + 맨 뒤 신청 카드·하단 바). 카피가 바뀌어도 그대로.
+page:
+  slug: oneday-auto
+  base: base-product.html
+  nav_cta: 날짜 고르고 결제하기
+  title: 대표를 위한 AI 위임 클래스 (ft. 클로드코드) · 심플키
+  description: 내 일을 넘겨받는 AI 직원을 내 손으로 세우는 하루. 12월 12일(토) · 12월 19일(토) 오전 10시~오후 5시
+  extra_css:
+  - /system/tpl.css
+  noindex: true
+tail:
+- pattern: od-apply
+  fields:
+    headline: 진행 방식·가격
+    product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+    label_date: 날짜 선택
+    loading: 불러오는 중
+    label_was: 정가
+    label_now: 1기
+    label_inst: 12개월 할부
+    label_time: 시간
+    label_cap: 정원
+    label_place: 장소
+    pay: 결제하기
+    hint_pick: 날짜를 먼저 골라 주세요
+    kakao: 카카오톡 채널로 먼저 물어보기
+- pattern: t-sticky
+  fields:
+    config: /assets/oneday/config.json
+    price_view: monthly
+    left: 남은 자리<strong>5/5</strong>
+    btn1: 날짜 고르고 결제하기
+    float: 카톡 상담
+    float_href: '#apply'
+    sheet_note: 수업 7일 전까지 100% 환불 · 3일 전까지 50% 환불
+    sheet_title: 날짜 고르기
+    rounds:
+    - date: 12월 12일(토)
+      time: 10:00~17:00
+      left: 남은 자리 5 / 5
+      pay: https://www.latpeed.com/products/XiESp/pay?theme=dark
+    - date: 12월 19일(토)
+      time: 10:00~17:00
+      left: 남은 자리 5 / 5
+      pay: https://www.latpeed.com/products/XiESp/pay?theme=dark
+    sum_label: 총 결제 금액
+    sum: 990,000원
+    monthly: 12개월 할부 시 월 82,500원
+    next_btn: 다음
+    btn2: 카카오톡 채널로 상담하기
+    href2: '#apply'
+    confirm_title: 주문 확인
+    product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+    date_note: 래피드 결제 화면의 『참석 날짜』 질문에서 지금 고른 {회차}를 똑같이 골라 주세요
+    agree: 환불 안내(수업 7일 전까지 100% · 3일 전까지 50% · 그 뒤 불가)를 확인했어요
+    pay_note: 결제는 래피드 결제 화면에서 진행돼요
+    pay_btn: 결제하러 가기
