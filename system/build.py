@@ -143,6 +143,8 @@ def build_page(yml_path):
         sys.exit(f"[빌드 실패] 스켈레톤 없음 또는 이름 규칙 위반: {base_name}")
     base = (SYSTEM / base_name).read_text(encoding="utf-8")
     canonical = page.get("canonical", f"https://simplekey.kr/p/{slug}/")
+    if page.get("unconfirmed") and not page.get("noindex", True):   # 그림 줄처럼 화면 표시가 없는 「확인 전」도 발행을 막는다
+        sys.exit(f"[빌드 멈춤] {slug}: 공개 빌드인데 카피 판에 「확인 전」 줄이 {len(page['unconfirmed'])}개 남아 있어요 (카피 판 줄 번호)\n  · " + " / ".join(str(x) for x in page["unconfirmed"]))
     TOKEN = "⟦확인 전⟧"
     joined = "\n\n".join(sections_html)
     if TOKEN in joined:

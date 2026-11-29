@@ -337,6 +337,11 @@ def main():
     page = dict(head["page"])
     if a.slug:
         page["slug"] = a.slug
+    unc = [n for n in notes if n.endswith("확인 전")]
+    if unc:
+        page["unconfirmed"] = unc              # 공개 빌드 관문: build.py 가 noindex: false 인데 이 칸이 있으면 멈춘다(그림 줄 포함)
+    else:
+        page.pop("unconfirmed", None)
     a.out = a.out or str(Path(__file__).parent.parent / "content" / f"{page['slug']}.yml")
     out = {"page": page, "sections": body + head.get("tail", [])}
     for bad in [s for s in out["sections"] if s["pattern"].startswith("t-") and not (Path(__file__).parent / "patterns" / f"{s['pattern']}.html").exists()]:
