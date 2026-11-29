@@ -42,6 +42,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="/system/base.css">
 <link rel="stylesheet" href="/system/patterns.css">
 <link rel="stylesheet" href="/system/oneday.css">
+<link rel="stylesheet" href="/system/oneday-rc.css">
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WX8R8ZB"
@@ -127,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </section>
 
-<section id="reviews" class="sec bg-warm pad-lg" data-pattern="od-reviews">
+<section id="reviews" class="sec bg-dark pad-lg" data-pattern="od-reviews">
 <!-- 그룹 원데이 · 후기: 대괄호 라벨 + 시점별 인용 + 이름 + 영상/캡처, 맨 아래 면책 -->
 <div class="container">
   <span class="eyebrow">Real</span>
@@ -167,18 +168,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <section id="points" class="sec bg-white pad-lg" data-pattern="od-points">
-<!-- 그룹 원데이 · 신뢰 Point 01~: 번호 + 제목 + 설명, 아래 화면 -->
+<!-- 그룹 원데이 · 신뢰 Point 01~: 번호 + 제목 + 설명, 옆에 화면(줄마다 좌우가 바뀜) -->
 <div class="container">
-  <div class="od-points"><div class="od-point card"><span class="n">Point 01</span><h3>시스템부터 가르칩니다</h3><p>세팅도 같이 하지만<br>내 일을 시스템으로 만드는 순서가 먼저입니다</p></div><div class="od-point card"><span class="n">Point 02</span><h3>서지영 대표가 직접 가르칩니다</h3><p>지금 쓰고 있는 AI 비서 화면을<br>그대로 열어 보여 드립니다</p></div></div>
-  <div class="od-media-row"><figure class="od-frame od-figure">
-    <video class="od-auto" muted loop playsinline preload="none" poster="/assets/oneday/demo-telegram.jpg"><source src="/assets/oneday/demo-telegram.mp4" type="video/mp4"></video>
+  <div class="od-points"><div class="od-point">
+    <div class="od-point-tx"><span class="n">Point 01</span><h3>시스템부터 가르칩니다</h3><p>세팅도 같이 하지만<br>내 일을 시스템으로 만드는 순서가 먼저입니다</p></div>
+    <figure class="od-frame od-point-media"><video class="od-auto" muted loop playsinline preload="none" poster="/assets/oneday/demo-telegram.jpg"><source src="/assets/oneday/demo-telegram.mp4" type="video/mp4"></video></figure>
     
+  </div><div class="od-point">
+    <div class="od-point-tx"><span class="n">Point 02</span><h3>서지영 대표가 직접 가르칩니다</h3><p>지금 쓰고 있는 AI 비서 화면을<br>그대로 열어 보여 드립니다</p></div>
+    <figure class="od-frame od-point-media tall"><video class="od-auto" muted loop playsinline preload="none" poster="/assets/oneday/demo-minutes.jpg"><source src="/assets/oneday/demo-minutes.mp4" type="video/mp4"></video></figure>
     
-  </figure><figure class="od-frame od-figure tall">
-    <video class="od-auto" muted loop playsinline preload="none" poster="/assets/oneday/demo-minutes.jpg"><source src="/assets/oneday/demo-minutes.mp4" type="video/mp4"></video>
-    
-    
-  </figure></div>
+  </div></div>
 </div>
 
 </section>

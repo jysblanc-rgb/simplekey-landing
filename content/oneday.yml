@@ -11,6 +11,8 @@ page:
   nav_cta: 1기 신청하기
   title: 대표를 위한 AI 위임 클래스 (ft. 클로드코드) · 심플키
   description: 일을 잘 시키는 법, 하루 동안 손으로 익히세요. 12월 12일(토) · 12월 19일(토) 오전 10시, 회차당 5명.
+  extra_css:
+    - /system/oneday-rc.css   # 리얼코치 느낌 구조·리듬(1안: 색은 심플키 것)
   noindex: true   # 지영님 확인 전까지 검색 비노출
 
 # 구획 순서 = 아래 덩어리가 적힌 순서 그대로. 순서를 바꾸려면 덩어리(주석 줄부터 다음 주석 줄 앞까지)를 통째로 옮긴다.
@@ -105,6 +107,7 @@ sections:
 
   # [후기]
   - pattern: od-reviews
+    bg: dark
     fields:
       eyebrow: Real
       headline: 먼저 넘긴 대표님들의 후기<br>그대로 공개합니다!
@@ -146,12 +149,14 @@ sections:
         - num: Point 01
           title: 시스템부터 가르칩니다
           body: 세팅도 같이 하지만<br>내 일을 시스템으로 만드는 순서가 먼저입니다
+          video: /assets/oneday/demo-telegram.mp4
+          poster: /assets/oneday/demo-telegram.jpg
         - num: Point 02
           title: 서지영 대표가 직접 가르칩니다
           body: 지금 쓰고 있는 AI 비서 화면을<br>그대로 열어 보여 드립니다
-      media:
-        - { video: /assets/oneday/demo-telegram.mp4, poster: /assets/oneday/demo-telegram.jpg }
-        - { video: /assets/oneday/demo-minutes.mp4, poster: /assets/oneday/demo-minutes.jpg, tall: true }
+          video: /assets/oneday/demo-minutes.mp4
+          poster: /assets/oneday/demo-minutes.jpg
+          tall: true
 
   # [오퍼]
   - pattern: od-offer

@@ -1,0 +1,28 @@
+/* ============================================================
+   그룹 원데이 · 2안: 리얼코치 색감 그대로 (2026-11-29)
+   oneday-rc.css 의 구조는 그대로 두고 토큰 값만 바꾼다. 실측값: 강조 rgb(17,80,241), 옅은 띠 rgb(218,227,244),
+   더 옅은 상자 rgb(244,248,255), 어두운 띠 검정·rgb(56,56,56), 본문 rgb(54,54,54), 흐린 글 rgb(136,136,136)
+   ============================================================ */
+:root{
+  --orange-600:#1150F1; --orange-700:#0C3DC0;
+  --brown-900:#000000;
+  --cream-100:#DAE3F4; --cream-200:#DAE3F4; --warm-050:#F4F8FF;
+  --warm-300:#D5DCEA; --warm-500:#8D95A6;
+  --ink-900:#212121; --gray-700:#363636; --gray-400:#888888;
+  --accent-tint:rgba(17,80,241,.10);
+  --border-soft:#D5DEEF;
+  --shadow-card:0 12px 32px rgba(17,40,110,.10);
+  --rc-ink-2:#383838;
+  --rc-accent-2:#5AA8F5;
+  --rc-marker:rgba(17,80,241,.22);
+  --rc-glow:0 6px 24px rgba(17,80,241,.16);
+}
+#top{background:
+  radial-gradient(1200px 600px at 85% 10%,rgba(17,80,241,.28),transparent 60%),
+  linear-gradient(180deg,#3A3A3A 0%,#000 60%)}
+#final{background:
+  radial-gradient(900px 700px at 100% 100%,#1150F1 0%,transparent 62%),#000}
+.nav{background:rgba(0,0,0,.72)}
+.od-sticky{background:rgba(0,0,0,.94)}
+.footer{background:#383838}
+.btn{box-shadow:none}

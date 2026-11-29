@@ -93,8 +93,15 @@ def build_page(yml_path):
     if not str(out_dir.resolve()).startswith(str(ROOT.resolve()) + "/"):
         sys.exit(f"[빌드 실패] 출력 경로가 저장소 바깥: {out_dir}")
 
+    # sections_from: 다른 내용 파일의 구획을 그대로 빌려 쓴다(디자인만 다른 안을 나란히 볼 때. 카피는 한 곳에서만 고친다)
+    sections_src = data
+    if page.get("sections_from"):
+        src_path = CONTENT / page["sections_from"]
+        if not src_path.exists():
+            sys.exit(f"[빌드 실패] sections_from 파일 없음: {src_path}")
+        sections_src = yaml.safe_load(src_path.read_text(encoding="utf-8"))
     sections_html = []
-    for sec in data.get("sections", []):
+    for sec in sections_src.get("sections", []):
         if sec.get("hide"):   # hide: true = 구획을 지우지 않고 꺼 둔다 (off 는 YAML 이 거짓값으로 읽어 쓰지 않는다)
             continue
         name = sec["pattern"]
@@ -122,6 +129,7 @@ def build_page(yml_path):
         "og_image": page.get("og_image", "https://simplekey.kr/assets/og.png"),
         "robots": "noindex, nofollow" if page.get("noindex", True) else "index, follow",
         "nav_cta": page.get("nav_cta", "무료 상담"),
+        "extra_css": "\n".join(f'<link rel="stylesheet" href="{html.escape(u)}">' for u in page.get("extra_css", []) if re.fullmatch(r"/system/[a-z0-9-]+\.css", u)),
         "sections": "\n\n".join(sections_html),
     }
     out = render(base, ctx)

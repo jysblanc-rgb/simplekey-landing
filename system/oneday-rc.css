@@ -1,0 +1,172 @@
+/* ============================================================
+   그룹 원데이 · 리얼코치 느낌 구조와 리듬 (2026-11-29)
+   레퍼런스 정리: ~/simplekey-work/group-workshop/realcoach-ref/리얼코치-디자인-정리.md
+   가져온 것: 굵은(800) 큰 제목과 가는(400) 윗줄의 대비, 꽉 찬 어두운 띠와 옅은 색 띠의 교차,
+             채운 색 상자 꼬리표, 테두리만 있는 흰 카드, 형광펜 밑줄 강조, 색 채운 번호 카드,
+             좌우가 번갈아 나오는 Point 줄, 알약 버튼, 마지막 어두운 띠의 반투명 상자와 큰 문장.
+   색은 토큰만 쓴다. 1안은 심플키 색 그대로, 2안은 oneday-rc-blue.css 가 토큰 값만 바꾼다.
+   ============================================================ */
+:root{
+  --rc-tint:var(--cream-100);          /* 옅은 색 띠 */
+  --rc-tint-soft:var(--warm-050);      /* 더 옅은 상자 */
+  --rc-ink:var(--brown-900);           /* 어두운 띠 */
+  --rc-ink-2:#3A2C27;                  /* 어두운 띠 위 카드 */
+  --rc-accent-2:#F29A3F;               /* 강조색의 밝은 쪽(그라데이션 끝) */
+  --rc-marker:rgba(232,114,0,.28);     /* 형광펜 */
+  --rc-outline:var(--accent);
+  --rc-glow:0 6px 24px rgba(232,114,0,.14);
+  --rc-radius:20px;
+  --fw-title:800;
+}
+
+/* ---- 띠 리듬: 흰색 ↔ 옅은 색 ↔ 어두운 색 ---- */
+.bg-warm{background:var(--rc-tint)}
+.bg-warm2{background:var(--rc-tint)}
+.bg-dark{background:var(--rc-ink)}
+.od-layout{background:var(--rc-tint)}
+.sec{padding-top:var(--sp-8);padding-bottom:var(--sp-8)}
+@media(max-width:767px){.sec,.sec.pad-lg,.sec.pad-md{padding-top:var(--sp-7);padding-bottom:var(--sp-7)}}
+
+/* ---- 제목: 윗줄은 가늘게, 아랫줄은 굵게 ---- */
+.sec-title{font-weight:800;letter-spacing:-1.2px;line-height:1.3;font-size:clamp(var(--fs-5),3.4vw,var(--fs-7))}
+.sec-title:has(br)::first-line{font-weight:400}
+.sec-sub{color:var(--text-muted)}
+.hl{color:var(--accent);font-weight:800}
+.od-answer .hl,.od-closing b,.od-body b{background:linear-gradient(transparent 58%,var(--rc-marker) 58%)}
+.bg-dark .od-body b{background:none}
+
+/* ---- 작은 꼬리표: 옅은 알약 ---- */
+.eyebrow{display:table;margin:0 auto var(--sp-3);padding:var(--sp-2) var(--sp-4);border-radius:var(--radius-pill);
+  background:var(--accent-tint);color:var(--accent);font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}
+.bg-dark .eyebrow{background:rgba(255,255,255,.14);color:var(--text-on-dark)}
+
+/* ---- 버튼: 알약, 채운 강조색 ---- */
+.btn{font-weight:600;padding:var(--sp-3) var(--sp-6);box-shadow:none}
+.btn:hover{transform:none}
+.nav{background:rgba(20,14,12,.72)}
+.nav .nav-cta{font-weight:600}
+
+/* ---- 맨 위 화면: 꽉 찬 어두운 띠, 검은 알약 꼬리표, 왼쪽 정렬 큰 제목 ---- */
+#top{position:relative;overflow:hidden;background:
+  radial-gradient(1200px 600px at 85% 10%,rgba(232,114,0,.20),transparent 60%),
+  linear-gradient(180deg,#2B211D 0%,var(--rc-ink) 55%,#0E0A09 100%)}
+.od-chip{background:#000;border:0;color:#fff;font-weight:700;font-size:var(--fs-1);padding:var(--sp-2) var(--sp-4);letter-spacing:0}
+.od-h1{font-weight:800;line-height:1.3;letter-spacing:-1.5px;margin-top:var(--sp-5)}
+.od-h1 .hl{color:var(--accent)}
+.od-hero-sub{font-weight:400;font-size:clamp(var(--fs-2),2vw,var(--fs-4));color:var(--text-on-dark-sub)}
+.od-goal{background:rgba(255,255,255,.08);border-left:0;border-radius:var(--sp-3);padding:var(--sp-3) var(--sp-4)}
+.od-goal b{color:#fff}
+@media(max-width:1023px){.od-goal{border-top:0}}
+.od-hero-media{border:0;border-radius:var(--rc-radius);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+
+/* ---- 문제 공감: 채운 색 상자 꼬리표 + 흰 카드 속 질문 ---- */
+#ask{background:var(--rc-tint)}
+.od-lead{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:var(--fs-4);padding:var(--sp-2) var(--sp-4);margin-bottom:var(--sp-5);letter-spacing:-.5px}
+#ask .sec-title{background:var(--bg-card);border-radius:var(--sp-2);padding:var(--sp-5) var(--sp-4);box-shadow:0 2px 10px rgba(0,0,0,.06);font-size:clamp(var(--fs-4),2.8vw,var(--fs-6))}
+.od-pills{grid-template-columns:repeat(2,1fr);max-width:640px}
+.od-pills li{background:var(--bg-card);border:1.5px solid var(--rc-outline);box-shadow:var(--rc-glow);border-radius:var(--rc-radius);font-size:var(--fs-2);padding:var(--sp-4)}
+@media(max-width:767px){.od-pills{grid-template-columns:1fr}}
+
+/* ---- 착각 반박: 흰 띠, 테두리 카드, 회색 상자 속 큰 한마디 ---- */
+#myth{background:var(--bg-page)}
+.od-myths li{border:1.5px solid var(--text-strong);border-radius:var(--rc-radius);box-shadow:0 6px 20px rgba(0,0,0,.06);padding:var(--sp-4)}
+.od-myths .x{width:var(--sp-5);height:var(--sp-5);border-radius:50%;background:var(--text-strong);color:#fff;display:grid;place-items:center;font-size:var(--fs-1)}
+.od-punch{display:inline-block;background:var(--rc-tint);padding:var(--sp-2) var(--sp-5);font-weight:800}
+
+/* ---- 솔루션 흐름 ---- */
+.od-flow li{background:var(--accent);color:#fff;border-radius:var(--sp-2)}
+.od-flow li + li::before{color:var(--text-strong)}
+
+/* ---- 비교 ---- */
+.od-vs-card{border:1.5px solid var(--text-strong);border-radius:var(--rc-radius)}
+.od-vs-card.us{background:var(--bg-card);border-color:var(--rc-outline);box-shadow:var(--rc-glow)}
+.od-vs-card.us h3{color:var(--accent)}
+.od-vs-card.us li{color:var(--text-strong)}
+
+/* ---- 커리큘럼: 옅은 띠 위 흰 카드, 번호는 작게 위에 ---- */
+#curriculum{background:var(--rc-tint)}
+.od-curri{grid-template-columns:repeat(2,1fr);max-width:960px;gap:var(--sp-3)}
+.od-curri li{flex-direction:column;align-items:flex-start;gap:var(--sp-2);background:var(--bg-card);border-radius:var(--rc-radius);padding:var(--sp-4)}
+.od-curri li:last-child:nth-child(odd){grid-column:1/-1}
+.od-curri .n{font-size:var(--fs-1);font-weight:700;color:var(--text-strong);letter-spacing:0}
+.od-curri .t{font-size:var(--fs-3);font-weight:800;color:var(--accent)}
+@media(max-width:767px){.od-curri{grid-template-columns:1fr}.od-curri .t{font-size:var(--fs-2)}}
+
+/* ---- 이정표(어두운 띠) ---- */
+.od-levels li{border-radius:var(--sp-3);background:rgba(255,255,255,.1);border:0}
+.od-levels li.now{background:var(--accent)}
+
+/* ---- 후기: 어두운 띠 위 흰 카드 ---- */
+#reviews .sec-title{color:#fff}
+.od-review{border:0;border-radius:var(--rc-radius)}
+.od-review .lab{display:inline-block;background:var(--accent-tint);color:var(--accent);padding:var(--sp-1) var(--sp-3);border-radius:var(--radius-pill);font-size:14px}
+.od-review .q p{font-weight:800;background:linear-gradient(transparent 62%,var(--rc-marker) 62%);display:inline}
+.od-review .when{display:block;width:max-content}
+.bg-dark .od-disclaimer{color:var(--text-on-dark-muted)}
+
+/* ---- 대표 서사 ---- */
+.od-story-h{font-weight:800}
+.od-story-h:has(br)::first-line{font-weight:400}
+.od-story-photo{border-radius:var(--rc-radius)}
+
+/* ---- 서지영의 생각 ---- */
+.od-letter{border:0;border-radius:var(--rc-radius);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.od-letter .eyebrow{margin-left:0}
+
+/* ---- 신뢰 Point: 글과 화면이 좌우로 번갈아 ---- */
+.od-points{display:grid;grid-template-columns:1fr;gap:var(--sp-7);max-width:1000px}
+.od-point{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6);align-items:center;border:0;padding:0;background:none;box-shadow:none}
+.od-point:nth-child(even) .od-point-tx{order:2}
+.od-point .n{font-size:var(--fs-1);font-weight:700;color:var(--accent);letter-spacing:0}
+.od-point h3{margin-top:var(--sp-3);font-size:clamp(var(--fs-4),2.6vw,var(--fs-6));font-weight:800;line-height:1.35;letter-spacing:-.8px}
+.od-point p{margin-top:var(--sp-3);font-size:var(--fs-1);color:var(--text-muted);line-height:1.7}
+.od-point-media{margin:0;border-radius:var(--rc-radius)}
+.od-point-media.tall{max-width:360px;justify-self:center}
+@media(max-width:767px){.od-point{grid-template-columns:1fr;gap:var(--sp-4)}.od-point:nth-child(even) .od-point-tx{order:0}}
+
+/* ---- 오퍼(어두운 띠) ---- */
+.od-stack li{border:0;border-radius:var(--sp-3);background:var(--rc-ink-2)}
+.od-price strong{background:linear-gradient(90deg,var(--accent),var(--rc-accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---- 추천 대상 ---- */
+.od-checks li{border:1.5px solid var(--rc-outline);border-radius:var(--rc-radius);box-shadow:var(--rc-glow);padding:var(--sp-4)}
+.od-checks .chk{width:var(--sp-5);height:var(--sp-5);border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:var(--fs-1)}
+
+/* ---- 신청하지 마세요: 색 채운 번호 카드 ---- */
+#notfor .sec-title{color:var(--accent)}
+#notfor .od-lead{display:block;background:none;color:var(--text-strong);font-weight:800;font-size:clamp(var(--fs-4),3vw,var(--fs-6));padding:0;margin-bottom:0;letter-spacing:-1px;line-height:1.3}
+.od-notfor{grid-template-columns:repeat(2,1fr);max-width:880px;gap:var(--sp-3)}
+.od-notfor li{flex-direction:column;gap:var(--sp-3);padding:var(--sp-5) var(--sp-4);border-radius:var(--rc-radius);color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+.od-notfor li:nth-child(4n+1){background:linear-gradient(160deg,var(--rc-ink) 0%,var(--accent) 140%)}
+.od-notfor li:nth-child(4n+2){background:var(--accent)}
+.od-notfor li:nth-child(4n+3){background:linear-gradient(180deg,var(--accent) 0%,var(--rc-accent-2) 100%)}
+.od-notfor li:nth-child(4n+4){background:linear-gradient(200deg,var(--rc-ink) 20%,var(--rc-ink-2) 100%)}
+.od-notfor .n{color:#fff;font-size:var(--fs-1);font-weight:700;letter-spacing:0}
+.od-notfor h3{color:#fff;font-size:var(--fs-3);font-weight:800;padding-bottom:var(--sp-3);border-bottom:1px solid rgba(255,255,255,.35)}
+.od-notfor p{color:rgba(255,255,255,.92);margin-top:var(--sp-3)}
+@media(max-width:767px){.od-notfor{grid-template-columns:1fr}}
+
+/* ---- 안내·환불 ---- */
+.od-info,.od-refund{border:0;border-radius:var(--rc-radius);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.faq-list details{border:1.5px solid var(--border-soft);border-radius:var(--sp-3)}
+
+/* ---- 마지막: 어두운 띠, 반투명 상자, 큰 문장 ---- */
+#final{position:relative;overflow:hidden;background:
+  radial-gradient(900px 700px at 100% 100%,var(--accent) 0%,transparent 62%),
+  linear-gradient(180deg,#0E0A09,var(--rc-ink))}
+#final .od-body{margin-top:0;background:rgba(255,255,255,.1);border-radius:var(--sp-3);padding:var(--sp-5) var(--sp-4);color:#fff;font-size:clamp(var(--fs-2),2.2vw,var(--fs-4))}
+.od-slogan{font-weight:800;background:linear-gradient(90deg,#fff,var(--rc-accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.od-identity{color:#fff;font-weight:600}
+
+/* ---- 신청은 이렇게 ---- */
+.od-track{border-radius:var(--rc-radius)}
+.od-track li{border-radius:var(--sp-3)}
+
+/* ---- 신청 카드 ---- */
+.od-apply{border-top:0;border-radius:var(--rc-radius);box-shadow:0 12px 40px rgba(0,0,0,.10)}
+.od-date{border-width:1.5px;border-radius:var(--sp-3)}
+.od-date.on{box-shadow:var(--rc-glow)}
+.od-pay{border-radius:var(--sp-3)}
+.od-kakao{border-radius:var(--sp-3)}
+.od-apply-deadline{background:var(--rc-tint)}
+.od-sticky{background:rgba(14,10,9,.94)}

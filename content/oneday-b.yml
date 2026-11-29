@@ -1,0 +1,13 @@
+# 그룹 원데이 상세페이지 2안: 리얼코치 색감 그대로(파랑). 구획·카피는 oneday.yml 것을 그대로 빌려 쓴다(여기서 고치지 않는다).
+page:
+  slug: oneday-b
+  base: base-product.html
+  nav_cta: 1기 신청하기
+  title: 대표를 위한 AI 위임 클래스 (ft. 클로드코드) · 심플키
+  description: 일을 잘 시키는 법, 하루 동안 손으로 익히세요. 12월 12일(토) · 12월 19일(토) 오전 10시, 회차당 5명.
+  canonical: https://simplekey.kr/p/oneday/
+  sections_from: oneday.yml
+  extra_css:
+    - /system/oneday-rc.css
+    - /system/oneday-rc-blue.css
+  noindex: true
