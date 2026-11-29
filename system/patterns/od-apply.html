@@ -1,0 +1,25 @@
+<!-- meta: bg=warm2 pad=lg id=apply -->
+<!-- 그룹 원데이 · 신청 영역: 날짜 선택·남은 자리·값·할부·마감·결제하기·카톡 상담. 값은 /assets/oneday/config.json 에서 읽는다(oneday.js) -->
+<div class="container-narrow">
+  <div class="od-apply card" data-od-apply>
+    <p class="od-apply-name">{{product}}</p>
+    <div class="od-type" data-od-type hidden></div>
+    <div data-od-pane="group">
+      <p class="od-apply-label">{{label_date}}</p>
+      <div class="od-dates-pick" data-od-sessions role="radiogroup" aria-label="{{label_date}}"><p class="od-loading">{{loading}}</p></div>
+      <div class="od-apply-price">
+        <div class="row"><span>{{label_was}}</span><s data-od-was></s></div>
+        <div class="row now"><span>{{label_now}}</span><strong data-od-now></strong></div>
+        <div class="row inst"><span>{{label_inst}}</span><b data-od-inst></b></div>
+      </div>
+      <p class="od-apply-deadline" data-od-deadline></p>
+      <button type="button" class="btn od-pay" data-od-pay disabled>{{pay}}</button>
+      <p class="od-apply-hint" data-od-hint>{{hint_pick}}</p>
+    </div>
+    <div data-od-pane="one" hidden></div>
+    <div class="od-apply-kakao">
+      {{#kakao_lead}}<p>{{kakao_lead}}</p>{{/kakao_lead}}
+      <a class="btn-ghost od-kakao" href="#" data-od-kakao="apply" rel="noopener">{{kakao}}</a>
+    </div>
+  </div>
+</div>

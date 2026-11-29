@@ -1,0 +1,9 @@
+<!-- meta: bg=dark pad=lg id=levels -->
+<!-- 그룹 원데이 · 이정표: 여는 글 + 레벨 사다리(도착점 표시) + 닫는 글 -->
+<div class="container-narrow od-center">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  {{#lead}}<p class="od-body">{{{lead}}}</p>{{/lead}}
+  <ol class="od-levels">{{#levels}}<li{{#now}} class="now"{{/now}}><span class="tag">{{tag}}</span><span class="nm">{{name}}</span>{{#now}}<span class="here">{{now}}</span>{{/now}}</li>{{/levels}}</ol>
+  {{#body}}<p class="od-body">{{{body}}}</p>{{/body}}
+  {{#next}}<p class="od-next">{{next}}</p>{{/next}}
+</div>

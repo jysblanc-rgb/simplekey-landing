@@ -1,0 +1,8 @@
+<!-- meta: bg=warm pad=lg id=info -->
+<!-- 그룹 원데이 · 클래스 안내 + 환불 규정: 표 꼴 -->
+<div class="container-narrow">
+  <h2 class="sec-title">{{headline}}</h2>
+  <dl class="od-info card">{{#rows}}<div><dt>{{k}}</dt><dd>{{{v}}}</dd></div>{{/rows}}</dl>
+  <h2 class="sec-title od-gap">{{refund_headline}}</h2>
+  <ul class="od-refund card">{{#refund}}<li>{{.}}</li>{{/refund}}</ul>
+</div>

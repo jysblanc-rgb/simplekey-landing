@@ -1,0 +1,7 @@
+<!-- meta: bg=white pad=lg id=notfor -->
+<!-- 그룹 원데이 · 이런 분은 신청하지 마세요: 여는 글 + 01~ 필터 -->
+<div class="container-narrow">
+  {{#lead}}<p class="od-lead od-center">{{{lead}}}</p>{{/lead}}
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <ol class="od-notfor">{{#items}}<li><span class="n">{{num}}</span><div><h3>{{title}}</h3><p>{{{body}}}</p></div></li>{{/items}}</ol>
+</div>

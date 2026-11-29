@@ -1,0 +1,10 @@
+<!-- meta: bg=white pad=lg id=points -->
+<!-- 그룹 원데이 · 신뢰 Point 01~: 번호 + 제목 + 설명, 아래 화면 -->
+<div class="container">
+  <div class="od-points">{{#items}}<div class="od-point card"><span class="n">{{num}}</span><h3>{{title}}</h3><p>{{{body}}}</p></div>{{/items}}</div>
+  <div class="od-media-row">{{#media}}<figure class="od-frame od-figure{{#tall}} tall{{/tall}}">
+    {{#video}}<video class="od-auto" muted loop playsinline preload="none" poster="{{poster}}"><source src="{{video}}" type="video/mp4"></video>{{/video}}
+    {{#image}}<img src="{{image}}" alt="{{caption}}" loading="lazy">{{/image}}
+    {{#caption}}<figcaption>{{caption}}</figcaption>{{/caption}}
+  </figure>{{/media}}</div>
+</div>

@@ -1,0 +1,7 @@
+<!-- meta: bg=warm pad=lg id=target -->
+<!-- 그룹 원데이 · 추천 대상: 체크 목록 + 닫는 줄 -->
+<div class="container-narrow od-center">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <ul class="od-checks">{{#items}}<li><span class="chk">✓</span>{{.}}</li>{{/items}}</ul>
+  {{#closing}}<p class="od-closing">{{{closing}}}</p>{{/closing}}
+</div>

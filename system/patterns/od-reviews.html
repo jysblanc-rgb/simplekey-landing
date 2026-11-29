@@ -1,0 +1,16 @@
+<!-- meta: bg=warm pad=lg id=reviews -->
+<!-- 그룹 원데이 · 후기: 대괄호 라벨 + 시점별 인용 + 이름 + 영상/캡처, 맨 아래 면책 -->
+<div class="container">
+  {{#eyebrow}}<span class="eyebrow">{{eyebrow}}</span>{{/eyebrow}}
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <div class="od-reviews">{{#cases}}
+    <article class="od-review card">
+      <p class="lab">{{label}}</p>
+      {{#quotes}}<div class="q">{{#when}}<span class="when">{{when}}</span>{{/when}}<p>{{text}}</p></div>{{/quotes}}
+      <p class="who">{{who}}</p>
+      {{#video}}<div class="od-frame"><video controls playsinline preload="none" poster="{{poster}}" data-od-video="{{who}}"><source src="{{video}}" type="video/mp4"></video></div>{{/video}}
+      {{#image}}<div class="od-frame"><img src="{{image}}" alt="{{who}} 후기 캡처" loading="lazy"></div>{{/image}}
+    </article>{{/cases}}
+  </div>
+  {{#disclaimer}}<p class="od-disclaimer">{{disclaimer}}</p>{{/disclaimer}}
+</div>

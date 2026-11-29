@@ -1,0 +1,10 @@
+<!-- meta: bg=dark pad=lg id=offer -->
+<!-- 그룹 원데이 · 오퍼: 함께 드리는 것 목록 + 값 + 셈 + 버튼 -->
+<div class="container-narrow od-center">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  {{#sub}}<p class="sec-sub">{{sub}}</p>{{/sub}}
+  <ul class="od-stack">{{#items}}<li><b>{{title}}</b><span>{{desc}}</span>{{#note}}<em>{{note}}</em>{{/note}}</li>{{/items}}</ul>
+  <div class="od-price"><s>{{price_was}}</s><strong>{{price_now}}</strong></div>
+  {{#calc}}<p class="od-body">{{{calc}}}</p>{{/calc}}
+  <div class="btn-row"><a class="btn" href="#apply" data-od-cta="offer">{{cta}}</a></div>
+</div>

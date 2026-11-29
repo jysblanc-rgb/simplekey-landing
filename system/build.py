@@ -106,7 +106,12 @@ def build_page(yml_path):
             f'<section id="{sec_id}" class="sec bg-{bg}{pad_cls}" data-pattern="{name}">\n{body}\n</section>'
         )
 
-    base = (SYSTEM / "base.html").read_text(encoding="utf-8")
+    # 스켈레톤 선택: 기본 base.html. 상품 판매 페이지는 page.base 로 다른 스켈레톤(base-*.html)을 고를 수 있다.
+    # 어떤 스켈레톤이든 아래 픽셀·GTM 기계 검증을 똑같이 통과해야 한다.
+    base_name = page.get("base", "base.html")
+    if not re.fullmatch(r"base(-[a-z0-9]+)?\.html", base_name) or not (SYSTEM / base_name).exists():
+        sys.exit(f"[빌드 실패] 스켈레톤 없음 또는 이름 규칙 위반: {base_name}")
+    base = (SYSTEM / base_name).read_text(encoding="utf-8")
     canonical = page.get("canonical", f"https://simplekey.kr/p/{slug}/")
     ctx = {
         "title": page.get("title", "심플키"),
@@ -114,6 +119,7 @@ def build_page(yml_path):
         "canonical": canonical,
         "og_image": page.get("og_image", "https://simplekey.kr/assets/og.png"),
         "robots": "noindex, nofollow" if page.get("noindex", True) else "index, follow",
+        "nav_cta": page.get("nav_cta", "무료 상담"),
         "sections": "\n\n".join(sections_html),
     }
     out = render(base, ctx)

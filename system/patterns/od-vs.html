@@ -1,0 +1,16 @@
+<!-- meta: bg=warm pad=lg id=vs -->
+<!-- 그룹 원데이 · 비교: 왼쪽(다른 하루) VS 오른쪽(이 클래스) -->
+<div class="container">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <div class="od-vs">
+    <div class="od-vs-card them">
+      <h3>{{them_title}}</h3>
+      <ul>{{#them}}<li>{{.}}</li>{{/them}}</ul>
+    </div>
+    <div class="od-vs-mid">VS</div>
+    <div class="od-vs-card us">
+      <h3>{{us_title}}</h3>
+      <ul>{{#us}}<li>{{.}}</li>{{/us}}</ul>
+    </div>
+  </div>
+</div>

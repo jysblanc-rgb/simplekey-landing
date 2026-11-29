@@ -1,0 +1,8 @@
+<!-- meta: bg=white pad=lg id=ask -->
+<!-- 그룹 원데이 · 문제 공감: 대표에게 직접 묻는 질문 + 일 목록 + 닫는 줄 -->
+<div class="container-narrow od-center">
+  {{#lead}}<p class="od-lead">{{lead}}</p>{{/lead}}
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <ul class="od-pills">{{#items}}<li>{{.}}</li>{{/items}}</ul>
+  {{#closing}}<p class="od-closing">{{{closing}}}</p>{{/closing}}
+</div>

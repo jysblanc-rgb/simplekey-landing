@@ -1,0 +1,10 @@
+<!-- meta: bg=white pad=lg id=story -->
+<!-- 그룹 원데이 · 대표 서사: 사진 + 짧은 줄 서사 + 서명 -->
+<div class="container od-story">
+  {{#photo}}<img class="od-story-photo" src="{{photo}}" alt="{{sign}}" loading="lazy">{{/photo}}
+  <div class="od-story-tx">
+    <h2 class="od-story-h">{{{headline}}}</h2>
+    {{#paras}}<p>{{{.}}}</p>{{/paras}}
+    <p class="od-sign">{{{sign_line}}}</p>
+  </div>
+</div>
