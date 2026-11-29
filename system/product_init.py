@@ -109,7 +109,9 @@ def run(path):
     if a.get("버튼 글"): f["btn1"] = a["버튼 글"]
     if price: f["sum"] = f"{price:,}원"
     mo = a.get("월 할부 금액") or (f"{round(price / months):,}원" if price and months else "")
-    if mo: f["left"] = f"월 <strong>{mo}</strong>"
+    if not direct:                               # 회차형 하단 바 왼쪽은 남은 자리(페이지가 열리면 config 로 다시 채움)
+        f["left"] = f"남은 자리<strong>{cfg['capacity']}/{cfg['capacity']}</strong>"
+    elif mo: f["left"] = f"월 <strong>{mo}</strong>"
     if not direct:
         head["sessions"] = [r[0] for r in rounds]; head["capacity"] = cfg["capacity"]
     hdr = f"# 자동 생성: system/product_init.py (개요표 답 「웹 설정」). page·t-sticky 값은 답 파일에서 고치고, 재료 지도(assets)·기본값(defaults)은 여기서 고쳐도 남는다.\n"
