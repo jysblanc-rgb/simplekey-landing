@@ -62,18 +62,33 @@ PIC_FIELD = {"t-hero": "person", "t-profile": "photo", "t-band": "photo", "t-cas
 PIC_TAGS = {"그림", "사진", "이미지", "캡처"}   # 경로면 틀의 사진 칸(없으면 t-ph 사진), 설명 글이면 t-ph 자리 상자
 
 
+PIC_KEYS = {"img", "photo", "person", "big_video", "small", "src"}   # big 은 t-showcase 에서만 사진(t-case 의 big 은 초대형 숫자 글)
+ASSETS = {}
+
+
+def resolve_asset(text, assets):
+    """카피의 그림 글(파일 이름·설명)을 머리 파일 assets 지도로 사이트 경로에 잇는다. 경로면 그대로"""
+    t = text.strip()
+    if t.startswith(("/", "http")):
+        return t, None
+    for k, v in assets.items():
+        if k in t:
+            return (v["src"], v.get("poster")) if isinstance(v, dict) else (v, None)
+    return None, None
+
+
 JOIN_KEYS = {"body", "a", "desc", "quote"}   # 목록 칸 안에서 여러 줄로 쓰는 글
 PENDING = {}
-MONTH_RE = re.compile(r"월\s*([\d,]+)\s*원(\s*\(?\d+개월 할부\)?)?")
+UNIT_RE = re.compile(r"(시간당|1시간에|하루|일당|회당)\s*([\d,]+)\s*원")
 
 
-def month_rule(text):
-    """지영님 11/30 00:11: 나눠 보이는 값은 10만 원 미만만. 월 금액이 10만 원 이상이면 「12개월 할부 가능」으로"""
-    m = MONTH_RE.search(text)
-    if not m or int(m.group(1).replace(",", "")) < 100000:
+def unit_rule(text):
+    """지영님 11/30 00:11 「시간당으로 표시할 거면 무조건 10만원대 미만이어야 돼. 12개월 할부.」
+    시간당·하루 같은 나눈 단위가 10만 원 이상이면 그 말을 빼고 줄 번호를 남긴다. 월 할부 금액(00:55)은 건드리지 않는다."""
+    m = UNIT_RE.search(text)
+    if not m or int(m.group(2).replace(",", "")) < 100000:
         return text, False
-    rest = MONTH_RE.sub("", text).strip(" ·()")
-    return ("12개월 할부 가능" + (" · " + rest if rest else "")), True
+    return UNIT_RE.sub("", text).strip(" ·,"), True
 
 
 class Fail(Exception):
@@ -91,7 +106,7 @@ def field_of(tag, lineno):
 
 def put(fields, key, val):
     """key: main / items.title / items+ / items.0 같은 꼴을 fields 에 넣는다"""
-    if key.endswith("+"):
+    if key.endswith("+") and "." not in key:
         fields.setdefault(key[:-1], []).append(val)
         return
     if "." in key:
@@ -100,7 +115,8 @@ def put(fields, key, val):
         if sub.endswith("+"):                      # items.tags+ = 마지막 칸 안 문자열 목록
             if not arr:
                 arr.append({})
-            arr[-1].setdefault(sub[:-1], []).append(val)
+            parts = [x.strip() for x in str(val).split("→")] if sub[:-1] == "flow" else [val]
+            arr[-1].setdefault(sub[:-1], []).extend(p for p in parts if p)
             return
         last = fields.get("_last_" + lst)
         if arr and sub in arr[-1] and sub in JOIN_KEYS and last == sub:   # 여러 줄 글은 이어 붙임
@@ -160,13 +176,29 @@ def convert(md_text):
             continue   # 화면 줄 앞의 설명 줄은 넘김
         tag, text = m.group(1), m.group(2)
         text = text.split(" ← ")[0].split("←")[0].strip()
+        text = re.sub(r"^>\s*", "", text)     # 마크다운 인용 「>」 표시는 뗌
+        raw_text = text
         if MARK_RE.search(text):
             notes.append(f"L{i} {MARK_RE.search(text).group(1)}")
             text = MARK_RE.sub("", text).strip()
         tag = tag.strip()
-        text, hid = month_rule(text)
+        fld = tag.split("·", 1)[1].strip() if "·" in tag else ""
+        leaf = fld.split(".")[-1].rstrip("+")
+        if leaf in PIC_KEYS or (leaf == "big" and cur["pattern"] == "t-showcase"):
+            path, poster = resolve_asset(raw_text, ASSETS)
+            if path:
+                put(cur["fields"], fld, path)
+                if poster and fld.endswith("big_video"):
+                    cur["fields"][fld.split(".")[0]][-1]["big"] = poster
+                continue
+            if "." not in fld:
+                ph = {"pattern": "t-ph", "fields": {"want": MARK_RE.sub("", raw_text).strip() or raw_text}}
+                sections.insert(sections.index(cur) + 1, ph)
+            gaps.append(f"L{i} [{tag}] 재료 지도에 없음 → {'사진 자리 상자' if '.' not in fld else '빈 칸'}: {raw_text[:40]}")
+            continue
+        text, hid = unit_rule(text)
         if hid:
-            gaps.append(f"L{i} 월 금액 10만 원 이상이라 「12개월 할부 가능」으로 바꿈(지영님 00:11)")
+            gaps.append(f"L{i} 시간당·하루 단위가 10만 원 이상이라 그 말을 뺌(지영님 00:11)")
         if cur.get("_role") == "07" and tag == "비포" and cur["pattern"] != "t-case":
             cur["pattern"] = "t-case"; cur["fields"].pop("quote", None)
         if "·" in tag:
@@ -200,13 +232,14 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--slug", help="페이지 주소 /p/<slug>/ (머리 파일 값보다 먼저)")
     a = ap.parse_args()
+    head = yaml.safe_load(Path(a.head).read_text(encoding="utf-8"))
+    ASSETS.update(head.get("assets", {}) or {})
     try:
         secs, notes = convert(Path(a.copy).read_text(encoding="utf-8"))
     except Fail as e:
         sys.exit(f"[변환 멈춤] {e}")
     if not secs:
         sys.exit("[변환 멈춤] (화면: t-…) 줄이 하나도 없어요")
-    head = yaml.safe_load(Path(a.head).read_text(encoding="utf-8"))
     body = []
     for s in secs:
         s.pop("_from", None); s.pop("_role", None)
@@ -214,6 +247,10 @@ def main():
         if s["pattern"] == "t-flip" and len(f.get("guess", [])) == 1 and not (f.get("ans") or f.get("word")):
             f["ans"] = f.pop("guess")[0]       # 오답 후보가 하나뿐이고 답 칸이 비면 그건 답
             print(f"  ↺ t-flip guess 한 개 → ans 로 옮김: {f['ans']}")
+        if s["pattern"] == "t-urgency" and f.get("rounds") and head.get("sessions"):
+            cap = int(head.get("capacity", 5))
+            for r, sid in zip(f["rounds"], head["sessions"]):
+                r.setdefault("sid", str(sid)); r.setdefault("left", [1] * cap); r.setdefault("left_n", str(cap)); r.setdefault("cap", str(cap))
         if s["pattern"] == "t-faq2":           # 점 진행 번호 자동
             its = s["fields"].get("items", [])
             for n, it in enumerate(its, 1):

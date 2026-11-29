@@ -55,3 +55,17 @@ tail:
     agree: 환불 안내(수업 7일 전까지 100% · 3일 전까지 50% · 그 뒤 불가)를 확인했어요
     pay_note: 결제는 래피드 결제 화면에서 진행돼요
     pay_btn: 결제하러 가기
+# 재료 지도: 카피 그림 줄에 이 글자가 들어 있으면 이 사이트 파일로 잇는다(영상은 poster = 첫 화면 사진)
+assets:
+  패캠시연재료_2-1-2_문의관리대시보드: {src: /assets/oneday-v13/v-inquiry.mp4, poster: /assets/oneday-v13/v-inquiry.jpg}
+  패캠시연재료_2-3-1: {src: /assets/oneday-v13/v-contract.mp4, poster: /assets/oneday-v13/v-contract.jpg}
+  견적서_시트채우기: {src: /assets/oneday-v13/v-quote.mp4, poster: /assets/oneday-v13/v-quote.jpg}
+  팔로업메일_PM업로드본: {src: /assets/oneday-v13/v-followup.mp4, poster: /assets/oneday-v13/v-followup.jpg}
+  서지영 대표 사진: /assets/founder.jpg
+  비○○슨: /assets/oneday-v13/rv-melluna.jpg
+  라트로프: /assets/oneday-v13/rv-latrof.jpg
+  웰니스엠에스: /assets/oneday-v13/rv-wellness.jpg
+  신의한수: /assets/oneday-v13/case-probel.jpg
+# 회차 번호(config.json sessions id 순서)와 정원: 마감 구획 남은 자리 점을 config 로 채울 때 씀
+sessions: ["1212", "1219"]
+capacity: 5

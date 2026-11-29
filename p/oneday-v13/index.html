@@ -58,14 +58,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="top" class="sec bg-dark pad-md" data-pattern="t-hero">
 <!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 질문·사진 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-hero · 첫 화면: 사람 사진 배경 + 꼬리표 1 + 메인 2줄 + 서브 1줄 + 버튼 1. 한 화면 안에 끝남 (리얼코치 P1: 메인 28px 2~4줄 26~35자, 서브 18px 1~2줄) -->
-<div class="tp t-hero"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·얼굴 폭 18% 안)"><span class="tp-type">t-hero 첫 화면</span>
+<div class="tp t-hero"><span class="bgimg" style="background-image:url('/assets/founder.jpg')"></span><span class="tp-type">t-hero 첫 화면</span>
   <div class="tw">
     <span class="tp-pill" data-slot="꼬리표 1줄·15자 안">심플키 | 시스템 빌더</span>
-    <p class="lead" data-slot="서브 1~2줄(메인 위)">직원이 있는 대표도, 1인 대표도<br>중요한 일에 집중하고 싶은 대표님을 위해</p>
-    <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px"><span class="ln thin">지금 하고 있는 그 일,</span><span class="ln">대표님만 할 수 있는 일인가요?</span></h1>
+    
+    <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px">지금 하고 있는 그 일,<br>대표님만 할 수 있는 일인가요?</h1>
     <p class="tp-sub" data-slot="서브 1줄·25자 안·17px">내 일을 넘겨받는 AI 직원을 내 손으로 세우는 하루</p>
-    <p class="prod" data-slot="상품 이름">대표를 위한 AI 위임 클래스 (ft. 클로드코드)</p><p class="meta">대표 대상 AI 위임 교육(클로드 코드) · 서지영 심플키 대표</p><p class="meta">12/12(토) · 12/19(토) 오전 10시~오후 5시 · 서울 잠실역 인근 · 오프라인</p>
-    <a class="tp-btn" href="#apply" data-sheet="open" data-od-cta="hero">날짜 고르고 결제하기</a>
+    
+    <a class="tp-btn" href="" data-sheet="open" data-od-cta="hero">날짜 고르고 결제하기</a>
   </div>
 </div>
 
@@ -73,58 +73,64 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </section>
 
-<section id="pricebox" class="sec bg-warm pad-md" data-pattern="t-pricebox">
-<!-- tags: 역할 = 08 오퍼(오퍼) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-pricebox · 첫 화면 바로 아래 일정·가격 상자 (크리투스 08-CR-7 가격 박스 구조, 핏크닉 F15 날짜 카드). 상품 이름 → 정가 → 1기 값(가장 큼) → 회차별 남은 자리(config 진짜 값으로 바뀜) → 결제 마감 → 조건 한 줄 → 버튼 1. 정가는 취소선 없이 글로만(실판매 실적 없을 때) -->
-<div class="tp t-pricebox"><span class="tp-type">t-pricebox 일정·가격 상자</span><div class="tw"><div class="pb">
-  
-  <p class="nm" data-slot="상품 이름">대표를 위한 AI 위임 클래스 (ft. 클로드코드)</p>
-  <div class="pr" data-slot="정가 · 기수 · 값"><span class="was">정가 120만원</span><span class="gen">1기</span><b class="now">99만원</b></div>
-  <ul class="rs" data-slot="회차별 남은 자리(config)"><li data-sid="1212"><b>12/12 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감: 12/12 회차는 12/10 밤</small></li><li data-sid="1219"><b>12/19 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감: 12/19 회차는 12/17 밤</small></li></ul>
-  <p class="ft">6시간 수업 · 점심 제공</p>
-  <a class="tp-btn" href="#apply" data-sheet="open" data-od-cta="pricebox">날짜 고르고 결제하기</a>
-</div></div></div>
+<section id="quote" class="sec bg-warm pad-md" data-pattern="t-quote">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 고객 말 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-quote · 증거 한 장: 숫자 든 고객 말 3줄, 숫자 하나만 오렌지 (리얼코치 메인 2번) -->
+<div class="tp t-quote tp-c"><span class="tp-type">t-quote 증거 한 장</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1줄·15자 안">먼저, 한 대표님의 말부터 들어 보세요</h2>
+  <div class="card" data-slot="고객 말 3줄·70자 안·숫자 1곳"><div class="who"></div><p>진짜 능력있는 경력자 직원 2~3명 데리고 있는거 같아요.<br>1인임에도 사업확장을 할 여유가 생겼습니다.<br>맘같아선 나만 알고 싶은 치트키 같은 녀석이지만..</p><small>비○○슨 대표님 · 2026.10.01</small></div>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>이런 말은 뒤에도 이어져요. 먼저 날짜와 값부터 볼게요.</p></div>
+
+</section>
+
+<section id="facts" class="sec bg-white pad-md" data-pattern="t-facts">
+<!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
+<div class="tp t-facts"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름"><li><b>12/12(토) · 12/19(토) 오전 10시~오후 5시(6시간 수업 · 점심 제공) · 서울 잠실역 인근 · 오프라인</b>직원이 있는 대표도, 1인 대표도</li><li><b>정가 120만원</b>1기</li><li><b>99만원</b>남은 자리 12/12 회차 5/5 · 12/19 회차 5/5</li></ul></div></div>
 
 
 </section>
 
-<section id="tabs" class="sec bg-white pad-md" data-pattern="t-tabs">
-<!-- tags: 역할 = 00 연결(다리) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-tabs · 상단 고정 탭: 소개 / 커리큘럼 / 후기 / 안내. 스크롤하면 위에 붙고 지금 보는 구획 탭에 밑줄 (프드프 722 D15) -->
-<nav class="tp t-tabs" data-slot="고정 탭 4개"><a href="#ask" data-to="ask">소개</a><a href="#steps" data-to="steps">커리큘럼</a><a href="#reviews" data-to="reviews">후기</a><a href="#faq" data-to="faq">자주 묻는 질문</a><i class="bar"></i></nav>
+<section id="urgency" class="sec bg-dark pad-md" data-pattern="t-urgency">
+<!-- tags: 역할 = 10 긴급성·타이밍(마감) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-urgency · 마감·남은 자리: 마감 임박 알약 + 회차별 남은 자리 점(●●●○○) + 결제 마감까지 카운트다운 + 최근 신청 한 줄. 숫자는 config.json 진짜 값만(지어내면 전자상거래법 다크패턴) (핏크닉 F15, 이커머스 남은 수량) -->
+<div class="tp t-urgency tp-c"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
+  
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자"></h2>
+  
+  <div class="seats" data-slot="회차별 남은 자리"></div>
+  
+  
+  
+  <a class="tp-btn" href="" data-sheet="open" data-od-cta="urgency">날짜 고르고 결제하기</a>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>날짜를 보셨다면, 이제 대표님의 하루부터 볼까요?</p></div>
 
 </section>
 
 <section id="ask" class="sec bg-white pad-md" data-pattern="t-bubbles">
 <!-- tags: 역할 = 02 문제 공감(공감) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-bubbles · 문제 공감: 메인 1줄 + 말풍선 3개(각 1줄) + 결론 한 줄 굵게 (공여사 s03, 핏크닉 F13 질문 먼저) -->
-<div class="tp t-bubbles tp-c"><span class="tp-type">t-bubbles 말풍선</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/thinking.png" alt="" loading="lazy">
-  
-  <div class="bub" data-slot="말풍선 3개·각 1줄 20자 안"><div>클로드, GPT도 쓰시는 것 같은데</div><div>내 일은 아직도 그대로 내 손에 있나요?</div></div>
-  <p class="tp-sub" style="font-weight:700;color:var(--text-strong)" data-slot="결론 1줄">그래서 일이 줄어드셨나요?</p>
+<div class="tp t-bubbles tp-c"><span class="tp-type">t-bubbles 말풍선</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">아직도</h2>
+  <div class="bub" data-slot="말풍선 3개·각 1줄 20자 안"><div>클로드, GPT도 쓰시는 것 같은데</div><div>내 일은 그대로 내 손에 있나요?</div><div>그래서 일이 줄어드셨나요?</div></div>
+  <p class="tp-sub" style="font-weight:700;color:var(--text-strong)" data-slot="결론 1줄">대표님 일은 아직 대표님 손에 있습니다</p>
 </div></div>
 
 
 </section>
 
-<section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
-<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
-<div class="tp t-band"><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">질문에만 답하고, 시켜야 움직이는 AI. 그건 직원이 아니라<b>아르바이트입니다</b></p></div></div>
-
-
-</section>
-
-<section id="letter" class="sec bg-white pad-md" data-pattern="t-letter">
-<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-letter · 편지: 큰 따옴표 + 문단(2~4줄씩, 문단 사이 넉넉히) + 가운데 핵심 한두 줄만 색 상자 + 맺음 한 줄 (에센셜 s16 인용 선언) -->
-<div class="tp t-letter"><span class="tp-type">t-letter 편지</span><div class="tw">
-  <h2 class="tp-main" data-slot="메인 1줄(구획 이름)">서지영의 생각</h2>
-  <div class="q">“</div>
-  <div class="paras" data-slot="서브 문단 4~6개·문단당 2~4줄"><p>대표님이 사업을 시작한 이유가 있을 겁니다.<br>돈일 수도 있고, 자유일 수도 있습니다. 회사를 키우는 것일 수도, 지키는 것일 수도 있습니다.</p><p>그런데 그 꿈 앞에서 대표님 자신이 병목이 되어 있습니다.<br>꼭 내가 하지 않아도 되는 일에 발이 묶여, 사업이 멈춰 있습니다.</p><p>사람을 뽑으면 인건비가 부담입니다. 매번 설명해야 하고, 나가면 인수인계에 또 시간이 듭니다.</p><p>외주를 주면 돈은 많이 나가는데, 정해진 것만 합니다. 내 사업을 진심으로 이해하지 않으니 원하는 결과물을 얻기 어렵습니다.</p><p>AI에게 맡겨 보면 그럴듯한 것만 만들어 놓고, 정작 내 일은 줄지 않습니다.</p><p><em>누구에게 맡겨도 같았던 이유는 하나입니다. 일을 넘길 시스템이 없었기 때문입니다.</em></p><p>이제는 AI가 직원 역할을 하는 시대입니다.<br>그래서 대표는 AI를 쓰는 사람이 아니라 키우는 사람이 되어야 합니다.<br>직원을 교육하던 것처럼 AI를 가르치고, 내 일을 시스템으로 만들어 넘기는 법을 익혀야 합니다.</p><p>기술은 바뀝니다. 사람이든 AI든, 변하지 않는 본질은 이것입니다.</p><p><b>우리는 시스템으로 대표님의 시간을 확보해, 대표님이 원래 원하시던 목표, 대표님의 꿈을 이루도록 돕겠습니다.</b></p></div>
+<section id="chain" class="sec bg-white pad-md" data-pattern="t-chain">
+<!-- tags: 역할 = 02 문제 공감(공감) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-chain · 실패가 쌓이는 원 3개 (리얼코치 p20-8 회색 원 → 회색 원 → 검은 원 ✕ + 강조 상자, 핏크닉 과일 #10·쇼츠 #8 원인 3칸 ▼). 역할 02 문제 공감 · 재료 꼴 목록. 원은 점점 진해지고 마지막에 ✕, 아래 상자 한 줄이 결론. 직관성: 원 하나에 4~10자, 결론 1줄 -->
+<div class="tp t-chain tp-c"><span class="tp-type">t-chain 실패 원 3개</span><div class="tw">
+  
+  <ol class="rings" data-slot="원 3개·각 4~10자"><li><span>AI에 물어봄</span></li><li><span>그럴듯한 답</span></li><li><span>일은 여전히 내 손 ✕</span></li></ol>
   
 </div></div>
 
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>일이 줄지 않는 데에는 이유가 따로 있어요.</p></div>
 
 </section>
 
@@ -134,12 +140,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tp t-flip tp-c"><span class="tp-type">t-flip 반전</span><div class="tw">
   <div class="guess" data-slot="오답 후보 알약 2~3개"></div>
   
-  <h2 class="tp-main" data-slot="메인 1줄·13자 안">일이 안 넘어가는 이유, 답은 하나예요</h2>
+  <h2 class="tp-main" data-slot="메인 1줄·13자 안">질문에만 답하고, 시켜야 움직이는 AI는 직원일까요?</h2>
   <div class="xs" data-slot="착각 카드 3개·각 1줄"></div>
-  <p class="ans" data-slot="답 1줄·13자 안">위임 역량</p>
-  <p class="tp-sub" data-slot="서브 1~2줄·45자 안">AI 직원이 생기고,<br><b>내 일을 직접 넘길 수 있습니다</b></p>
+  <p class="ans" data-slot="답 1줄·13자 안">아르바이트입니다</p>
+  <p class="tp-sub" data-slot="서브 1~2줄·45자 안">그건 직원이 아니라</p>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>그런데 사업이 아르바이트로 성장할까요?</p></div>
+
+</section>
+
+<section id="statement" class="sec bg-white pad-md" data-pattern="t-statement">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰)·03 반전 · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-statement · 한 문장 한 화면 (크리투스 K2 선언, 핏크닉 F8 세로선이 스크롤을 끔). 역할 05 신뢰·03 반전 · 재료 꼴 긴 글. 문장 하나씩 가운데, 사이 세로선과 넉넉한 빈칸. 강조 문장은 em(오렌지)·b(크게). 확정 글(예: 서지영의 생각)을 글자 그대로 한 줄씩 끊어 올림. 직관성: 한 화면에 한 문장만 -->
+<div class="tp t-statement tp-c"><span class="tp-type">t-statement 한 문장 한 화면</span><div class="tw">
+  
+  <div class="lines" data-slot="문장 한 줄씩(줄마다 한 화면)"><p>대표님이 사업을 시작한 이유가 있을 겁니다.</p><p>돈일 수도 있고, 자유일 수도 있습니다. 회사를 키우는 것일 수도, 지키는 것일 수도 있습니다.</p><p>그런데 그 꿈 앞에서 대표님 자신이 병목이 되어 있습니다.</p><p>꼭 내가 하지 않아도 되는 일에 발이 묶여, 사업이 멈춰 있습니다.</p><p>사람을 뽑으면 인건비가 부담입니다. 매번 설명해야 하고, 나가면 인수인계에 또 시간이 듭니다.</p><p>외주를 주면 돈은 많이 나가는데, 정해진 것만 합니다. 내 사업을 진심으로 이해하지 않으니 원하는 결과물을 얻기 어렵습니다.</p><p>AI에게 맡겨 보면 그럴듯한 것만 만들어 놓고, 정작 내 일은 줄지 않습니다.</p><p>누구에게 맡겨도 같았던 이유는 하나입니다. 일을 넘길 시스템이 없었기 때문입니다.</p><p>이제는 AI가 직원 역할을 하는 시대입니다.</p><p>그래서 대표는 AI를 쓰는 사람이 아니라 키우는 사람이 되어야 합니다.</p><p>직원을 교육하던 것처럼 AI를 가르치고, 내 일을 시스템으로 만들어 넘기는 법을 익혀야 합니다.</p><p>기술은 바뀝니다. 사람이든 AI든, 변하지 않는 본질은 이것입니다.</p><p>우리는 시스템으로 대표님의 시간을 확보해, 대표님이 원래 원하시던 목표, 대표님의 꿈을 이루도록 돕겠습니다.</p></div>
+  
 </div></div>
 
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>그 시스템, 어떻게 만드는지 궁금하시죠?</p></div>
+
+</section>
+
+<section id="flip" class="sec bg-warm pad-md" data-pattern="t-flip">
+<!-- tags: 역할 = 03 격화·반론선제(반전)·04 솔루션(답) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
+<div class="tp t-flip tp-c"><span class="tp-type">t-flip 반전</span><div class="tw">
+  <div class="guess" data-slot="오답 후보 알약 2~3개"></div>
+  
+  <h2 class="tp-main" data-slot="메인 1줄·13자 안">위임의 답은 단 하나!</h2>
+  <div class="xs" data-slot="착각 카드 3개·각 1줄"></div>
+  <p class="ans" data-slot="답 1줄·13자 안">위임 역량</p>
+  <p class="tp-sub" data-slot="서브 1~2줄·45자 안">AI 직원이 생기고,<br>내 일을 직접 넘길 수 있습니다</p>
+</div></div>
+
+
+</section>
+
+<section id="points" class="sec bg-white pad-md" data-pattern="t-points">
+<!-- tags: 역할 = 04 솔루션(답)·05 신뢰 · 재료 꼴 = 목록·사진 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-points · 의심해도 좋다: 메인 한 줄(테두리 알약) + Point 카드(위에 사진·캡처 + 라벨 + 제목 1~2줄) (리얼코치 /20 10번, /19 의심) -->
+<div class="tp t-points tp-c"><span class="tp-type">t-points 포인트 카드</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 1줄·13자 안"></h2>
+  <div class="ps"><div class="p"><div class="tx"><small>일반 대표님들은</small><h3 data-slot="카드 제목 1~2줄·25자 안">"이 일을 누구에게 맡길까"</h3><p data-slot="서브 1줄">고민합니다.</p></div></div><div class="p"><div class="tx"><small>하지만 일을 넘기는 대표님들은</small><h3 data-slot="카드 제목 1~2줄·25자 안">대표님의 질문이 다릅니다.</h3><p data-slot="서브 1줄">"이 일을 어떻게 시스템으로 만들 수 있지?"</p></div></div><div class="p"><div class="tx"><small>이 모든 과정,</small><h3 data-slot="카드 제목 1~2줄·25자 안">[심플키]</h3><p data-slot="서브 1줄">위임 4단계 로드맵으로 완성됩니다</p></div></div></div>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>이 방식, 다른 AI 강의와는 뭐가 다를까요?</p></div>
 
 </section>
 
@@ -147,175 +192,71 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 비교 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-vs · 두 칸 대비: 왼쪽 회색(남·과거) / 오른쪽 흰+오렌지 테두리(우리·지금). 긴 설명을 그림 하나로 (리얼코치 P9, 핏크닉 F16·부동산 VS) -->
 <div class="tp t-vs tp-c"><span class="tp-type">t-vs 두 칸 대비</span><div class="tw">
-  
-  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">대표님의 질문이 다릅니다.</h2>
-  <div class="two" data-slot="대비 2칸·각 2줄"><div class="l"><small>일반 대표님들은</small><p>"이 일을 누구에게 맡길까"<br>고민합니다.</p></div><div class="r"><small>하지만 일을 넘기는 대표님들은</small><p>"이 일을 어떻게 시스템으로 만들 수 있지?"</p></div></div>
-  <p class="tp-sub after" data-slot="서브 1~2줄">이 모든 과정,<br><b>[심플키] 위임 4단계 로드맵으로 완성됩니다</b></p>
-</div></div>
-
-
-</section>
-
-<section id="diff" class="sec bg-warm pad-md" data-pattern="t-flip">
-<!-- tags: 역할 = 03 격화·반론선제(반전)·04 솔루션(답) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
-<div class="tp t-flip tp-c hl-under"><span class="tp-type">t-flip 반전</span><div class="tw">
-  <div class="guess" data-slot="오답 후보 알약 2~3개"></div>
-  
-  <h2 class="tp-main" data-slot="메인 1줄·13자 안">AI 기술 말고,<br><em>위임 시스템 전문 컨설팅 회사</em></h2>
-  <div class="xs" data-slot="착각 카드 3개·각 1줄"></div>
-  
-  <p class="tp-sub" data-slot="서브 1~2줄·45자 안">2022년부터 주먹구구식으로 일하는 150개 회사를 프로세스와 매뉴얼로 돌아가는 체계적인 회사로 만들고 성장시켜 왔습니다</p>
-</div></div>
-
-
-</section>
-
-<section id="band2" class="sec bg-dark pad-md" data-pattern="t-band">
-<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
-<div class="tp t-band"><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">이젠 더 이상 기술을 배우지 마세요.<b>AI 시대에도 변하지 않는 역량을 키우세요.</b></p></div></div>
-
-
-</section>
-
-<section id="vs2" class="sec bg-white pad-md" data-pattern="t-vs">
-<!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 비교 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-vs · 두 칸 대비: 왼쪽 회색(남·과거) / 오른쪽 흰+오렌지 테두리(우리·지금). 긴 설명을 그림 하나로 (리얼코치 P9, 핏크닉 F16·부동산 VS) -->
-<div class="tp t-vs tp-c"><span class="tp-type">t-vs 두 칸 대비</span><div class="tw">
-  
-  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">어떤 강의로 시작하실 건가요?</h2>
+  <span class="tp-tag">어떤 강의로 시작하실 건가요?</span>
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">AI 기술 말고,<br>위임 시스템 전문 컨설팅 회사</h2>
   <div class="two" data-slot="대비 2칸·각 2줄"><div class="l"><small>기술을 가르치는 AI 강의</small><p>- 새 기술이 나올 때마다 다시 배워야 합니다<br>- 배워도 내 일은 그대로입니다</p></div><div class="r"><small>심플키 위임 클래스</small><p>- 기술이 바뀌어도 변하지 않는 위임 역량을 세웁니다<br>- 회당 5명, 소수로 진행합니다<br>- 대표님 회사 일 하나를 그 자리에서 직접 넘겨 봅니다<br>- 끝난 뒤에도 2주 동안 질문방이 열려 있습니다</p></div></div>
-  
+  <p class="tp-sub after" data-slot="서브 1~2줄">2022년부터 주먹구구식으로 일하는 150개 회사를 프로세스와 매뉴얼로 돌아가는 체계적인 회사로 만들고 성장시켜 왔습니다</p>
 </div></div>
-
-
-</section>
-
-<section id="profile" class="sec bg-dark pad-md" data-pattern="t-profile">
-<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 사진·숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-profile · 만든 사람: 어두운 배경 + 누끼 인물 오른쪽 아래(폭 55%·얼굴 폭 21~27%) + 왼쪽에 메인·이력 + 숫자 칩 3칸 (핏크닉 I2·I3, 이미지-패턴-분해표 인물 사용 규칙) -->
-<div class="tp t-profile"><span class="tp-type">t-profile 만든 사람</span><div class="tw">
-  <div class="stage"><img class="person" src="/assets/founder-cutout.png" alt="" data-slot="사진(누끼·폭 55%)">
-    <div class="tx"><span class="tp-tag">이 클래스를 만든 사람을 소개합니다.</span><h2 class="tp-main" data-slot="메인 2줄·줄당 8자">서지영<br>심플키 대표</h2><p class="ln" data-slot="이력 1줄씩">컨설팅 5년차 (2022년 시작)</p></div></div>
-  <div class="stats" data-slot="숫자 칩 3칸"></div>
-</div></div>
-
-
-</section>
-
-<section id="story" class="sec bg-warm pad-md" data-pattern="t-story">
-<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-story · 서사: 장마다 연도 꼬리표 + 장면 사진 1장 + 3~4줄, 장 사이 따옴표 한 줄 띠, 끝에 연도별 숫자 3칸 (공여사 창업자 스토리, 핏크닉 F16) -->
-<div class="tp t-story"><span class="tp-type">t-story 서사</span><div class="tw">
-  
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">저라고 처음부터<br><b>일을 잘 넘기는 대표였을까요?</b></h2>
-  
-  <div class="ch"><span class="yr">2022년 가을</span><p class="body" data-slot="서브 3~4줄·한 장"><strong>아뇨!</strong>전 혼자 시간 관리 컨설팅을 시작한 1인 대표였습니다<br>- 인스타 글이 퍼져 두 달 만에 대기자 수십 명<br>- 주 7일 일하는 상태<br>- 내가 아프면 전부 멈췄습니다</p></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장"><strong>그렇다고 바로 편해졌을까요?</strong>내가 직접 다 하는 것으로 버텼지만,<br>대기자는 수십 명인데, 내가 받을 수 있는 데는 한계가 있었어요.<strong>내 시간이 끝나는 곳에서 매출도 끝났다.</strong>이유는<br><b>돈과 시간을 1:1로 맞바꾸는 구조.</b><br>「내가 직접 해야 돌아간다」고 믿고 있었으니까요</p></div><div class="ch"><span class="yr">2023년 2월</span><p class="body" data-slot="서브 3~4줄·한 장">사업가 모임에서<br>매장에 안 나가도 매장이 굴러가는 프랜차이즈 대표님을 봤어요. 일하는 방식을 전부 시스템으로 만들어 놓았기 때문이었어요</p><div class="pull" data-slot="따옴표 1줄">「나만 할 수 있는 코어적인 부분만 남기고, 다른 부분은 모두 매뉴얼화해서 위임해야 한다」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">그러던 중 직원을 뽑아<br>일을 넘기기 시작했고...<br>직원이 회의실에서 첫 워크숍을 하던 날, 저는 옆 라운지에서 그 소리를 들었고<strong>「내가 없어도 이렇게 하네? 직원이 해 주네?」 심장이 뛰었어요.</strong>그날 일을 대하는 눈이 바뀌었어요.<strong>'꼭 내가 아니어도 다른 사람이 이 일을 할 수 있다'</strong></p></div><div class="ch"><span class="yr">지금</span><p class="body" data-slot="서브 3~4줄·한 장"><strong>그 결과!</strong>현재는<br>내가 워크숍에 들어가 있어도, 여행을 가 있어도<strong>나머지 일은 멈추지 않습니다</strong><strong>한때 연구개발·미팅의 약 80%와 마케팅까지 직원에게 넘겼습니다</strong><strong>지금은 미팅 1건 준비 1시간과 정리 30분이 사라졌고, 미팅 10분 전에 AI가 브리핑을 먼저 보내 줍니다</strong></p></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">일을 다 하는 사람에서<strong>시스템을 만드는 사람으로</strong><small>이번 클래스의 결과는 아닙니다</small><br><br>저는 이 길을 먼저 돌아왔지만,<br><b>대표님은 그렇게 고생할 필요 없습니다</b></p></div>
-  
-</div></div>
-
-
-</section>
-
-<section id="case" class="sec bg-dark pad-md" data-pattern="t-case">
-<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 숫자·캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
-<!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
-<div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
-  
-  <div class="cs"><span class="br" data-slot="비포 라벨">[이커머스 대표님 · 위임 시스템 컨설팅 사례]</span><p class="when">약 1년 반 만에</p><p class="big" data-slot="초대형 숫자">연 10억대 → 80억대</p><p class="qt">「심플키 잡고 들어간게 신의한수였던거같아요」</p><div class="shot" data-slot="캡처(핵심만 선명)"><img src="/assets/oneday-v13/case-probel.jpg" alt="" loading="lazy"><img class="sharp" src="/assets/oneday-v13/case-probel.jpg" alt="" style="clip-path:inset(0 0 0 0 round 6px)"><span class="focus" style="inset:0 0 0 0"></span></div></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[뷰티 · 5인 (P사)]</span><p class="when">약 1.5개월 만에</p><p class="big" data-slot="초대형 숫자">월 매출 7억 → 21억</p><p class="nt">업무 효율 5배</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[마케팅 회사 · 굿필마케팅 이혜림 대표님]</span><p class="when">컨설팅 뒤</p><p class="big" data-slot="초대형 숫자">신입 교육 3달 → 2주</p></div><i class="tp-line"></i>
-  <p class="tp-fine tp-c" data-slot="면책 한 줄(구획 아래 한 번)">컨설팅 사례이며, 이번 클래스의 결과가 아닙니다</p>
-  
-</div></div>
-
-
-</section>
-
-<section id="reviews" class="sec bg-white pad-md" data-pattern="t-reviews">
-<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 고객 말·캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
-<!-- 구획 템플릿 t-reviews · 후기 게시판 꼴: 맨 위 총 건수 + 출처 칩(워크샵 현장·카톡·1:1) → 카드(가린 이름·업종·상품 배지·날짜·핵심 줄 굵게·본문·원본 썸네일) → 더 보기. 실제 받은 후기만, 카드마다 출처 표시(「카톡 후기 옮김」 등), 이번 클래스 후기가 아니면 밝힘, 별점(stars)은 고객이 준 점수를 넣는다. 지난 워크샵·카톡 후기 고객은 모두 5점(지영님 11/30 00:38 「다 5점으로 줬다고」). 이름은 후기·포트폴리오 공개 표의 공개 표기대로, 업종은 tags. 원문은 후기·포트폴리오 공개 표에 있는 것만 (프드프 D14·크리투스 리뷰 탭·아누아 B5 원리, 지영님 11/30 00:34) -->
-<div class="tp t-reviews"><span class="tp-type">t-reviews 후기 목록</span><div class="tw">
-  <h2 class="tp-main tp-c" data-slot="메인 1~2줄">우리 업종엔 안 맞을 것 같다고요?</h2>
-  <div class="rv-top"><b>★ 5.0</b><span class="rv-chips"><i>카톡 후기</i></span></div>
-  <div class="rv-list"><article class="rv"><header><span class="av">비</span><div><b>비○○슨 대표님</b><small>혼자 일하는 이커머스 대표님 · 2026.10.01</small></div></header><span class="tags"><i>이커머스</i><i>1인</i></span><span class="stars" aria-label="별점 5">★★★★★</span><p class="hl">진짜 능력있는 경력자 직원 2~3명 데리고 있는거 같아요.</p><p class="bd"></p><img class="full" src="/assets/oneday-v13/rv-melluna.jpg" alt="" loading="lazy"><p class="src">카톡 후기 원본</p></article><article class="rv"><header><span class="av">황</span><div><b>라트로프 황규형 대표님</b><small>쇼핑몰 대표님 · 2025.05.25</small></div></header><span class="tags"><i>쇼핑몰</i></span><span class="stars" aria-label="별점 5">★★★★★</span><p class="hl">메뉴얼도 시스템도 없이 꾸역꾸역 일을 해나가던,, 저희를 구해주셨습니다</p><p class="bd"></p><img class="full" src="/assets/oneday-v13/rv-latrof.jpg" alt="" loading="lazy"><p class="src">카톡 후기 원본</p></article><article class="rv"><header><span class="av">정</span><div><b>웰니스엠에스 정재훈 대표님</b><small>건기식 대표님</small></div></header><span class="tags"><i>건기식</i></span><span class="stars" aria-label="별점 5">★★★★★</span><p class="hl">진짜 핵심은 "툴이 아니라 시스템"이라는 걸 느꼈어요</p><p class="bd"></p><img class="full" src="/assets/oneday-v13/rv-wellness.jpg" alt="" loading="lazy"><p class="src">카톡 후기 원본</p></article></div>
-  
-  
-</div></div>
-
-
-</section>
-
-<section id="how" class="sec bg-warm pad-md" data-pattern="t-flip">
-<!-- tags: 역할 = 03 격화·반론선제(반전)·04 솔루션(답) · 재료 꼴 = 질문 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-flip · 반전: 한 단어 크게(또는 색 네모) → 메인 → ✕ 카드(착각) → 답 한 줄 크게 → 서브 (핏크닉 F12·F13, 리얼코치 「잠깐!」) -->
-<div class="tp t-flip tp-c hl-under"><span class="tp-type">t-flip 반전</span><div class="tw">
-  <div class="guess" data-slot="오답 후보 알약 2~3개"></div>
-  
-  <h2 class="tp-main" data-slot="메인 1줄·13자 안">위임으로 어떻게<br><em>이런 일이 가능했을까요?</em></h2>
-  <div class="xs" data-slot="착각 카드 3개·각 1줄"></div>
-  
-  
-</div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>다르다는 말만으론 부족하죠. 하루가 끝나면 무엇이 남는지부터 보여 드릴게요.</p></div>
 
 </section>
 
 <section id="showcase" class="sec bg-dark pad-md" data-pattern="t-showcase">
 <!-- tags: 역할 = 07 증거(증거)·06 프로세스(과정) · 재료 꼴 = 사진·영상 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-showcase · 결과물 쇼케이스: 구획 머리(3D 아이콘 + 작은 「몇 교시 실습」 라벨 + 큰 제목) → 큰 화면 위에 작은 화면을 엇갈려 겹친 결과물(영상은 자동재생 무음) + 모서리 「1기 수강생 ○*○님 제작」 칩 → 굵은 성과 한 줄 → 회색 면책 한 줄. 블록마다 반복 (프드프 722 D1·D2·D3·D4·D5·D13·D16) -->
-<div class="tp t-showcase hl-chip"><span class="tp-type">t-showcase 결과물</span><div class="tw">
-  <h2 class="tp-main tp-c" data-slot="메인 2줄·줄당 12자">이날, 이런 일처럼<br><em>대표님 일 하나를 넘겨 봐요</em></h2>
-  
+<div class="tp t-showcase"><span class="tp-type">t-showcase 결과물</span><div class="tw">
+  <h2 class="tp-main tp-c" data-slot="메인 2줄·줄당 12자">이날, 이런 일처럼 대표님 일 하나를 넘겨 봐요</h2>
+  <p class="tp-sub tp-c" data-slot="서브 1~2줄">심플키 실습 화면이며, 하루 동안 대표님이 써 온 회사 일 목록에서 하나를 골라 직접 넘겨요</p>
   <div class="sc">
-    <div class="sc-head tp-c"></div>
+    <div class="sc-head tp-c"><h3 data-slot="블록 제목 1줄·12자">카톡·인스타·네이버 문의가 시트 한 장에 모여요</h3></div>
     <div class="sc-stage" data-slot="결과물(큰 화면 + 작은 화면 겹침)">
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday-v13/v-inquiry.jpg"><source src="/assets/oneday-v13/v-inquiry.mp4" type="video/mp4"></video><img src="/assets/oneday-v13/v-inquiry.jpg" alt="" loading="lazy"></div>
       
     </div>
-    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"></div>
-    <p class="sc-res" data-slot="성과 한 줄·굵게">카톡·인스타·네이버 문의가 시트 한 장에 모여요</p>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"><span>문의 모으기</span><span>시트 한 장</span></div>
+    <p class="sc-res" data-slot="성과 한 줄·굵게"></p>
     
   </div><div class="sc">
-    <div class="sc-head tp-c"></div>
+    <div class="sc-head tp-c"><h3 data-slot="블록 제목 1줄·12자">계약서 빈칸이 거래처 값으로 알아서 채워져요</h3></div>
     <div class="sc-stage" data-slot="결과물(큰 화면 + 작은 화면 겹침)">
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday-v13/v-contract.jpg"><source src="/assets/oneday-v13/v-contract.mp4" type="video/mp4"></video><img src="/assets/oneday-v13/v-contract.jpg" alt="" loading="lazy"></div>
       
     </div>
-    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"></div>
-    <p class="sc-res" data-slot="성과 한 줄·굵게">계약서 빈칸이 거래처 값으로 알아서 채워져요</p>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"><span>거래처 값</span><span>계약서 빈칸</span></div>
+    <p class="sc-res" data-slot="성과 한 줄·굵게"></p>
     
   </div><div class="sc">
-    <div class="sc-head tp-c"></div>
+    <div class="sc-head tp-c"><h3 data-slot="블록 제목 1줄·12자">견적서 품목·단가·세액이 한 번에 들어가요</h3></div>
     <div class="sc-stage" data-slot="결과물(큰 화면 + 작은 화면 겹침)">
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday-v13/v-quote.jpg"><source src="/assets/oneday-v13/v-quote.mp4" type="video/mp4"></video><img src="/assets/oneday-v13/v-quote.jpg" alt="" loading="lazy"></div>
       
     </div>
-    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"></div>
-    <p class="sc-res" data-slot="성과 한 줄·굵게">견적서 품목·단가·세액이 한 번에 들어가요</p>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"><span>품목·단가</span><span>견적서 세액</span></div>
+    <p class="sc-res" data-slot="성과 한 줄·굵게"></p>
     
   </div><div class="sc">
-    <div class="sc-head tp-c"></div>
+    <div class="sc-head tp-c"><h3 data-slot="블록 제목 1줄·12자">미팅이 끝나면 팔로업 메일 초안이 먼저 와 있어요</h3></div>
     <div class="sc-stage" data-slot="결과물(큰 화면 + 작은 화면 겹침)">
       <div class="big"><video muted loop playsinline autoplay preload="metadata" poster="/assets/oneday-v13/v-followup.jpg"><source src="/assets/oneday-v13/v-followup.mp4" type="video/mp4"></video><img src="/assets/oneday-v13/v-followup.jpg" alt="" loading="lazy"></div>
       
     </div>
-    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"></div>
-    <p class="sc-res" data-slot="성과 한 줄·굵게">미팅이 끝나면 팔로업 메일 초안이 먼저 와 있어요</p>
-    <p class="tp-fine">심플키 실습 화면이며, 하루 동안 대표님이 써 온 회사 일 목록에서 하나를 골라 직접 넘겨요</p>
+    <div class="sc-flow" data-slot="넘어가는 단계 알약 2~4칸"><span>미팅 끝</span><span>팔로업 메일 초안</span></div>
+    <p class="sc-res" data-slot="성과 한 줄·굵게"></p>
+    
   </div>
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>이 화면들이 어떤 순서로 만들어지는지 볼까요?</p></div>
 
 </section>
 
-<section id="lit" class="sec bg-warm pad-md" data-pattern="t-lit">
+<section id="steps" class="sec bg-white pad-md" data-pattern="t-steps">
 <!-- tags: 역할 = 06 프로세스(과정) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-lit · 켜진 카드 하나: 단계 3칸 중 하나만 오렌지 테두리로 켜고 나머지는 흐리게, 사이에 ↓ (리얼코치 /18·/19 켜진 카드) -->
-<div class="tp t-lit tp-c"><span class="tp-type">t-lit 켜진 카드</span><div class="tw">
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">심플키 위임 4단계 로드맵</h2>
-  <div class="lit" data-slot="카드 3장·각 1~2줄"><div class="c on"><small>STEP 1</small><p>넘길 일 고르기</p></div><div class="c"><small>STEP 2</small><p>내 회사를 AI에게 가르치기</p></div><div class="c"><small>STEP 3</small><p>지시서로 맡기고 검수하기</p></div><div class="c"><small>STEP 4</small><p>부르면 혼자 돌아가게 하기</p></div></div>
+<!-- 구획 템플릿 t-steps · 번호 단계(커리큘럼): 세로 선으로 잇고 번호 동그라미 + 얻는 것 굵게 + 하는 일 작게 + 시간 칩 (핏크닉 F8·F10) -->
+<div class="tp t-steps"><span class="tp-type">t-steps 번호 단계</span><div class="tw">
+  
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">심플키 위임 4단계 로드맵</h2>
+  <ol><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">STEP 1 넘길 일 고르기</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">STEP 2 내 회사를 AI에게 가르치기</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">STEP 3 지시서로 맡기고 검수하기</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">STEP 4 부르면 혼자 돌아가게 하기</h3><p data-slot="서브 1줄"></p></div></li></ol>
+  
 </div></div>
 
 
@@ -327,9 +268,81 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tp t-steps"><span class="tp-type">t-steps 번호 단계</span><div class="tw">
   
   <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">하루 커리큘럼</h2>
-  <ol><li><span class="k">01</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">내 일이 왜 안 넘어갔는지 알게 돼요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">02</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">막힌 곳 3개와 넘길 일 하나가 정해져요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">03</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">내 회사를 아는 AI 직원이 생겨요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">04</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">일 맡기는 순서를 몸으로 익혀요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">05</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">내 일을 어떻게 쪼갤지 정해져요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">06</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">내 일이 실제로 넘어가 돌아가요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k">07</span><div><h3 data-slot="칸 제목 1~2줄·25자 안">스킬 이름만 불러도 혼자 돌아가는 걸 봐요</h3><p data-slot="서브 1줄"></p></div></li></ol>
+  <ol><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">01 내 일이 왜 안 넘어갔는지 알게 돼요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">02 막힌 곳 3개와 넘길 일 하나가 정해져요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">03 내 회사를 아는 AI 직원이 생겨요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">04 일 맡기는 순서를 몸으로 익혀요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">05 내 일을 어떻게 쪼갤지 정해져요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">06 내 일이 실제로 넘어가 돌아가요</h3><p data-slot="서브 1줄"></p></div></li><li><span class="k"></span><div><h3 data-slot="칸 제목 1~2줄·25자 안">07 스킬 이름만 불러도 혼자 돌아가는 걸 봐요</h3><p data-slot="서브 1줄"></p></div></li></ol>
   
 </div></div>
+
+
+</section>
+
+<section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
+<div class="tp t-band"><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">숫자만 보면 남 얘기 같으시죠<b>시작은 대표님과 같았습니다</b></p></div></div>
+
+
+</section>
+
+<section id="case" class="sec bg-dark pad-md" data-pattern="t-case">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 숫자·캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 재료 출처(지영님 11/30 01:06): 이름·업체명은 볼트 「콘텐츠 재료 창고/0 후기·포트폴리오 표 (정본)」 공개 표기대로 넣는다(실명 ✅면 「업체명 대표님 이름」). 캡처는 공유 드라이브 「0. 심플키/3. 미디어/7. 고객 카톡 후기 (형광펜·프사 블러)」 가공본(이름 보임·프사만 블러)을 자르지 않고 쓴다. 남이 준 라벨을 그대로 옮기지 않는다 -->
+<!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
+<div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
+  <h2 class="tp-main" data-slot="메인 2줄">실제로 있었던 일</h2>
+  <div class="cs"><span class="br" data-slot="비포 라벨">[[이커머스 대표님 · 위임 시스템 컨설팅 사례]]</span><p class="when"></p><p class="big" data-slot="초대형 숫자">연 10억대 → 약 1년 반 만에 80억대</p><p class="qt">「심플키 잡고 들어간게 신의한수였던거같아요」</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[뷰티 · 5인 (P사)]]</span><p class="when">약 1.5개월 만에</p><p class="big" data-slot="초대형 숫자">월 매출 7억 → 21억</p><p class="nt">업무 효율 5배</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[마케팅 회사 · 굿필마케팅 이혜림 대표님]]</span><p class="when">컨설팅 뒤</p><p class="big" data-slot="초대형 숫자">신입 교육 3달 → 2주</p><p class="tp-fine">컨설팅 사례이며, 이번 클래스의 결과가 아닙니다</p></div><i class="tp-line"></i>
+  
+  
+</div></div>
+
+
+</section>
+
+<section id="proof" class="sec bg-dark pad-md" data-pattern="t-proof">
+<!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-proof · 캡처 속 고객 프로필 얼굴·이름은 반드시 흐림·가림(이미지 패턴 I5·R4, 후기·포트폴리오 공개 표 기준) · 캡처 증거: 폰 틀 안 원본 캡처 + 볼 곳 오렌지 네모 + 아래 숫자 한 줄, 옆으로 넘김. 위엔 주장 한 문장만 (리얼코치 P10·P11, 핏크닉 F4·F5) -->
+<div class="tp t-proof"><span class="tp-type">t-proof 캡처 증거</span><div class="tw">
+  
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자·마지막 줄 굵게"></h2>
+  
+  <div class="slider"><div class="sl"><div class="phone" data-slot="캡처(폰·노트북 틀)"><img src="/assets/oneday-v13/rv-melluna.jpg" alt="" loading="lazy"><span class="box" style=""></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">라트로프 황규형 대표님<b>메뉴얼도 시스템도 없이 꾸역꾸역 일을 해나가던,, 저희를 구해주셨습니다</b></p></div><div class="sl"><div class="phone" data-slot="캡처(폰·노트북 틀)"><img src="" alt="" loading="lazy"><span class="box" style=""></span></div><p class="cap" data-slot="캡처 아래 1줄 + 숫자">웰니스엠에스 정재훈 대표님<b>진짜 핵심은 "툴이 아니라 시스템"이라는 걸 느꼈어요</b></p></div></div>
+  <div class="dots"><i></i><i></i></div>
+  
+  <p class="tp-doubt" data-slot="반문 한 줄(다음 서사로)">우리 업종엔 안 맞을 것 같다고요?</p>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>위임으로 어떻게 이런 일이 가능했을까요?</p></div>
+
+</section>
+
+<section id="profile" class="sec bg-dark pad-md" data-pattern="t-profile">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 사진·숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-profile · 만든 사람: 어두운 배경 + 누끼 인물 오른쪽 아래(폭 55%·얼굴 폭 21~27%) + 왼쪽에 메인·이력 + 숫자 칩 3칸 (핏크닉 I2·I3, 이미지-패턴-분해표 인물 사용 규칙) -->
+<div class="tp t-profile"><span class="tp-type">t-profile 만든 사람</span><div class="tw">
+  <div class="stage">
+    <div class="tx"><span class="tp-tag">이 클래스를 만든 사람을 소개합니다.</span><h2 class="tp-main" data-slot="메인 2줄·줄당 8자">서지영 · 심플키 대표, 컨설팅 5년차 (2022년 시작)</h2></div></div>
+  <div class="stats" data-slot="숫자 칩 3칸"></div>
+</div></div>
+
+
+</section>
+
+<section id="story" class="sec bg-warm pad-md" data-pattern="t-story">
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 긴 글 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-story · 서사: 장마다 연도 꼬리표 + 장면 사진 1장 + 3~4줄, 장 사이 따옴표 한 줄 띠, 끝에 연도별 숫자 3칸 (공여사 창업자 스토리, 핏크닉 F16) -->
+<div class="tp t-story"><span class="tp-type">t-story 서사</span><div class="tw">
+  
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">저라고 처음부터<br>일을 잘 넘기는 대표였을까요?</h2>
+  <p class="tp-no" data-slot="한 단어 답(크게)">아뇨!</p>
+  <div class="ch"><p class="turn" data-slot="전환 한 줄(▼)">그렇다고 바로 편해졌을까요?</p><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">전 혼자 시간 관리 컨설팅을 시작한 1인 대표였습니다<br>- 인스타 글이 퍼져 두 달 만에 대기자 수십 명<br>- 주 7일 일하는 상태<br>- 내가 아프면 전부 멈췄습니다</p></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">내가 직접 다 하는 것으로 버텼지만,<br>대기자는 수십 명인데, 내가 받을 수 있는 데는 한계가 있었어요.</p><div class="pull" data-slot="따옴표 1줄">「내 시간이 끝나는 곳에서 매출도 끝났다.」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">이유는<br>돈과 시간을 1:1로 맞바꾸는 구조.<br>「내가 직접 해야 돌아간다」고 믿고 있었으니까요<br>2023년 2월, 사업가 모임에서<br>매장에 안 나가도 매장이 굴러가는 프랜차이즈 대표님을 봤어요. 일하는 방식을 전부 시스템으로 만들어 놓았기 때문이었어요</p><div class="pull" data-slot="따옴표 1줄">「「나만 할 수 있는 코어적인 부분만 남기고, 다른 부분은 모두 매뉴얼화해서 위임해야 한다」」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">그러던 중 직원을 뽑아<br>일을 넘기기 시작했고...<br>직원이 회의실에서 첫 워크숍을 하던 날, 저는 옆 라운지에서 그 소리를 들었고</p><div class="pull" data-slot="따옴표 1줄">「「내가 없어도 이렇게 하네? 직원이 해 주네?」 심장이 뛰었어요.」</div></div><div class="ch"><p class="turn" data-slot="전환 한 줄(▼)">그 결과!</p><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">그날 일을 대하는 눈이 바뀌었어요.</p><div class="pull" data-slot="따옴표 1줄">「'꼭 내가 아니어도 다른 사람이 이 일을 할 수 있다'」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">현재는<br>내가 워크숍에 들어가 있어도, 여행을 가 있어도</p><div class="pull" data-slot="따옴표 1줄">「나머지 일은 멈추지 않습니다」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장"></p><div class="pull" data-slot="따옴표 1줄">「한때 연구개발·미팅의 약 80%와 마케팅까지 직원에게 넘겼습니다」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">일을 다 하는 사람에서</p><div class="pull" data-slot="따옴표 1줄">「그때는 미팅 1건 준비 1시간 + 정리 30분이 사라지고, 미팅 10분 전 브리핑이 먼저 왔습니다」</div></div><div class="ch"><span class="yr"></span><p class="body" data-slot="서브 3~4줄·한 장">이번 클래스의 결과는 아닙니다<br>저는 이 길을 먼저 돌아왔지만,<br>대표님은 그렇게 고생할 필요 없습니다</p><div class="pull" data-slot="따옴표 1줄">「시스템을 만드는 사람으로」</div></div>
+  
+</div></div>
+
+
+</section>
+
+<section id="band" class="sec bg-dark pad-md" data-pattern="t-band">
+<!-- tags: 역할 = 03 격화·반론선제(반전) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-band · 반전 띠: 어둡게 깐 사진 위 2줄, 둘째 줄만 크고 굵게. 긴 밝은 구획 사이에서 숨을 끊음 (리얼코치 P8) -->
+<div class="tp t-band"><span class="tp-type">t-band 반전 띠</span><div class="tw"><p data-slot="띠 2줄·줄당 16자">이야기는 여기까지입니다<b>이제 대표님 손에 남는 것을 보여 드릴게요</b></p></div></div>
 
 
 </section>
@@ -337,15 +350,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="offer" class="sec bg-warm pad-md" data-pattern="t-offer">
 <!-- tags: 역할 = 08 오퍼(오퍼) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-offer · was(취소선)는 그 값에 실제로 판 적이 있을 때만, 아니면 next(다음 기수 예고)를 쓴다(전자상거래법 거짓 할인, 구매유도-표시-조사.md) · 오퍼: 포함 쌓기(그림 + 번호 + 이름 + 한 줄) → 값 카드(어둡게, 취소선 정가, 버튼 1) → 셈 카드(색 상자) (세모 s04, CCFM 16, 핏크닉 F10) -->
-<div class="tp t-offer tp-c"><span class="tp-type">t-offer 오퍼</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/gift.png" alt="" loading="lazy">
+<div class="tp t-offer tp-c"><span class="tp-type">t-offer 오퍼</span><div class="tw">
   <p class="tp-sub lead" data-slot="서브 1줄(메인 위)">원데이에 함께 드려요</p>
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">참가비 안에 다 들어 있어요</h2>
   
-  <div class="stack"><div class="it"><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/calendar.png" alt="" data-slot="그림(3D)"><div><small></small><h3 data-slot="이름 1줄">원데이 클래스</h3><p data-slot="서브 1~2줄·35자 안">10:00~17:00 6시간, 점심·커피 제공</p></div></div><div class="it"><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/books.png" alt="" data-slot="그림(3D)"><div><small></small><h3 data-slot="이름 1줄">일잘러 지침서</h3><p data-slot="서브 1~2줄·35자 안">어떤 일을 줘도 기준대로 일하게 만드는 지침서</p></div></div><p class="mid" data-slot="중간 메인 1줄">지침서가 끝이 아닙니다!</p><div class="it"><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/key.png" alt="" data-slot="그림(3D)"><div><small>첫번째.</small><h3 data-slot="이름 1줄">위임 마스터 스킬팩</h3><p data-slot="서브 1~2줄·35자 안">말로 털면 업무 지시서로 써 주고, 결과를 검수하고, 일을 쪼개 나눠 주는 스킬 3종</p></div></div><div class="it"><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/laptop.png" alt="" data-slot="그림(3D)"><div><small>두번째.</small><h3 data-slot="이름 1줄">비서 세팅 스타터팩</h3><p data-slot="서브 1~2줄·35자 안">설치에서 헤매는 시간과 요금 사고를 줄여 주는 설정값, 요금 고르는 표, 연결 순서</p></div></div><div class="it"><img class="tp-ico tp-em3d" src="/assets/tpl-emoji/speech.png" alt="" data-slot="그림(3D)"><div><small></small><h3 data-slot="이름 1줄">2주 위임 정착 케어</h3><p data-slot="서브 1~2줄·35자 안">끝난 뒤 2주 동안 오픈채팅방에서 배운 내용을 물어볼 수 있어요</p></div></div></div>
+  <div class="stack"><div class="it"><div><small></small><h3 data-slot="이름 1줄">일잘러 지침서 / 어떤 일을 줘도 기준대로 일하게 만드는 지침서</h3><p data-slot="서브 1~2줄·35자 안"></p></div></div><p class="mid" data-slot="중간 메인 1줄">지침서가 끝이 아닙니다!</p><div class="it"><div><small></small><h3 data-slot="이름 1줄">- 원데이 클래스 / 10:00~17:00 6시간, 점심·커피 제공</h3><p data-slot="서브 1~2줄·35자 안"></p></div></div><div class="it"><div><small></small><h3 data-slot="이름 1줄">첫번째. 위임 마스터 스킬팩 / 말로 털면 업무 지시서로 써 주고, 결과를 검수하고, 일을 쪼개 나눠 주는 스킬 3종</h3><p data-slot="서브 1~2줄·35자 안"></p></div></div><div class="it"><div><small></small><h3 data-slot="이름 1줄">두번째. 비서 세팅 스타터팩 / 설치에서 헤매는 시간과 요금 사고를 줄여 주는 설정값, 요금 고르는 표, 연결 순서</h3><p data-slot="서브 1~2줄·35자 안"></p></div></div><div class="it"><div><small></small><h3 data-slot="이름 1줄">- 2주 위임 정착 케어 / 끝난 뒤 2주 동안 오픈채팅방에서 배운 내용을 물어볼 수 있어요</h3><p data-slot="서브 1~2줄·35자 안"></p></div></div></div>
   
   
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>여기까지 보셨다면, 나한테 맞는 클래스인지부터 확인해 볼까요?</p></div>
 
 </section>
 
@@ -353,8 +366,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-checks · 이런 분께 추천: 메인 2줄 + 체크 카드 3~5장(굵게 1~2줄) (리얼코치 메인 8번, 핏크닉 F10) -->
 <div class="tp t-checks tp-c"><span class="tp-type">t-checks 체크 카드</span><div class="tw">
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">이런 대표님께<br><b>추천드립니다</b></h2>
-  <div class="cs" data-slot="체크 카드 3~5장·각 1~2줄 30자 안"><div><i>✓</i>꿈과 열정이 큰 대표님</div><div><i>✓</i>지금 사업이 자리 잡은 대표님</div><div><i>✓</i>방향이 정해져 있는 대표님</div><div><i>✓</i>믿고 과제를 직접 주도하는 대표님</div></div>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">이런 대표님께 추천드립니다</h2>
+  <div class="cs" data-slot="체크 카드 3~5장·각 1~2줄 30자 안"><div><i>✓</i>- 꿈과 열정이 큰 대표님</div><div><i>✓</i>- 지금 사업이 자리 잡은 대표님</div><div><i>✓</i>- 방향이 정해져 있는 대표님</div><div><i>✓</i>- 믿고 과제를 직접 주도하는 대표님</div></div>
 </div></div>
 
 
@@ -363,12 +376,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="notfor" class="sec bg-warm pad-md" data-pattern="t-notfor">
 <!-- tags: 역할 = 09 반론·비교·필터(비교·필터) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-notfor · 신청하지 마세요: 꽉 찬 어두운 큰 카드(번호 + 제목 2줄 + 가로줄 + 설명 2~3줄, 마지막 문장 굵게) (리얼코치 P14) -->
-<div class="tp t-notfor tp-c"><span class="tp-type">t-notfor 안 맞는 분</span><div class="tw"><img class="tp-emoji " src="/assets/tpl-emoji/stop.png" alt="" loading="lazy">
+<div class="tp t-notfor tp-c"><span class="tp-type">t-notfor 안 맞는 분</span><div class="tw">
   
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">이런 분들은<br><b>신청하지 말아주세요!</b></h2>
-  <div class="nfs"><div class="nf"><span class="n">01</span><h3 data-slot="카드 제목 2줄">내 일을 대신 만들어 주길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">이 클래스는 납품이 아니라 대표님이 직접 AI 직원을 세우는 하루</p></div><div class="nf"><span class="n">02</span><h3 data-slot="카드 제목 2줄">하루 만에 모든 게 끝나길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">사전 과제를 해 오고, 집에서 다음 일을 넘겨 보는 시간까지가 한 세트</p></div><div class="nf"><span class="n">03</span><h3 data-slot="카드 제목 2줄">배운 내용 밖의 것까지 봐 주길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">여러 비서 연결이나 회사 전체 설계는 컨설팅에서 다룹니다</p></div></div>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">이런 분들은 신청하지 말아주세요!</h2>
+  <div class="nfs"><div class="nf"><span class="n"></span><h3 data-slot="카드 제목 2줄">01 내 일을 대신 만들어 주길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">이 클래스는 납품이 아니라 대표님이 직접 AI 직원을 세우는 하루</p></div><div class="nf"><span class="n"></span><h3 data-slot="카드 제목 2줄">02 하루 만에 모든 게 끝나길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">사전 과제를 해 오고, 집에서 다음 일을 넘겨 보는 시간까지가 한 세트</p></div><div class="nf"><span class="n"></span><h3 data-slot="카드 제목 2줄">03 배운 내용 밖의 것까지 봐 주길 바라는 대표님</h3><hr><p data-slot="서브 2~3줄·마지막 문장 굵게">여러 비서 연결이나 회사 전체 설계는 컨설팅에서 다룹니다</p></div></div>
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>맞는 분이라면 남은 건 값이에요. 걱정부터 덜어 볼게요.</p></div>
 
 </section>
 
@@ -382,18 +395,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <i class="tp-line"></i>
   <div class="cmp" data-slot="같은 단위 비교 카드 2개"></div>
   
-  <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)"><span class="mp">할부</span><p class="mt">12개월 할부 가능</p><p class="mv">월 <b>82,500</b><small>원</small></p><p class="mf">990,000원 ÷ 12개월</p></div>
+  <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)"><span class="mp">12개월 할부 가능</span><p class="mt"></p><p class="mv">월 82,500원(12개월 할부)</p><p class="mf"></p><p class="mn">한 번에 내기 부담되면 나눠서 내셔도 괜찮아요.</p></div>
+  <p class="tp-refund" data-slot="환불 한 줄(실제 규정)">수업 7일 전까지 100% 환불</p>
   
-  <p class="tp-sub">한 번에 내기 부담되면 나눠서 내셔도 괜찮아요.</p>
   <i class="tp-line"></i>
-  <p class="q" data-slot="시간 질문 3줄">1년 뒤에도 지금처럼<br><b>내 일을 전부 들고 계실 건가요?</b></p>
+  <p class="q" data-slot="시간 질문 3줄">1년 뒤에도 지금처럼 내 일을 전부 들고 계실 건가요?</p>
   <div class="chips"></div>
   
   
-  <a class="tp-btn glow" href="#apply" data-sheet="open" data-od-cta="price">날짜 고르고 결제하기 →</a>
-  <p class="tp-fine">12개월 할부 가능 · 결제 마감 12/10 밤·12/17 밤</p>
+  <a class="tp-btn glow" href="" data-sheet="open" data-od-cta="price">날짜 고르고 결제하기 →</a>
+  <p class="tp-fine">월 82,500원(12개월 할부) · 결제 마감 12/10 밤·12/17 밤</p>
+</div></div>
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>그래도 걸리는 게 남았다면, 질문 칸에 다 풀어 뒀어요.</p></div>
+
+</section>
+
+<section id="relief" class="sec bg-warm pad-md" data-pattern="t-relief">
+<!-- tags: 역할 = 12 FAQ(걱정 해소) · 재료 꼴 = 질문·숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-relief · 걱정 해소 사슬 (핏크닉 부동산1_02 「걱정마세요!」 + 꼬리 달린 검은 칸 2개가 숫자로 부담을 하나씩 깎음, 외주 #3~4 「걱정 NO」). 역할 12 걱정 해소 · 재료 꼴 질문+숫자. 걱정 한 줄(회색 말풍선) → 큰 안심 한 단어 → 꼬리 달린 칸 2~3개(칸마다 숫자 하나). 직관성: 칸 하나 = 부담 하나 -->
+<div class="tp t-relief tp-c"><span class="tp-type">t-relief 걱정 해소</span><div class="tw">
+  <p class="worry" data-slot="걱정 1줄(고객 속말)">코딩은 몰라도 돼요</p>
+  <p class="calm" data-slot="안심 한 단어·2~8자"></p>
+  <div class="tails" data-slot="꼬리 칸 2~3개·숫자 하나씩"><div class="tl"><b>시간은 하루 6시간</b><span></span></div><div class="tl"><b>돈은 월 82,500원(12개월 할부)</b><span></span></div></div>
+  
 </div></div>
 
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>자주 나오는 질문부터 하나씩 볼게요.</p></div>
 
 </section>
 
@@ -402,35 +429,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-faq2 · 자주 묻는 질문(펼친 채 한 질문씩): 점 진행 표시 → 큰 「Q.」 → 질문 2줄(불안 낱말 굵게, 가운데) → ANSWER 알약 → 흰 답 카드(왼쪽 정렬, 숫자 하나 이상) → 넉넉한 간격. 접지 않음 (크리투스 169541 FAQ 원리) -->
 <div class="tp t-faq2 tp-c"><span class="tp-type">t-faq2 질문</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">FAQ 자주 묻는 질문</h2>
-  <div class="qa"><span class="dots" data-n="1" data-t="5"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">저는 <b>코딩을 하나도 몰라요...</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">몰라도 됩니다. 시킬 일을 말로 설명하면 지시서까지 AI가 써 줘요.<br>다만 버튼 한 번에 다 되길 바라시면 맞지 않아요. 이날도 대표님 손으로 직접 해 봅니다.</div></div><div class="qa"><span class="dots" data-n="2" data-t="5"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">직원 없이 혼자 일하는<br><b>1인 대표도 되나요?</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">직원이 있는 대표도, 1인 대표도 함께하는 클래스예요.</div></div><div class="qa"><span class="dots" data-n="3" data-t="5"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">끝난 뒤에 <b>막히면 어떡하죠?</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">기수마다 오픈채팅방을 하나 열고, 워크숍 날부터 <strong>2주 동안</strong> 열어 둡니다.<br>평일 하루 한 번 몰아서 답하고, 배운 내용에 대한 질문만 받아요.</div></div><div class="qa"><span class="dots" data-n="4" data-t="5"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게"><b>전화 상담</b>도 되나요?<br>날짜 <b>변경 취소</b>는요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">통화 대신 카카오톡 채널로 상담해요.<br><br>날짜 변경은 받지 않아요. 취소는 바로 아래 환불 안내를 따라 주세요.</div></div><div class="qa"><span class="dots" data-n="5" data-t="5"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게"><b>준비물이 걱정돼요</b></p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">신청 전에 아래 두 가지를 확인해 주세요<br><br><strong>(1)</strong> 노트북(램 16GB 이상), 앱·git 설치, 저장공간 20GB, 크롬 로그인·메일<br><strong>(2)</strong> 클로드 맥스 요금제(월 100달러 권장)는 대표님 본인 계정에서 결제합니다<br><br>윈도우 노트북도 됩니다. 사전 과제에서 Git for Windows를 깔고 버전이 뜨는지까지 확인해 오시면 돼요.</div></div>
+  <div class="qa"><span class="dots" data-n="1" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 저는 코딩을 하나도 몰라요...</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">몰라도 됩니다. 시킬 일을 말로 설명하면 지시서까지 AI가 써 줘요. 다만 버튼 한 번에 다 되길 바라시면 맞지 않아요. 이날도 대표님 손으로 직접 해 봅니다.</div></div><div class="qa"><span class="dots" data-n="2" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 직원 없이 혼자 일하는 1인 대표도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">직원이 있는 대표도, 1인 대표도 함께하는 클래스예요.</div></div><div class="qa"><span class="dots" data-n="3" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 끝난 뒤에 막히면 어떡하죠?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">기수마다 오픈채팅방을 하나 열고, 워크숍 날부터 2주 동안 열어 둡니다. 평일 하루 한 번 몰아서 답하고, 배운 내용에 대한 질문만 받아요.</div></div><div class="qa"><span class="dots" data-n="4" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 전화 상담도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">통화 대신 카카오톡 채널로 상담해요.</div></div><div class="qa"><span class="dots" data-n="5" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 날짜 변경 취소는요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">날짜 변경은 받지 않아요. 취소는 바로 아래 환불 안내를 따라 주세요.</div></div><div class="qa"><span class="dots" data-n="6" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 준비물이 걱정돼요</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">신청 전에 아래 두 가지를 확인해 주세요</div></div>
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>그래도 돌려받을 수 있는지가 마지막 걱정이죠.</p></div>
 
 </section>
 
-<section id="refund" class="sec bg-white pad-md" data-pattern="t-info">
+<section id="info" class="sec bg-white pad-md" data-pattern="t-info">
 <!-- tags: 역할 = 08 오퍼(오퍼)·11 신청·리드폼(행동(신청)) · 재료 꼴 = 목록 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-info · 안내: 소제목 + 줄 목록 카드 2~4장 (본이 없는 구획: 리얼코치 P3 「구획 하나 = 한 가지 말」만 적용) -->
 <div class="tp t-info tp-c"><span class="tp-type">t-info 안내</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">환불 안내</h2>
-  <div class="bl"><div><h3 data-slot="소제목 1줄">기간 · 환불 비율</h3><ul><li>수업 7일 전까지 · <b>100% 환불</b></li><li>수업 3일 전까지 · <b>50% 환불</b></li><li>그 뒤 · 환불 불가</li></ul></div></div>
+  <div class="bl"><div><h3 data-slot="소제목 1줄">| 기간 | 환불 비율 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 수업 7일 전까지 | 100% 환불 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 수업 3일 전까지 | 50% 환불 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 그 뒤 | 환불 불가 |</h3><ul></ul></div></div>
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>결제 전에 마음에 걸리는 게 남았다면 바로 아래로.</p></div>
 
 </section>
 
-<section id="ask2" class="sec bg-warm pad-md" data-pattern="t-final">
+<section id="final" class="sec bg-warm pad-md" data-pattern="t-final">
 <!-- tags: 역할 = 13 클로징(행동(마무리))·11 신청·리드폼(행동(신청)) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-final · 마지막: 회색 상자 한 줄 → 큰 질문 2줄 → 버튼 1개 → 신청 카드 (리얼코치 P12, 핏크닉 F15) -->
 <div class="tp t-final tp-c"><span class="tp-type">t-final 마지막</span><div class="tw">
-  <div class="box" data-slot="서브 1줄(회색 상자)">결제 전에 카카오톡 채널로 먼저 물어보세요</div>
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">결제가 아직<br><b>고민되시나요?</b></h2>
   
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">결제가 아직 고민되시나요?</h2>
+  <div class="body">결제 전에 카카오톡 채널로 먼저 물어보세요</div>
   <a class="tp-btn kakao" href="#" data-od-kakao="final" rel="noopener">카카오톡 채널로 상담하기</a>
   
   
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>열리는 날은 12/12와 12/19, 두 번이에요.</p></div>
 
 </section>
 
@@ -440,26 +467,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="tp t-urgency tp-c"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
   
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">대표를 위한 AI 위임 클래스</h2>
-  <p class="tp-sub" data-slot="서브 1~2줄">위임을 제대로 시작하고 싶다면<br><b>꼭 와야 할 그룹 원데이</b></p>
+  <p class="tp-sub" data-slot="서브 1~2줄">위임을 제대로 시작하고 싶다면<br>꼭 와야 할 그룹 원데이</p>
   <div class="seats" data-slot="회차별 남은 자리"><div class="rd" data-sid="1212"><b>12월 12일 토요일</b><span class="dots"><i></i><i></i><i></i><i></i><i></i></span><em>남은 자리 <strong>5</strong> / 5</em></div><div class="rd" data-sid="1219"><b>12월 19일 토요일</b><span class="dots"><i></i><i></i><i></i><i></i><i></i></span><em>남은 자리 <strong>5</strong> / 5</em></div></div>
   <p class="when">오전 10시~오후 5시</p><p class="tp-fine nt">12/12는 인원과 관계없이 진행하고, 12/19는 2명 미만이면 다음 날짜로 옮깁니다</p><p class="tp-fine nt">자세한 장소는 신청하신 분께 안내해 드려요</p>
   
   
   
 </div></div>
-
+<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>마지막으로 한 줄만 남기고 갈게요.</p></div>
 
 </section>
 
-<section id="final" class="sec bg-orange pad-md" data-pattern="t-final">
+<section id="final" class="sec bg-warm pad-md" data-pattern="t-final">
 <!-- tags: 역할 = 13 클로징(행동(마무리))·11 신청·리드폼(행동(신청)) · 재료 꼴 = 긴 글(한 줄) · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-final · 마지막: 회색 상자 한 줄 → 큰 질문 2줄 → 버튼 1개 → 신청 카드 (리얼코치 P12, 핏크닉 F15) -->
 <div class="tp t-final tp-c"><span class="tp-type">t-final 마지막</span><div class="tw">
   <div class="box" data-slot="서브 1줄(회색 상자)">끝까지 읽으셨고, 내 일을 넘기고 싶으시다면</div>
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">시스템만 잘 만들면 됩니다<br><b>나는 시스템 빌더다.</b></h2>
-  <div class="body">반복되는 일을 시스템으로 만들어 사람이나 AI에게 넘기고, 그 일이 나에게 다시 돌아오지 않게 하는 사람<strong>나는 시스템을 만드는 사람이다.</strong><br><strong>6시간</strong>대표를 위한 AI 위임 클래스<br><br>원데이 일정<br><b>12월 12일, 19일 토요일 10:00~17:00</b><br>회차당 5명만 진행합니다</div>
+  <h2 class="tp-main" data-slot="메인 2줄·줄당 13자">시스템만 잘 만들면 됩니다<br>나는 시스템 빌더다.</h2>
+  <div class="body">반복되는 일을 시스템으로 만들어 사람이나 AI에게 넘기고, 그 일이 나에게 다시 돌아오지 않게 하는 사람<br>나는 시스템을 만드는 사람이다.<br>6시간<br>대표를 위한 AI 위임 클래스<br>원데이 일정<br>12월 12일, 19일 토요일 10:00~17:00</div>
   
-  <a class="tp-btn" href="#apply" data-sheet="open" data-od-cta="final">원하는 날짜 고르고 결제하기</a>
+  <a class="tp-btn" href="" data-sheet="open" data-od-cta="final">원하는 날짜 고르고 결제하기</a><p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">회차당 5명만 진행합니다</p>
   
 </div></div>
 

@@ -26,7 +26,7 @@
 
   function tpTrack(kind,name,params){ params=params||{}; try{ if(typeof fbq==='function')fbq(kind,name,params); }catch(e){} try{ (window.dataLayer=window.dataLayer||[]).push(Object.assign({event:'oneday_'+name},params)); }catch(e){} try{ (window.__odEvents=window.__odEvents||[]).push({kind:kind,name:name,params:params,at:Date.now()}); }catch(e){} }
   function tpWithParams(url){ var p={}; try{ p=JSON.parse(sessionStorage.getItem('od_utm')||'{}'); }catch(e){} var q=new URLSearchParams(location.search); ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){ var v=q.get(k); if(v)p[k]=v; }); try{ var u=new URL(url,location.href); Object.keys(p).forEach(function(k){ if(!u.searchParams.has(k))u.searchParams.set(k,p[k]); }); return u.toString(); }catch(e){ return url; } }
-  function moShow(c){ return c.installment_months && (c.price_now/c.installment_months) < 100000; } /* 지영님 11/30 00:11: 나눠 보이는 값은 10만 원 미만만 */
+  function moShow(c){ return !!c.installment_months; } /* 월 할부는 늘 보임(지영님 00:55 「월 할부만 쓰면 되지」). 10만 원 기준(00:11)은 시간당 같은 나눈 단위에만 */
   function won(n){ return Number(n).toLocaleString('ko-KR')+'원'; }
   function bindConfig(){ var sh=document.querySelector('.tp-sheet[data-config]'); if(!sh)return;
     fetch(sh.getAttribute('data-config'),{cache:'no-store'}).then(function(r){return r.json();}).then(function(c){
