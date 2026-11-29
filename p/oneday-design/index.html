@@ -73,6 +73,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px"><span class="ln thin">메인 첫 줄 자리 열 자</span><span class="ln">마지막 줄 굵게 열 자</span></h1>
     <p class="tp-sub" data-slot="서브 1줄·25자 안·17px">서브 한 줄 자리, 스물두 자쯤 들어가요</p>
     
+    
     <a class="tp-btn" href="#final" data-sheet="open" data-od-cta="hero">버튼 자리 (결제하기)</a><p class="tp-ctanote" data-slot="버튼 아래 한 줄(금액·쉬움)">버튼 아래 한 줄 자리 (월 00,000원 · 6시간이면 끝)</p>
   </div>
 </div>
@@ -174,6 +175,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span class="word box" data-slot="한 단어 2~6자">한단어</span>
   <h2 class="tp-main" data-slot="메인 1줄·13자 안">메인 자리 <em>열세 자예요</em></h2>
   <div class="xs" data-slot="착각 카드 3개·각 1줄"><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div><div><i>✕</i>착각 자리 한 줄</div></div>
+  
   <p class="ans" data-slot="답 1줄·13자 안">답 한 줄 자리, 굵게</p>
   <p class="tp-sub" data-slot="서브 1~2줄·45자 안">서브 자리, 착각을 푸는 한두 줄이에요</p>
 </div></div>
@@ -542,7 +544,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
 <a class="tp-float" href="#final" data-od-kakao="float" rel="noopener" aria-label="카톡 문의"><span>카톡 문의</span></a><div class="tp-sticky" data-slot="하단 고정 바">
   <p class="line"><span class="av"><i></i><i></i><i></i></span>1기 정원 회차당 <strong>5명</strong> · 선착순 결제 순 (가짜 값)</p>
-  <div class="bt"><div class="info">남은 자리<strong>0/5</strong>마감 D-00</div><button type="button" class="b1" data-sheet="open">결제하기 자리</button></div>
+  <div class="bt"><div class="info">남은 자리<strong>0/5</strong>마감 D-00</div><button type="button" class="b1" data-sheet="open">결제하기 자리</button><a class="kk" href="#final" data-od-kakao="bar" rel="noopener" aria-label="카톡 문의">카톡 문의</a></div>
 </div>
 <div class="tp-sheet" aria-hidden="true"><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="회차 고르기 자리">
   <i class="grip"></i>
