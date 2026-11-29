@@ -1,7 +1,9 @@
 <!-- meta: bg=warm2 pad=lg id=apply -->
-<!-- 그룹 원데이 · 신청 영역: 날짜 선택·남은 자리·값·할부·마감·결제하기·카톡 상담. 값은 /assets/oneday/config.json 에서 읽는다(oneday.js) -->
+<!-- 그룹 원데이 · 진행 방식·가격(신청 카드): 받는 방식·날짜 선택·남은 자리·값·할부·시간·정원·장소·마감·결제하기·카톡 상담.
+     값은 /assets/oneday/config.json 에서 읽는다(oneday.js). 데스크톱에서는 이 카드가 오른쪽 따라오는 카드로도 한 번 더 나온다 -->
 <div class="container-narrow">
-  <div class="od-apply card" data-od-apply>
+  {{#headline}}<h2 class="sec-title">{{headline}}</h2>{{/headline}}
+  <div class="od-apply card" data-od-apply="main">
     <p class="od-apply-name">{{product}}</p>
     <div class="od-type" data-od-type hidden></div>
     <div data-od-pane="group">
@@ -12,14 +14,16 @@
         <div class="row now"><span>{{label_now}}</span><strong data-od-now></strong></div>
         <div class="row inst"><span>{{label_inst}}</span><b data-od-inst></b></div>
       </div>
+      <dl class="od-apply-facts">
+        <div><dt>{{label_time}}</dt><dd data-od-time></dd></div>
+        <div><dt>{{label_cap}}</dt><dd data-od-cap></dd></div>
+        <div><dt>{{label_place}}</dt><dd data-od-place></dd></div>
+      </dl>
       <p class="od-apply-deadline" data-od-deadline></p>
       <button type="button" class="btn od-pay" data-od-pay disabled>{{pay}}</button>
       <p class="od-apply-hint" data-od-hint>{{hint_pick}}</p>
     </div>
     <div data-od-pane="one" hidden></div>
-    <div class="od-apply-kakao">
-      {{#kakao_lead}}<p>{{kakao_lead}}</p>{{/kakao_lead}}
-      <a class="btn-ghost od-kakao" href="#" data-od-kakao="apply" rel="noopener">{{kakao}}</a>
-    </div>
+    <a class="btn-ghost od-kakao" href="#" data-od-kakao="apply" rel="noopener">{{kakao}}</a>
   </div>
 </div>

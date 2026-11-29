@@ -1,0 +1,17 @@
+<!-- meta: bg=white pad=lg id=howto -->
+<!-- 그룹 원데이 · 신청은 이렇게: 두 갈래(바로 결제 / 카톡 먼저)를 3단계씩 -->
+<div class="container">
+  <h2 class="sec-title">{{headline}}</h2>
+  <div class="od-howto">
+    <div class="od-track dark">
+      <h3>{{a_title}}</h3>
+      <ol>{{#a_steps}}<li>{{.}}</li>{{/a_steps}}</ol>
+      <a class="btn" href="#apply" data-od-cta="howto">{{a_cta}}</a>
+    </div>
+    <div class="od-track">
+      <h3>{{b_title}}</h3>
+      <ol>{{#b_steps}}<li>{{.}}</li>{{/b_steps}}</ol>
+      <a class="btn-ghost od-kakao" href="#" data-od-kakao="howto" rel="noopener">{{b_cta}}</a>
+    </div>
+  </div>
+</div>

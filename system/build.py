@@ -95,6 +95,8 @@ def build_page(yml_path):
 
     sections_html = []
     for sec in data.get("sections", []):
+        if sec.get("hide"):   # hide: true = 구획을 지우지 않고 꺼 둔다 (off 는 YAML 이 거짓값으로 읽어 쓰지 않는다)
+            continue
         name = sec["pattern"]
         meta, tpl = load_pattern(name)
         bg = sec.get("bg", meta.get("bg", "white"))
