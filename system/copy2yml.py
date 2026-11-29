@@ -34,9 +34,31 @@ from pathlib import Path
 
 DEFAULT = {"메인": "main", "서브": "sub", "CTA": "cta", "다리": "next"}
 HEAD_RE = re.compile(r"^###\s*(.+)$")
+ROLE_RE = re.compile(r"^\(화면:\s*(\d\dP?)\s")
 SCREEN_RE = re.compile(r"^\(화면:\s*(t-[\w-]+)((?:\s*·\s*\w+=[\w-]+)*)\s*\)")
 LINE_RE = re.compile(r"^-\s*\[([^\]]+)\]\s*(.*)$")
-MARK_RE = re.compile(r"\s*\((확인 전|계산 값)[^)]*\)")
+MARK_RE = re.compile(r"\s*\([^()]*?(확인 전|계산 값)[^()]*\)")
+
+
+
+# 카피가 틀 이름 대신 역할만 적었을 때(「(화면: 07 증거(증거) 역할 …)」) 고르는 표 기본값으로 틀을 정한다.
+ROLE_TPL = {"01": "t-hero", "02": "t-bubbles", "03": "t-flip", "04": "t-flip", "05": "t-story", "06": "t-steps",
+            "07": "t-quote", "08": "t-offer", "08P": "t-price", "09": "t-checks", "10": "t-urgency",
+            "11": "t-final", "12": "t-faq2", "13": "t-final"}
+# 역할 07 은 재료 꼴로 갈린다: 「비포」 줄이 있으면 t-case, 없으면 t-quote
+COMMON = {"꼬리표": "tag", "00 연결": "next", "다리": "next", "반문": "doubt", "버튼": "cta", "CTA": "cta",
+          "버튼 아래 한 줄": "cta_note", "면책": "foot", "메인": "main", "서브": "sub"}
+BY_TPL = {
+    "t-hero": {"본문": "product"},
+    "t-quote": {"고객 말": "quote", "라벨": "who"},
+    "t-bubbles": {"말풍선": "items+", "결론": "closing"},
+    "t-flip": {"질문": "main", "한 단어 답": "ans", "결론": "ans"},
+    "t-case": {"비포": "items.before", "초대형 숫자": "items.big", "보조": "items.note", "인용": "items.quote", "면책": "foot", "메인": "main"},
+    "t-story": {"질문": "main", "한 단어 답": "answer"},
+    "t-price": {"알약": "pill", "월 금액": "mval", "질문": "ask"},
+    "t-faq2": {"질문": "items.q", "답": "items.a"},
+}
+SKIP = {"그림"}   # 사진·영상 자리 표시(파일 경로가 아니면 넘김)
 
 
 class Fail(Exception):
@@ -65,9 +87,14 @@ def put(fields, key, val):
                 arr.append({})
             arr[-1].setdefault(sub[:-1], []).append(val)
             return
-        if not arr or sub in arr[-1]:
+        first = next(iter(arr[-1])) if arr and arr[-1] else None
+        if not arr or sub == first:            # 칸의 첫 키가 다시 나오면 새 칸
             arr.append({})
-        arr[-1][sub] = val
+            arr[-1][sub] = val
+        elif sub in arr[-1]:                   # 같은 칸 안 다른 키가 또 나오면 줄바꿈으로 이음(FAQ 답 여러 줄)
+            arr[-1][sub] = str(arr[-1][sub]) + "<br>" + str(val)
+        else:
+            arr[-1][sub] = val
         return
     if key in fields:
         prev = fields[key]
@@ -83,6 +110,8 @@ def coerce(v):
 
 
 def convert(md_text):
+    global gaps
+    gaps = []
     sections, notes = [], []
     cur = None
     section_name = ""
@@ -101,6 +130,12 @@ def convert(md_text):
                 cur[o[0]] = o[1]
             sections.append(cur)
             continue
+        m = ROLE_RE.match(line)
+        if m:
+            role = m.group(1)
+            cur = {"pattern": ROLE_TPL.get(role, "t-final"), "_from": section_name, "_role": role, "fields": {}}
+            sections.append(cur)
+            continue
         m = LINE_RE.match(line)
         if not m:
             continue
@@ -111,7 +146,17 @@ def convert(md_text):
         if MARK_RE.search(text):
             notes.append(f"L{i} {MARK_RE.search(text).group(1)}")
             text = MARK_RE.sub("", text).strip()
-        key = field_of(tag, i)
+        tag = tag.strip()
+        if cur.get("_role") == "07" and tag == "비포" and cur["pattern"] != "t-case":
+            cur["pattern"] = "t-case"; cur["fields"].pop("quote", None)
+        if "·" in tag:
+            key = tag.split("·", 1)[1].strip()
+        elif tag in SKIP:
+            gaps.append(f"L{i} [{tag}] {text[:30]} → 그림 자리(파일 경로 필요)"); continue
+        else:
+            key = BY_TPL.get(cur["pattern"], {}).get(tag) or COMMON.get(tag)
+            if not key:
+                gaps.append(f"L{i} [{tag}] {text[:30]} → {cur['pattern']} 에 맞는 칸 없음"); continue
         put(cur["fields"], key, coerce(text))
     return sections, notes
 
@@ -132,7 +177,11 @@ def main():
     head = yaml.safe_load(Path(a.head).read_text(encoding="utf-8"))
     body = []
     for s in secs:
-        s.pop("_from", None)
+        s.pop("_from", None); s.pop("_role", None)
+        if s["pattern"] == "t-faq2":           # 점 진행 번호 자동
+            its = s["fields"].get("items", [])
+            for n, it in enumerate(its, 1):
+                it.setdefault("i", str(n)); it.setdefault("total", str(len(its)))
         body.append(s)
     page = dict(head["page"])
     if a.slug:
@@ -144,8 +193,11 @@ def main():
     hdr = f"# 자동 생성: system/copy2yml.py {a.copy}\n# 손으로 고치지 말고 카피 판을 고쳐 다시 돌린다.\n"
     if notes:
         hdr += "# 확인 전·계산 값 줄: " + " / ".join(notes) + "\n"
+    if gaps:
+        hdr += "# ⚠ 칸을 못 정해 화면에 안 들어간 줄(카피 판에 [위계·칸] 을 붙이면 들어감):\n" + "".join("#   " + g + "\n" for g in gaps)
     Path(a.out).write_text(hdr + txt, encoding="utf-8")
-    print(f"✓ {a.out} · 구획 {len(body)}개 + 뒤 {len(head.get('tail', []))}개 · 확인 전 줄 {len(notes)}개")
+    print(f"✓ {a.out} · 구획 {len(body)}개 + 뒤 {len(head.get('tail', []))}개 · 확인 전 줄 {len(notes)}개 · 칸 못 정한 줄 {len(gaps)}개")
+    for g in gaps: print("  ⚠", g)
 
 
 if __name__ == "__main__":
