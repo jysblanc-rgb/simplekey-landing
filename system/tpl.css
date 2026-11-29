@@ -816,3 +816,5 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .t-hero .hinfo{margin:12px 0 0;font-size:14px;font-weight:700;color:var(--tp-white);opacity:.92}
 /* v22 큰 글씨 줄바꿈: 낱말 단위로 끊고 줄 길이를 고르게(끝 낱말 하나만 떨어지지 않게) */
 .tp-main,.tp .tp-main,.t-hero .tp-main,.tp h2,.tp h3,.tp-sub,.t-hero .tp-sub,.t-flip .ans,.t-flip .word,.tp-next p,.tp-doubt,.t-final .tp-main,.t-statement .lines p{word-break:keep-all;text-wrap:balance}
+/* 비공개 빌드에서만 보이는 「확인 전」 표시(공개 빌드는 이 줄이 있으면 빌드가 멈춘다) */
+.unconf{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;background:#FFE08A;color:#231815;font-size:10px;font-weight:700;line-height:1.5;letter-spacing:0;vertical-align:super;white-space:nowrap;-webkit-text-fill-color:#231815}

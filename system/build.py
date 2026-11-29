@@ -143,6 +143,14 @@ def build_page(yml_path):
         sys.exit(f"[빌드 실패] 스켈레톤 없음 또는 이름 규칙 위반: {base_name}")
     base = (SYSTEM / base_name).read_text(encoding="utf-8")
     canonical = page.get("canonical", f"https://simplekey.kr/p/{slug}/")
+    TOKEN = "⟦확인 전⟧"
+    joined = "\n\n".join(sections_html)
+    if TOKEN in joined:
+        joined = re.sub(r"<[^>]*>", lambda m: m.group(0).replace(TOKEN, ""), joined)   # 속성 안에 든 표시는 뗌
+        if not page.get("noindex", True):       # 공개 빌드: 「확인 전」 줄이 하나라도 있으면 멈춤
+            spots = [re.sub(r"<[^>]+>", "", joined[max(0, m.start() - 40):m.start()]).strip() for m in re.finditer(re.escape(TOKEN), joined)]
+            sys.exit(f"[빌드 멈춤] {slug}: 공개 빌드인데 「확인 전」 줄이 {len(spots)}개 남아 있어요\n" + "\n".join("  · …" + x for x in spots))
+        joined = joined.replace(TOKEN, '<sup class="unconf">확인 전</sup>')
     ctx = {
         "title": page.get("title", "심플키"),
         "description": page.get("description", ""),
@@ -151,7 +159,7 @@ def build_page(yml_path):
         "robots": "noindex, nofollow" if page.get("noindex", True) else "index, follow",
         "nav_cta": page.get("nav_cta", "무료 상담"),
         "extra_css": "\n".join(f'<link rel="stylesheet" href="{html.escape(u)}">' for u in page.get("extra_css", []) if re.fullmatch(r"/system/[a-z0-9-]+\.css", u)),
-        "sections": "\n\n".join(sections_html),
+        "sections": joined,
         "product_boot": product_boot(page),
     }
     out = render(base, ctx)

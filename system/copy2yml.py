@@ -6,6 +6,7 @@
 그 yml 을 기존 system/build.py 가 그대로 짓는다(손으로 HTML 을 고치지 않는다).
 
 쓰는 법:
+  python3 system/copy2yml.py <카피 판.md> --answers <개요표 답.md>          (상품 설정 세 파일까지 만듦, 결과 content/<주소>.yml)
   python3 system/copy2yml.py <카피 판.md> --head content/_head-<상품>.yml --slug <slug> --out content/<slug>.yml
   python3 system/build.py content/<slug>.yml
 
@@ -37,6 +38,8 @@ HEAD_RE = re.compile(r"^###\s*(.+)$")
 ROLE_RE = re.compile(r"^\(화면:\s*(\d\dP?)\s")
 SCREEN_RE = re.compile(r"^\(화면:\s*(t-[\w-]+)((?:\s*·\s*\w+=[\w-]+)*)\s*\)")
 LINE_RE = re.compile(r"^-\s*\[([^\]]+)\]\s*(.*)$")
+UNCONF = []          # (줄 번호, 표시 바로 앞 글자들)
+UNCONF_TOKEN = "⟦확인 전⟧"   # build.py 가 비공개 빌드에서는 작은 표시로 바꾸고, 공개 빌드에서는 멈춘다
 MARK_RE = re.compile(r"\s*\([^()]*?(확인 전|계산 값)[^()]*\)")
 
 
@@ -180,7 +183,10 @@ def convert(md_text):
         text = re.sub(r"^-\s+", "", text)     # 목록 글머리 「- 」는 틀이 그려서 뗌
         raw_text = text
         if MARK_RE.search(text):
-            notes.append(f"L{i} {MARK_RE.search(text).group(1)}")
+            mk = MARK_RE.search(text)
+            notes.append(f"L{i} {mk.group(1)}")
+            if mk.group(1) == "확인 전":           # 화면에 작은 「확인 전」 표시를 남길 자리(표시 바로 앞 글자들)
+                UNCONF.append((i, re.sub(r"<[^>]+>", "", text[:mk.start()]).strip()[-12:]))
             text = MARK_RE.sub("", text).strip()
         tag = tag.strip()
         fld = tag.split("·", 1)[1].strip() if "·" in tag else ""
@@ -229,10 +235,17 @@ def convert(md_text):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("copy")
-    ap.add_argument("--head", required=True, help="page 칸과 맨 뒤에 붙일 구획(신청 카드·하단 바)이 든 yml")
-    ap.add_argument("--out", required=True)
+    ap.add_argument("--head", help="page 칸과 맨 뒤에 붙일 구획(신청 카드·하단 바)이 든 yml")
+    ap.add_argument("--answers", help="개요표 답 파일. 「## 웹 설정」 절에서 머리 파일·products.yml·config.json 을 먼저 만든다(system/product_init.py)")
+    ap.add_argument("--out", help="비우면 content/<주소>.yml")
     ap.add_argument("--slug", help="페이지 주소 /p/<slug>/ (머리 파일 값보다 먼저)")
     a = ap.parse_args()
+    if a.answers:
+        sys.path.insert(0, str(Path(__file__).parent)); import product_init
+        hp, slug = product_init.run(a.answers)
+        a.head = a.head or str(hp); a.slug = a.slug or slug
+    if not a.head:
+        sys.exit("[변환 멈춤] --head 또는 --answers 가 있어야 해요")
     head = yaml.safe_load(Path(a.head).read_text(encoding="utf-8"))
     ASSETS.update(head.get("assets", {}) or {})
     try:
@@ -296,10 +309,30 @@ def main():
             its = s["fields"].get("items", [])
             for n, it in enumerate(its, 1):
                 it.setdefault("i", str(n)); it.setdefault("total", str(len(its)))
+        for d in [f] + [x for v in f.values() if isinstance(v, list) for x in v if isinstance(x, dict)]:
+            if isinstance(d.get("pull"), str):     # t-story 인용: 겹 따옴표 「「…」」 가 안 되게 한 겹만
+                q = d["pull"].strip()
+                d["pull"] = q if "「" in q else "「" + q + "」"
         body.append(s)
+    def walk(o):                                # 모든 글자 칸을 (담긴 곳, 열쇠) 로 돈다
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if isinstance(v, str): yield o, k
+                else: yield from walk(v)
+        elif isinstance(o, list):
+            for n, v in enumerate(o):
+                if isinstance(v, str): yield o, n
+                else: yield from walk(v)
+    for ln, needle in UNCONF:                   # 「확인 전」 줄: 그 값 바로 뒤에 표시 자리를 남긴다
+        hit = next(((o, k) for o, k in walk([x["fields"] for x in body]) if needle and needle in o[k] and k not in PIC_KEYS), None)
+        if hit:
+            o, k = hit; at = o[k].index(needle) + len(needle); o[k] = o[k][:at] + UNCONF_TOKEN + o[k][at:]
+        else:
+            gaps.append(f"L{ln} 「확인 전」 표시를 화면에 못 붙임(값이 든 칸을 못 찾음): {needle}")
     page = dict(head["page"])
     if a.slug:
         page["slug"] = a.slug
+    a.out = a.out or str(Path(__file__).parent.parent / "content" / f"{page['slug']}.yml")
     out = {"page": page, "sections": body + head.get("tail", [])}
     for bad in [s for s in out["sections"] if s["pattern"].startswith("t-") and not (Path(__file__).parent / "patterns" / f"{s['pattern']}.html").exists()]:
         sys.exit(f"[변환 멈춤] 틀 파일이 없어요: {bad['pattern']}")
