@@ -1,13 +1,14 @@
 <!-- meta: bg=dark pad=lg id=top -->
-<!-- 그룹 원데이 · 맨 위 화면: 상품명 띠 + 큰 글씨 + 목표 띠 + 날짜 + 버튼 + 옆 화면(영상) -->
+<!-- 그룹 원데이 · 맨 위 화면: 슬로건 띠 + 큰 제목 + 한 줄 + 상품명 + 설명 + 일정·장소·값 + 버튼 둘 + 화면 -->
 <div class="container od-hero">
   <div class="od-hero-tx">
-    <span class="od-chip">{{product}}</span>
+    {{#slogan}}<span class="od-chip">{{slogan}}</span>{{/slogan}}
     <h1 class="od-h1">{{{headline}}}</h1>
-    {{#sub}}<p class="od-hero-sub">{{{sub}}}</p>{{/sub}}
-    {{#goal}}<div class="od-goal"><b>{{goal}}</b>{{#goal_sub}}<span>{{goal_sub}}</span>{{/goal_sub}}</div>{{/goal}}
-    {{#dates}}<p class="od-dates">{{dates}}</p>{{/dates}}
-    <div class="od-hero-btn"><a class="btn" href="#apply" data-od-cta="hero">{{cta}}</a></div>
+    {{#sub}}<p class="od-hero-sub">{{sub}}</p>{{/sub}}
+    {{#product}}<p class="od-hero-name">{{product}}</p>{{/product}}
+    {{#desc}}<p class="od-hero-desc">{{{desc}}}</p>{{/desc}}
+    <ul class="od-hero-meta">{{#meta}}<li>{{.}}</li>{{/meta}}</ul>
+    <div class="od-hero-btn"><a class="btn" href="#apply" data-od-cta="hero">{{cta}}</a>{{#kakao}}<a class="btn-ghost od-kakao" href="#" data-od-kakao="hero" rel="noopener">{{kakao}}</a>{{/kakao}}</div>
   </div>
   {{#video}}<div class="od-hero-media od-frame">
     <video class="od-auto" muted loop playsinline preload="none" poster="{{poster}}"><source src="{{video}}" type="video/mp4"></video>

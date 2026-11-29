@@ -1,0 +1,7 @@
+<!-- meta: bg=white pad=lg id=takeaway -->
+<!-- 그룹 원데이 · 이날 가져가는 것: 제목 + 세 칸 카드 + 아래 작은 줄 -->
+<div class="container">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  <ul class="od-take">{{#items}}<li>{{.}}</li>{{/items}}</ul>
+  {{#notes}}<p class="od-take-note">{{.}}</p>{{/notes}}
+</div>

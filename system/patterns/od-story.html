@@ -1,10 +1,7 @@
 <!-- meta: bg=white pad=lg id=story -->
-<!-- 그룹 원데이 · 대표 서사: 사진 + 짧은 줄 서사 + 서명 -->
-<div class="container od-story">
-  {{#photo}}<img class="od-story-photo" src="{{photo}}" alt="{{sign}}" loading="lazy">{{/photo}}
-  <div class="od-story-tx">
-    <h2 class="od-story-h">{{{headline}}}</h2>
-    {{#paras}}<p>{{{.}}}</p>{{/paras}}
-    <p class="od-sign">{{{sign_line}}}</p>
-  </div>
+<!-- 그룹 원데이 · 대표 서사: 제목 + 문단 묶음(묶음마다 한 장) -->
+<div class="container-narrow od-story2">
+  <h2 class="sec-title">{{{headline}}}</h2>
+  {{#lead}}<p class="od-story-lead">{{lead}}</p>{{/lead}}
+  {{#groups}}<div class="od-story-card">{{{.}}}</div>{{/groups}}
 </div>

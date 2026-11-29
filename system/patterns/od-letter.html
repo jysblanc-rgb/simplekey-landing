@@ -1,8 +1,8 @@
 <!-- meta: bg=warm2 pad=lg id=letter -->
-<!-- 그룹 원데이 · 서지영의 생각: 편지 꼴 긴 글 -->
+<!-- 그룹 원데이 · 서지영의 생각: 글만 있는 한 장, 마지막 줄은 크게 -->
 <div class="container-narrow">
   <div class="od-letter card">
-    <span class="eyebrow">{{title}}</span>
     {{#paras}}<p>{{{.}}}</p>{{/paras}}
+    {{#last}}<p class="od-letter-last">{{last}}</p>{{/last}}
   </div>
 </div>

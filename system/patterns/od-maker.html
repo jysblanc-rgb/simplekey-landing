@@ -1,0 +1,9 @@
+<!-- meta: bg=warm pad=lg id=maker -->
+<!-- 그룹 원데이 · 이걸 만든 사람: 사진 + 인사 + 이력 줄 -->
+<div class="container od-maker">
+  {{#photo}}<img class="od-maker-photo" src="{{photo}}" alt="{{headline}}" loading="lazy">{{/photo}}
+  <div class="od-maker-tx">
+    <h2 class="sec-title">{{headline}}</h2>
+    <ul>{{#items}}<li>{{.}}</li>{{/items}}</ul>
+  </div>
+</div>

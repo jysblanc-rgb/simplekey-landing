@@ -1,12 +1,12 @@
-<!-- meta: bg=warm pad=lg id=myth -->
-<!-- 그룹 원데이 · 착각 반박: 착각 목록 → 전부 아닙니다 → 한 줄 답 + 화면 -->
+<!-- meta: bg=white pad=lg id=myth -->
+<!-- 그룹 원데이 · 착각 반박: 한마디 꼬리표 + 제목 + 회색 박스 착각들 + 큰 한마디 + 설명 + 부등호 줄 + 닫는 두 줄 -->
 <div class="container-narrow od-center">
+  {{#pre}}<p class="od-lead">{{pre}}</p>{{/pre}}
   <h2 class="sec-title">{{{headline}}}</h2>
   <ul class="od-myths">{{#items}}<li><span class="x">✕</span>{{.}}</li>{{/items}}</ul>
   <p class="od-punch">{{punch}}</p>
-  <p class="od-answer">{{{answer}}}</p>
-  {{#video}}<figure class="od-frame od-figure">
-    <video class="od-auto" muted loop playsinline preload="none" poster="{{poster}}"><source src="{{video}}" type="video/mp4"></video>
-    {{#caption}}<figcaption>{{caption}}</figcaption>{{/caption}}
-  </figure>{{/video}}
+  {{#after}}<p class="od-body">{{after}}</p>{{/after}}
+  {{#lead2}}<p class="od-formula-lead">{{lead2}}</p>{{/lead2}}
+  {{#formula}}<p class="od-formula">{{formula}}</p>{{/formula}}
+  {{#closing}}<p class="od-closing">{{{closing}}}</p>{{/closing}}
 </div>

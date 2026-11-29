@@ -7,7 +7,7 @@
   "installment_months": 12,
   "capacity": 5,
   "time_label": "오전 10시 ~ 오후 5시",
-  "place": "(확정 전)",
+  "place": "서울 잠실역 인근",
   "sessions": [
     {
       "id": "1212",

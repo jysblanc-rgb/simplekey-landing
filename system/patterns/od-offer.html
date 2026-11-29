@@ -1,10 +1,15 @@
 <!-- meta: bg=dark pad=lg id=offer -->
-<!-- 그룹 원데이 · 오퍼: 함께 드리는 것 목록 + 값 + 셈 + 버튼 -->
+<!-- 그룹 원데이 · 오퍼: 제목 + 번호 카드 다섯 + 가격 물음과 셈 + 값 + 일정·마감 줄 + 버튼 + 카톡 한 줄 -->
 <div class="container-narrow od-center">
   <h2 class="sec-title">{{{headline}}}</h2>
   {{#sub}}<p class="sec-sub">{{sub}}</p>{{/sub}}
-  <ul class="od-stack">{{#items}}<li><b>{{title}}</b><span>{{desc}}</span>{{#note}}<em>{{note}}</em>{{/note}}</li>{{/items}}</ul>
+  <ul class="od-stack">{{#items}}<li><em>{{num}}</em><b>{{title}}</b><span>{{desc}}</span></li>{{/items}}</ul>
+  {{#ask}}<p class="od-offer-ask">{{ask}}</p>{{/ask}}
+  {{#calc_big}}<p class="od-offer-calc">{{calc_big}}</p>{{/calc_big}}
+  {{#calc}}<p class="od-body od-offer-lines">{{{calc}}}</p>{{/calc}}
+  {{#calc_note}}<p class="od-offer-note">{{calc_note}}</p>{{/calc_note}}
   <div class="od-price"><s>{{price_was}}</s><strong>{{price_now}}</strong></div>
-  {{#calc}}<p class="od-body">{{{calc}}}</p>{{/calc}}
+  {{#facts}}<p class="od-offer-fact">{{.}}</p>{{/facts}}
   <div class="btn-row"><a class="btn" href="#apply" data-od-cta="offer">{{cta}}</a></div>
+  {{#kakao}}<p class="od-offer-kakao"><a href="#" data-od-kakao="offer" rel="noopener">{{kakao}}</a></p>{{/kakao}}
 </div>

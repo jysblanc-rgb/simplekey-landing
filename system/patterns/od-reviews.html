@@ -1,16 +1,21 @@
-<!-- meta: bg=warm pad=lg id=reviews -->
-<!-- 그룹 원데이 · 후기: 대괄호 라벨 + 시점별 인용 + 이름 + 영상/캡처, 맨 아래 면책 -->
+<!-- meta: bg=dark pad=lg id=reviews -->
+<!-- 그룹 원데이 · 후기: 꼬리표 + 제목 + 여는 줄들 + 사례 카드(인용·시점·숫자·덧붙임) + 업종별 결과 모음 -->
 <div class="container">
   {{#eyebrow}}<span class="eyebrow">{{eyebrow}}</span>{{/eyebrow}}
   <h2 class="sec-title">{{{headline}}}</h2>
+  {{#intro}}<p class="od-rv-intro">{{.}}</p>{{/intro}}
+  {{#question}}<p class="od-rv-q">{{question}}</p>{{/question}}
   <div class="od-reviews">{{#cases}}
     <article class="od-review card">
-      <p class="lab">{{label}}</p>
-      {{#quotes}}<div class="q">{{#when}}<span class="when">{{when}}</span>{{/when}}<p>{{text}}</p></div>{{/quotes}}
-      <p class="who">{{who}}</p>
-      {{#video}}<div class="od-frame"><video controls playsinline preload="none" poster="{{poster}}" data-od-video="{{who}}"><source src="{{video}}" type="video/mp4"></video></div>{{/video}}
-      {{#image}}<div class="od-frame"><img src="{{image}}" alt="{{who}} 후기 캡처" loading="lazy"></div>{{/image}}
+      <p class="lab">{{title}}</p>
+      {{#blocks}}{{#q}}<p class="q">{{q}}</p>{{/q}}{{#when}}<p class="when">{{when}}</p>{{/when}}{{#num}}<p class="num">{{num}}</p>{{/num}}{{#arrow}}<p class="arrow">{{arrow}}</p>{{/arrow}}{{#note}}<p class="note">{{note}}</p>{{/note}}{{/blocks}}
+      {{#video}}<div class="od-frame"><video controls playsinline preload="none" poster="{{poster}}" data-od-video="{{title}}"><source src="{{video}}" type="video/mp4"></video></div>{{/video}}
+      {{#image}}<div class="od-frame"><img src="{{image}}" alt="{{title}} 카톡 캡처" loading="lazy"></div>{{/image}}
     </article>{{/cases}}
   </div>
-  {{#disclaimer}}<p class="od-disclaimer">{{disclaimer}}</p>{{/disclaimer}}
+  {{#grid}}<div class="od-rv-grid card">
+    <h3>{{{headline}}}</h3>
+    <ul>{{#items}}<li>{{{.}}}</li>{{/items}}</ul>
+    {{#notes}}<p class="note">{{.}}</p>{{/notes}}
+  </div>{{/grid}}
 </div>

@@ -1,9 +1,8 @@
-<!-- meta: bg=white pad=lg id=points -->
-<!-- 그룹 원데이 · 신뢰 Point 01~: 번호 + 제목 + 설명, 옆에 화면(줄마다 좌우가 바뀜) -->
-<div class="container">
+<!-- meta: bg=warm pad=lg id=points -->
+<!-- 그룹 원데이 · 신뢰 Point 01~: 제목 + 세로 카드(번호 + 한 줄 + 덧붙임) -->
+<div class="container-narrow">
+  {{#headline}}<h2 class="sec-title">{{headline}}</h2>{{/headline}}
   <div class="od-points">{{#items}}<div class="od-point">
-    <div class="od-point-tx"><span class="n">{{num}}</span><h3>{{title}}</h3><p>{{{body}}}</p></div>
-    {{#video}}<figure class="od-frame od-point-media{{#tall}} tall{{/tall}}"><video class="od-auto" muted loop playsinline preload="none" poster="{{poster}}"><source src="{{video}}" type="video/mp4"></video></figure>{{/video}}
-    {{#image}}<figure class="od-frame od-point-media"><img src="{{image}}" alt="{{title}}" loading="lazy"></figure>{{/image}}
+    <span class="n">{{num}}</span><h3>{{title}}</h3>{{#sub}}<p>{{{sub}}}</p>{{/sub}}
   </div>{{/items}}</div>
 </div>

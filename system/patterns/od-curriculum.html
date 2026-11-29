@@ -1,11 +1,7 @@
-<!-- meta: bg=white pad=lg id=curriculum -->
-<!-- 그룹 원데이 · 커리큘럼: 번호 목록 + 시연 화면 -->
+<!-- meta: bg=warm pad=lg id=curriculum -->
+<!-- 그룹 원데이 · 커리큘럼: 번호 + 얻는 것(굵게) + 하는 일과 시간(작게) + 아래 한 줄 -->
 <div class="container">
   <h2 class="sec-title">{{{headline}}}</h2>
-  {{#sub}}<p class="sec-sub">{{sub}}</p>{{/sub}}
-  <ol class="od-curri">{{#items}}<li><span class="n">{{num}}</span><span class="t">{{title}}</span></li>{{/items}}</ol>
-  <div class="od-media-row">{{#media}}<figure class="od-frame od-figure">
-    <video class="od-auto" muted loop playsinline preload="none" poster="{{poster}}"><source src="{{video}}" type="video/mp4"></video>
-    {{#caption}}<figcaption>{{caption}}</figcaption>{{/caption}}
-  </figure>{{/media}}</div>
+  <ol class="od-curri">{{#items}}<li><span class="n">{{num}}</span><span class="t">{{title}}</span>{{#sub}}<span class="d">{{sub}}</span>{{/sub}}</li>{{/items}}</ol>
+  {{#note}}<p class="od-take-note">{{note}}</p>{{/note}}
 </div>

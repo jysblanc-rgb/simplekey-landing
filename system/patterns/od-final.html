@@ -1,9 +1,9 @@
 <!-- meta: bg=dark pad=lg id=final -->
-<!-- 그룹 원데이 · 마지막: 닫는 글 + 슬로건 + 값·정원 + 버튼 -->
+<!-- 그룹 원데이 · 마지막: 한 줄 + 물음 + 슬로건 + 값·일정 줄 + 버튼 둘 -->
 <div class="container-narrow od-center">
-  <p class="od-body">{{{lead}}}</p>
+  {{#lead}}<p class="od-final-lead">{{lead}}</p>{{/lead}}
+  {{#ask}}<p class="od-body">{{{ask}}}</p>{{/ask}}
   <h2 class="od-slogan">{{slogan}}</h2>
-  {{#identity}}<p class="od-identity">{{identity}}</p>{{/identity}}
-  {{#facts}}<p class="od-facts">{{facts}}</p>{{/facts}}
-  <div class="btn-row"><a class="btn" href="#apply" data-od-cta="final">{{cta}}</a></div>
+  {{#facts}}<p class="od-facts">{{.}}</p>{{/facts}}
+  <div class="btn-row"><a class="btn" href="#apply" data-od-cta="final">{{cta}}</a>{{#kakao}}<a class="btn-ghost od-kakao" href="#" data-od-kakao="final" rel="noopener">{{kakao}}</a>{{/kakao}}</div>
 </div>
