@@ -814,3 +814,5 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .tp-sticky .bt:has(.kk){grid-template-columns:1fr 1.7fr 52px}
 .tp-sticky .bt .kk{height:50px;border-radius:12px;background:var(--tp-kakao);color:var(--tp-ink);font-size:11px;font-weight:800;line-height:1.2;text-align:center;padding:0 4px}
 .t-hero .hinfo{margin:12px 0 0;font-size:14px;font-weight:700;color:var(--tp-white);opacity:.92}
+/* v22 큰 글씨 줄바꿈: 낱말 단위로 끊고 줄 길이를 고르게(끝 낱말 하나만 떨어지지 않게) */
+.tp-main,.tp .tp-main,.t-hero .tp-main,.tp h2,.tp h3,.tp-sub,.t-hero .tp-sub,.t-flip .ans,.t-flip .word,.tp-next p,.tp-doubt,.t-final .tp-main,.t-statement .lines p{word-break:keep-all;text-wrap:balance}
