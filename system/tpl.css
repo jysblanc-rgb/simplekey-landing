@@ -801,3 +801,6 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .t-story .yr:empty{display:none}
 .t-offer .it:not(:has(.tp-ico))>div{grid-column:1/-1}
 .t-offer .it:not(:has(.tp-ico)){grid-template-columns:1fr}
+.t-pricebox .wh{margin:10px 0 0;font-size:14px;font-weight:700;color:var(--tp-ink)}
+.t-pricebox .fts:empty{display:none}
+.t-pricebox .fts .ft{margin:6px 0 0}

@@ -84,27 +84,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </section>
 
-<section id="facts" class="sec bg-white pad-md" data-pattern="t-facts">
-<!-- tags: 역할 = 01 히어로(후킹) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-facts · 정보 띠 3칸: 날짜·인원·값처럼 첫 화면에서 뺀 정보를 바로 아래 한 줄로 (핏크닉 F15 일정 카드를 앞당긴 꼴) -->
-<div class="tp t-facts"><span class="tp-type">t-facts 정보 띠</span><div class="tw"><ul data-slot="칸 3개·굵은 값 10자 + 작은 이름"><li><b>12/12(토) · 12/19(토) 오전 10시~오후 5시(6시간 수업 · 점심 제공) · 서울 잠실역 인근 · 오프라인</b>직원이 있는 대표도, 1인 대표도</li><li><b>정가 120만원</b>1기</li><li><b>99만원</b>남은 자리 12/12 회차 5/5 · 12/19 회차 5/5</li></ul></div></div>
-
-
-</section>
-
-<section id="urgency" class="sec bg-dark pad-md" data-pattern="t-urgency">
-<!-- tags: 역할 = 10 긴급성·타이밍(마감) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-urgency · 마감·남은 자리: 마감 임박 알약 + 회차별 남은 자리 점(●●●○○) + 결제 마감까지 카운트다운 + 최근 신청 한 줄. 숫자는 config.json 진짜 값만(지어내면 전자상거래법 다크패턴) (핏크닉 F15, 이커머스 남은 수량) -->
-<div class="tp t-urgency tp-c"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
+<section id="pricebox" class="sec bg-white pad-md" data-pattern="t-pricebox">
+<!-- tags: 역할 = 08 오퍼(오퍼) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-pricebox · 첫 화면 바로 아래 일정·가격 상자 (크리투스 08-CR-7 가격 박스 구조, 핏크닉 F15 날짜 카드). 상품 이름 → 정가 → 1기 값(가장 큼) → 회차별 남은 자리(config 진짜 값으로 바뀜) → 결제 마감 → 조건 한 줄 → 버튼 1. 정가는 취소선 없이 글로만(실판매 실적 없을 때) -->
+<div class="tp t-pricebox"><span class="tp-type">t-pricebox 일정·가격 상자</span><div class="tw"><div class="pb">
+  <span class="tp-pill pill-s">중요한 일에 집중하고 싶은 대표님을 위해</span>
+  <p class="nm" data-slot="상품 이름">대표를 위한 AI 위임 클래스 (ft. 클로드코드)</p>
+  <div class="pr" data-slot="정가 · 기수 · 값"><span class="was">정가 120만원</span><span class="gen">1기</span><b class="now">99만원</b></div>
   
-  <h2 class="tp-main" data-slot="메인 2줄·줄당 12자"></h2>
-  
-  <div class="seats" data-slot="회차별 남은 자리"></div>
-  
-  
-  
-  <a class="tp-btn" href="" data-sheet="open" data-od-cta="urgency">날짜 고르고 결제하기</a>
-</div></div>
+  <ul class="rs" data-slot="회차별 남은 자리(config)"><li data-sid="1212"><b>12/12(토) · 12/19(토) 오전 10시~오후 5시(6시간 수업 · 점심 제공) · 서울 잠실역 인근 · 오프라인</b><span class="lf">남은 자리 12/12 회차 5/5 · 12/19 회차 5/5</span><small class="dl">결제 마감: 12/12 회차는 12/10 밤, 12/19 회차는 12/17 밤</small></li></ul>
+  <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)"><p class="ft">직원이 있는 대표도, 1인 대표도</p><p class="ft">대표 대상 AI 위임 교육(클로드 코드) · 서지영 심플키 대표</p><p class="ft">결제하기를 누르면 바로 결제 화면으로 넘어가요</p></div>
+  <a class="tp-btn" href="" data-sheet="open" data-od-cta="pricebox">날짜 고르고 결제하기</a>
+</div></div></div>
 <div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>날짜를 보셨다면, 이제 대표님의 하루부터 볼까요?</p></div>
 
 </section>
@@ -193,7 +184,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-vs · 두 칸 대비: 왼쪽 회색(남·과거) / 오른쪽 흰+오렌지 테두리(우리·지금). 긴 설명을 그림 하나로 (리얼코치 P9, 핏크닉 F16·부동산 VS) -->
 <div class="tp t-vs tp-c"><span class="tp-type">t-vs 두 칸 대비</span><div class="tw">
   <span class="tp-tag">어떤 강의로 시작하실 건가요?</span>
-  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">AI 기술 말고,<br>위임 시스템 전문 컨설팅 회사</h2>
+  <h2 class="tp-main" data-slot="메인 1~2줄·줄당 13자">AI 기술 말고,<br>위임 시스템 전문 컨설팅 회사<br>이젠 더 이상 기술을 배우지 마세요.<br>AI 시대에도 변하지 않는 역량을 키우세요.</h2>
   <div class="two" data-slot="대비 2칸·각 2줄"><div class="l"><small>기술을 가르치는 AI 강의</small><p>- 새 기술이 나올 때마다 다시 배워야 합니다<br>- 배워도 내 일은 그대로입니다</p></div><div class="r"><small>심플키 위임 클래스</small><p>- 기술이 바뀌어도 변하지 않는 위임 역량을 세웁니다<br>- 회당 5명, 소수로 진행합니다<br>- 대표님 회사 일 하나를 그 자리에서 직접 넘겨 봅니다<br>- 끝난 뒤에도 2주 동안 질문방이 열려 있습니다</p></div></div>
   <p class="tp-sub after" data-slot="서브 1~2줄">2022년부터 주먹구구식으로 일하는 150개 회사를 프로세스와 매뉴얼로 돌아가는 체계적인 회사로 만들고 성장시켜 왔습니다</p>
 </div></div>
@@ -289,8 +280,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-case · 사례 틀(같은 틀 반복): [비포 괄호 라벨] → 흰 「기간」 줄 → 초대형 숫자(폭의 약 80%) → 캡처(핵심 한 줄만 선명한 네모, 나머지 흐림) → 면책. 사례마다 반복 (크리투스 169541 K3·K4) -->
 <div class="tp t-case tp-c"><span class="tp-type">t-case 사례</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 2줄">실제로 있었던 일</h2>
-  <div class="cs"><span class="br" data-slot="비포 라벨">[[이커머스 대표님 · 위임 시스템 컨설팅 사례]]</span><p class="when"></p><p class="big" data-slot="초대형 숫자">연 10억대 → 약 1년 반 만에 80억대</p><p class="qt">「심플키 잡고 들어간게 신의한수였던거같아요」</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[뷰티 · 5인 (P사)]]</span><p class="when">약 1.5개월 만에</p><p class="big" data-slot="초대형 숫자">월 매출 7억 → 21억</p><p class="nt">업무 효율 5배</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[마케팅 회사 · 굿필마케팅 이혜림 대표님]]</span><p class="when">컨설팅 뒤</p><p class="big" data-slot="초대형 숫자">신입 교육 3달 → 2주</p><p class="tp-fine">컨설팅 사례이며, 이번 클래스의 결과가 아닙니다</p></div><i class="tp-line"></i>
-  
+  <div class="cs"><span class="br" data-slot="비포 라벨">[[이커머스 대표님 · 위임 시스템 컨설팅 사례]]</span><p class="when">약 1년 반 만에</p><p class="big" data-slot="초대형 숫자">연 10억대 → 80억대</p><p class="qt">「심플키 잡고 들어간게 신의한수였던거같아요」</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[뷰티 · 5인 (P사)]]</span><p class="when">약 1.5개월 만에</p><p class="big" data-slot="초대형 숫자">월 매출 7억 → 21억</p><p class="nt">업무 효율 5배</p></div><i class="tp-line"></i><div class="cs"><span class="br" data-slot="비포 라벨">[[마케팅 회사 · 굿필마케팅 이혜림 대표님]]</span><p class="when">컨설팅 뒤</p><p class="big" data-slot="초대형 숫자">신입 교육 3달 → 2주</p></div><i class="tp-line"></i>
+  <p class="tp-fine tp-c" data-slot="면책 한 줄(구획 아래 한 번)">컨설팅 사례이며, 이번 클래스의 결과가 아닙니다</p>
   
 </div></div>
 
@@ -429,7 +420,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-faq2 · 자주 묻는 질문(펼친 채 한 질문씩): 점 진행 표시 → 큰 「Q.」 → 질문 2줄(불안 낱말 굵게, 가운데) → ANSWER 알약 → 흰 답 카드(왼쪽 정렬, 숫자 하나 이상) → 넉넉한 간격. 접지 않음 (크리투스 169541 FAQ 원리) -->
 <div class="tp t-faq2 tp-c"><span class="tp-type">t-faq2 질문</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">FAQ 자주 묻는 질문</h2>
-  <div class="qa"><span class="dots" data-n="1" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 저는 코딩을 하나도 몰라요...</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">몰라도 됩니다. 시킬 일을 말로 설명하면 지시서까지 AI가 써 줘요. 다만 버튼 한 번에 다 되길 바라시면 맞지 않아요. 이날도 대표님 손으로 직접 해 봅니다.</div></div><div class="qa"><span class="dots" data-n="2" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 직원 없이 혼자 일하는 1인 대표도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">직원이 있는 대표도, 1인 대표도 함께하는 클래스예요.</div></div><div class="qa"><span class="dots" data-n="3" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 끝난 뒤에 막히면 어떡하죠?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">기수마다 오픈채팅방을 하나 열고, 워크숍 날부터 2주 동안 열어 둡니다. 평일 하루 한 번 몰아서 답하고, 배운 내용에 대한 질문만 받아요.</div></div><div class="qa"><span class="dots" data-n="4" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 전화 상담도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">통화 대신 카카오톡 채널로 상담해요.</div></div><div class="qa"><span class="dots" data-n="5" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 날짜 변경 취소는요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">날짜 변경은 받지 않아요. 취소는 바로 아래 환불 안내를 따라 주세요.</div></div><div class="qa"><span class="dots" data-n="6" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 준비물이 걱정돼요</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">신청 전에 아래 두 가지를 확인해 주세요</div></div>
+  <div class="qa"><span class="dots" data-n="1" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 저는 코딩을 하나도 몰라요...</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">몰라도 됩니다. 시킬 일을 말로 설명하면 지시서까지 AI가 써 줘요. 다만 버튼 한 번에 다 되길 바라시면 맞지 않아요. 이날도 대표님 손으로 직접 해 봅니다.</div></div><div class="qa"><span class="dots" data-n="2" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 직원 없이 혼자 일하는 1인 대표도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">직원이 있는 대표도, 1인 대표도 함께하는 클래스예요.</div></div><div class="qa"><span class="dots" data-n="3" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 끝난 뒤에 막히면 어떡하죠?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">기수마다 오픈채팅방을 하나 열고, 워크숍 날부터 2주 동안 열어 둡니다. 평일 하루 한 번 몰아서 답하고, 배운 내용에 대한 질문만 받아요.</div></div><div class="qa"><span class="dots" data-n="4" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 전화 상담도 되나요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">통화 대신 카카오톡 채널로 상담해요.</div></div><div class="qa"><span class="dots" data-n="5" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 날짜 변경 취소는요?</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">날짜 변경은 받지 않아요. 취소는 바로 아래 환불 안내를 따라 주세요.</div></div><div class="qa"><span class="dots" data-n="6" data-t="6"></span><p class="qq">Q.</p><p class="qt" data-slot="질문 2줄·불안 낱말 굵게">Q. 준비물이 걱정돼요</p><span class="ans">ANSWER</span><div class="ac" data-slot="답 3~8줄·숫자 1개 이상">신청 전에 아래 두 가지를 확인해 주세요<br>(1) 노트북(램 16GB 이상), 앱·git 설치, 저장공간 20GB, 크롬 로그인·메일<br>(2) 클로드 맥스 요금제(월 100달러 권장)는 대표님 본인 계정에서 결제합니다<br>윈도우 노트북도 됩니다. 사전 과제에서 Git for Windows를 깔고 버전이 뜨는지까지 확인해 오시면 돼요.</div></div>
 </div></div>
 <div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>그래도 돌려받을 수 있는지가 마지막 걱정이죠.</p></div>
 
@@ -440,7 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-info · 안내: 소제목 + 줄 목록 카드 2~4장 (본이 없는 구획: 리얼코치 P3 「구획 하나 = 한 가지 말」만 적용) -->
 <div class="tp t-info tp-c"><span class="tp-type">t-info 안내</span><div class="tw">
   <h2 class="tp-main" data-slot="메인 1줄">환불 안내</h2>
-  <div class="bl"><div><h3 data-slot="소제목 1줄">| 기간 | 환불 비율 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 수업 7일 전까지 | 100% 환불 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 수업 3일 전까지 | 50% 환불 |</h3><ul></ul></div><div><h3 data-slot="소제목 1줄">| 그 뒤 | 환불 불가 |</h3><ul></ul></div></div>
+  <div class="bl"><div><h3 data-slot="소제목 1줄"></h3><ul><li>| 기간 | 환불 비율 |</li><li>| 수업 7일 전까지 | 100% 환불 |</li><li>| 수업 3일 전까지 | 50% 환불 |</li><li>| 그 뒤 | 환불 불가 |</li></ul></div></div>
 </div></div>
 <div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>결제 전에 마음에 걸리는 게 남았다면 바로 아래로.</p></div>
 

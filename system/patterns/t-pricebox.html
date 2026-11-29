@@ -5,8 +5,9 @@
   {{#tag}}<span class="tp-pill pill-s">{{tag}}</span>{{/tag}}
   <p class="nm" data-slot="상품 이름">{{product}}</p>
   <div class="pr" data-slot="정가 · 기수 · 값">{{#was}}<span class="was">{{was}}</span>{{/was}}{{#gen}}<span class="gen">{{gen}}</span>{{/gen}}<b class="now">{{now}}</b></div>
+  {{#when}}<p class="wh" data-slot="시간·장소 한 줄">{{when}}</p>{{/when}}
   <ul class="rs" data-slot="회차별 남은 자리(config)">{{#rounds}}<li data-sid="{{sid}}"><b>{{date}}</b><span class="lf">{{left}}</span><small class="dl">{{dl}}</small></li>{{/rounds}}</ul>
-  {{#facts}}<p class="ft">{{{facts}}}</p>{{/facts}}
+  <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)">{{#facts}}<p class="ft">{{{.}}}</p>{{/facts}}</div>
   {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="pricebox">{{cta}}</a>{{/cta}}
 </div></div></div>
 {{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

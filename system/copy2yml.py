@@ -247,6 +247,15 @@ def main():
         if s["pattern"] == "t-flip" and len(f.get("guess", [])) == 1 and not (f.get("ans") or f.get("word")):
             f["ans"] = f.pop("guess")[0]       # 오답 후보가 하나뿐이고 답 칸이 비면 그건 답
             print(f"  ↺ t-flip guess 한 개 → ans 로 옮김: {f['ans']}")
+        if s["pattern"] == "t-pricebox":       # 안내 줄은 글자 목록으로 펴기
+            fx = f.get("facts")
+            if isinstance(fx, str):
+                f["facts"] = [fx]
+            elif isinstance(fx, list):
+                f["facts"] = [x.get("facts", "") if isinstance(x, dict) else x for x in fx]
+        if s["pattern"] == "t-pricebox" and f.get("rounds") and head.get("sessions"):
+            for r, sid in zip(f["rounds"], head["sessions"]):
+                r.setdefault("sid", str(sid))
         if s["pattern"] == "t-urgency" and f.get("rounds") and head.get("sessions"):
             cap = int(head.get("capacity", 5))
             for r, sid in zip(f["rounds"], head["sessions"]):
