@@ -62,6 +62,20 @@ PIC_FIELD = {"t-hero": "person", "t-profile": "photo", "t-band": "photo", "t-cas
 PIC_TAGS = {"그림", "사진", "이미지", "캡처"}   # 경로면 틀의 사진 칸(없으면 t-ph 사진), 설명 글이면 t-ph 자리 상자
 
 
+JOIN_KEYS = {"body", "a", "desc", "quote"}   # 목록 칸 안에서 여러 줄로 쓰는 글
+PENDING = {}
+MONTH_RE = re.compile(r"월\s*([\d,]+)\s*원(\s*\(?\d+개월 할부\)?)?")
+
+
+def month_rule(text):
+    """지영님 11/30 00:11: 나눠 보이는 값은 10만 원 미만만. 월 금액이 10만 원 이상이면 「12개월 할부 가능」으로"""
+    m = MONTH_RE.search(text)
+    if not m or int(m.group(1).replace(",", "")) < 100000:
+        return text, False
+    rest = MONTH_RE.sub("", text).strip(" ·()")
+    return ("12개월 할부 가능" + (" · " + rest if rest else "")), True
+
+
 class Fail(Exception):
     pass
 
@@ -88,14 +102,16 @@ def put(fields, key, val):
                 arr.append({})
             arr[-1].setdefault(sub[:-1], []).append(val)
             return
-        first = next(iter(arr[-1])) if arr and arr[-1] else None
-        if not arr or sub == first:            # 칸의 첫 키가 다시 나오면 새 칸
-            arr.append({})
-            arr[-1][sub] = val
-        elif sub in arr[-1]:                   # 같은 칸 안 다른 키가 또 나오면 줄바꿈으로 이음(FAQ 답 여러 줄)
+        last = fields.get("_last_" + lst)
+        if arr and sub in arr[-1] and sub in JOIN_KEYS and last == sub:   # 여러 줄 글은 이어 붙임
             arr[-1][sub] = str(arr[-1][sub]) + "<br>" + str(val)
+        elif not arr or sub in arr[-1]:        # 이미 있는 키가 다시 나오면 새 칸
+            arr.append({}); arr[-1][sub] = val
         else:
             arr[-1][sub] = val
+        fields["_last_" + lst] = sub
+        if lst in PENDING and PENDING[lst] and len(arr[-1]) == 1:
+            arr[-1].update(PENDING.pop(lst))
         return
     if key in fields:
         prev = fields[key]
@@ -148,6 +164,9 @@ def convert(md_text):
             notes.append(f"L{i} {MARK_RE.search(text).group(1)}")
             text = MARK_RE.sub("", text).strip()
         tag = tag.strip()
+        text, hid = month_rule(text)
+        if hid:
+            gaps.append(f"L{i} 월 금액 10만 원 이상이라 「12개월 할부 가능」으로 바꿈(지영님 00:11)")
         if cur.get("_role") == "07" and tag == "비포" and cur["pattern"] != "t-case":
             cur["pattern"] = "t-case"; cur["fields"].pop("quote", None)
         if "·" in tag:
@@ -165,7 +184,12 @@ def convert(md_text):
             key = BY_TPL.get(cur["pattern"], {}).get(tag) or COMMON.get(tag)
             if not key:
                 gaps.append(f"L{i} [{tag}] {text[:30]} → {cur['pattern']} 에 맞는 칸 없음"); continue
+        if cur["pattern"] == "t-offer" and key == "mid":
+            PENDING["items"] = {"mid": text}; continue
         put(cur["fields"], key, coerce(text))
+    for sec in sections:
+        for k in [k for k in sec.get("fields", {}) if k.startswith("_last_")]:
+            sec["fields"].pop(k)
     return sections, notes
 
 
@@ -186,6 +210,10 @@ def main():
     body = []
     for s in secs:
         s.pop("_from", None); s.pop("_role", None)
+        f = s["fields"]
+        if s["pattern"] == "t-flip" and len(f.get("guess", [])) == 1 and not (f.get("ans") or f.get("word")):
+            f["ans"] = f.pop("guess")[0]       # 오답 후보가 하나뿐이고 답 칸이 비면 그건 답
+            print(f"  ↺ t-flip guess 한 개 → ans 로 옮김: {f['ans']}")
         if s["pattern"] == "t-faq2":           # 점 진행 번호 자동
             its = s["fields"].get("items", [])
             for n, it in enumerate(its, 1):

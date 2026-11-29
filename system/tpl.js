@@ -26,6 +26,7 @@
 
   function tpTrack(kind,name,params){ params=params||{}; try{ if(typeof fbq==='function')fbq(kind,name,params); }catch(e){} try{ (window.dataLayer=window.dataLayer||[]).push(Object.assign({event:'oneday_'+name},params)); }catch(e){} try{ (window.__odEvents=window.__odEvents||[]).push({kind:kind,name:name,params:params,at:Date.now()}); }catch(e){} }
   function tpWithParams(url){ var p={}; try{ p=JSON.parse(sessionStorage.getItem('od_utm')||'{}'); }catch(e){} var q=new URLSearchParams(location.search); ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){ var v=q.get(k); if(v)p[k]=v; }); try{ var u=new URL(url,location.href); Object.keys(p).forEach(function(k){ if(!u.searchParams.has(k))u.searchParams.set(k,p[k]); }); return u.toString(); }catch(e){ return url; } }
+  function moShow(c){ return c.installment_months && (c.price_now/c.installment_months) < 100000; } /* 지영님 11/30 00:11: 나눠 보이는 값은 10만 원 미만만 */
   function won(n){ return Number(n).toLocaleString('ko-KR')+'원'; }
   function bindConfig(){ var sh=document.querySelector('.tp-sheet[data-config]'); if(!sh)return;
     fetch(sh.getAttribute('data-config'),{cache:'no-store'}).then(function(r){return r.json();}).then(function(c){
@@ -35,13 +36,13 @@
         h+='<label class="opt'+(shut?' off':'')+'"><input type="radio" name="tp-round" value="'+s.label+'" data-id="'+s.id+'" data-left="'+left+'" data-pay="'+(s.pay_url||'')+'"'+(shut?' disabled':'')+'><span class="d">'+s.label+'<small>'+(s.time||'')+(s.deadline_label?' · 결제 마감 '+s.deadline_label:'')+'</small></span><span class="r">'+(shut?'마감':'남은 자리 '+left+' / '+cap)+'</span></label>'; });
       if(opts&&h)opts.innerHTML=h;
       if(c.price_now){ sh.querySelectorAll('.sum b, .ord dd:nth-of-type(3)').forEach(function(e){ e.textContent=won(c.price_now); });
-        if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=c.installment_months+'개월 할부 시 월 '+m; });
-          if(sh.getAttribute('data-price-view')==='monthly'){ var sm=sh.querySelector('.sum'); if(sm)sm.innerHTML='<span>'+c.installment_months+'개월 할부 시</span><b>월 '+m+'</b>'; var mo=sh.querySelector('.mo'); if(mo)mo.textContent='총 '+won(c.price_now)+(sh.getAttribute('data-mo-note')?' · '+sh.getAttribute('data-mo-note'):''); } } }
+        if(c.installment_months){ var m=won(Math.round(c.price_now/c.installment_months/10)*10); sh.querySelectorAll('.mo, .ord dd:nth-of-type(4)').forEach(function(e){ e.textContent=moShow(c)?c.installment_months+'개월 할부 시 월 '+m:c.installment_months+'개월 할부 가능'; });
+          if(sh.getAttribute('data-price-view')==='monthly' && moShow(c)){ var sm=sh.querySelector('.sum'); if(sm)sm.innerHTML='<span>'+c.installment_months+'개월 할부 시</span><b>월 '+m+'</b>'; var mo=sh.querySelector('.mo'); if(mo)mo.textContent='총 '+won(c.price_now)+(sh.getAttribute('data-mo-note')?' · '+sh.getAttribute('data-mo-note'):''); } } }
       if(c.product){ var pd=sh.querySelector('.ord dd'); if(pd)pd.textContent=c.product; }
       window.__tpCfg=c; document.body.classList.toggle('no-was', c.show_was===false);
       if(c.mode==='direct'){ /* 회차 없는 상시 상품: 결제 버튼이 상품 결제 주소로 바로 */
         var cn=c.content_name||'product', inf=document.querySelector('.tp-sticky .info');
-        if(inf&&c.price_now) inf.innerHTML=(c.installment_months?'<small>'+c.installment_months+'개월 할부</small><strong>월 '+won(Math.round(c.price_now/c.installment_months))+'</strong>':'<strong>'+won(c.price_now)+'</strong>');
+        if(inf&&c.price_now) inf.innerHTML=(moShow(c)?'<small>'+c.installment_months+'개월 할부</small><strong>월 '+won(Math.round(c.price_now/c.installment_months))+'</strong>':c.installment_months?'<small>'+won(c.price_now)+'</small><strong>'+c.installment_months+'개월 할부 가능</strong>':'<strong>'+won(c.price_now)+'</strong>');
         if(cn!=='group-oneday') tpTrack('track','ViewContent',{content_name:cn,content_ids:[cn],value:c.price_now,currency:'KRW'});
         document.addEventListener('click',function(e){ var t=e.target.closest('[data-sheet="open"], .nav-cta'); if(!t||!c.pay_url)return; e.preventDefault(); e.stopImmediatePropagation();
           tpTrack('track','InitiateCheckout',{content_name:cn,content_ids:[cn],value:c.price_now,currency:'KRW',source:(t.getAttribute('data-od-cta')||'direct')}); var to=tpWithParams(c.pay_url); setTimeout(function(){ location.href=to; },250); },true);
