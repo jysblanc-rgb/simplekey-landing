@@ -3,7 +3,9 @@
 <div class="tp t-urgency{{#edge}} edge-{{edge}}{{/edge}} tp-c{{#hl}} hl-{{hl}}{{/hl}}"><span class="tp-type">t-urgency 마감·남은 자리</span><div class="tw">
   {{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
   <h2 class="tp-main" data-slot="메인 2줄·줄당 12자">{{{main}}}</h2>
-  <div class="seats" data-slot="회차별 남은 자리">{{#rounds}}<div class="rd"><b>{{date}}</b><span class="dots">{{#taken}}<i class="x"></i>{{/taken}}{{#left}}<i></i>{{/left}}</span><em>남은 자리 <strong>{{left_n}}</strong> / {{cap}}</em></div>{{/rounds}}</div>
+  {{#sub}}<p class="tp-sub" data-slot="서브 1~2줄">{{{sub}}}</p>{{/sub}}
+  <div class="seats" data-slot="회차별 남은 자리">{{#rounds}}<div class="rd"{{#sid}} data-sid="{{sid}}"{{/sid}}><b>{{date}}</b><span class="dots">{{#taken}}<i class="x"></i>{{/taken}}{{#left}}<i></i>{{/left}}</span><em>남은 자리 <strong>{{left_n}}</strong> / {{cap}}</em></div>{{/rounds}}</div>
+  {{#when}}<p class="when">{{when}}</p>{{/when}}{{#notes}}<p class="tp-fine nt">{{{.}}}</p>{{/notes}}
   {{#deadline}}<div class="cd" data-deadline="{{deadline}}" data-slot="카운트다운"><span>{{deadline_label}}</span><b><i data-u="d">0</i>일 <i data-u="h">00</i>:<i data-u="m">00</i>:<i data-u="s">00</i></b></div>{{/deadline}}
   {{#recent}}<p class="recent" data-slot="최근 신청 1줄(진짜 데이터일 때만)">{{recent}}</p>{{/recent}}
   {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="urgency">{{cta}}</a>{{/cta}}

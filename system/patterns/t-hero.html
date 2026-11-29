@@ -3,8 +3,10 @@
 <div class="tp t-hero{{#edge}} edge-{{edge}}{{/edge}}{{#hl}} hl-{{hl}}{{/hl}}">{{#person}}<img class="person" src="{{person}}" alt="" data-slot="사진(누끼·얼굴 폭 18% 안)">{{/person}}{{#photo}}<span class="bgimg" style="background-image:url('{{photo}}')"></span>{{/photo}}<span class="tp-type">t-hero 첫 화면</span>
   <div class="tw">
     {{#tag}}<span class="tp-pill" data-slot="꼬리표 1줄·15자 안">{{tag}}</span>{{/tag}}
+    {{#lead}}<p class="lead" data-slot="서브 1~2줄(메인 위)">{{{lead}}}</p>{{/lead}}
     <h1 class="tp-main" data-slot="메인 2줄·줄당 12자·30px">{{{main}}}</h1>
     {{#sub}}<p class="tp-sub" data-slot="서브 1줄·25자 안·17px">{{sub}}</p>{{/sub}}
+    {{#product}}<p class="prod" data-slot="상품 이름">{{product}}</p>{{/product}}{{#meta}}<p class="meta">{{{.}}}</p>{{/meta}}
     {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="hero">{{cta}}</a>{{/cta}}
   </div>
 </div>

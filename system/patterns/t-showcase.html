@@ -4,7 +4,7 @@
   {{#main}}<h2 class="tp-main tp-c" data-slot="메인 2줄·줄당 12자">{{{main}}}</h2>{{/main}}
   {{#sub}}<p class="tp-sub tp-c" data-slot="서브 1~2줄">{{{sub}}}</p>{{/sub}}
   {{#items}}<div class="sc">
-    <div class="sc-head tp-c">{{#emoji}}<img class="tp-emoji" src="/assets/tpl-emoji/{{emoji}}.png" alt="">{{/emoji}}{{#label}}<span class="sc-lab">{{label}}</span>{{/label}}<h3 data-slot="블록 제목 1줄·12자">{{title}}</h3></div>
+    <div class="sc-head tp-c">{{#emoji}}<img class="tp-emoji" src="/assets/tpl-emoji/{{emoji}}.png" alt="">{{/emoji}}{{#label}}<span class="sc-lab">{{label}}</span>{{/label}}{{#title}}<h3 data-slot="블록 제목 1줄·12자">{{title}}</h3>{{/title}}</div>
     <div class="sc-stage" data-slot="결과물(큰 화면 + 작은 화면 겹침)">
       <div class="big">{{#big_video}}<video muted loop playsinline autoplay preload="metadata" poster="{{big}}"><source src="{{big_video}}" type="video/mp4"></video>{{/big_video}}<img src="{{big}}" alt="" loading="lazy"></div>
       {{#small}}<div class="small"><img src="{{small}}" alt="" loading="lazy">{{#who}}<span class="who">{{who}}</span>{{/who}}</div>{{/small}}

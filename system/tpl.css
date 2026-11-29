@@ -699,3 +699,43 @@ section[data-pattern^="t-"]:not([data-pattern=t-hero]):not([data-pattern=t-facts
 /* v15 참석 날짜 안내: 주문 확인 창에서 고른 회차를 강조 (래피드 단일 판매 · 날짜는 구매자 질문에서 받음) */
 .tp-sheet .dn{margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:var(--tp-tint);border:1px solid var(--tp-orange);font-size:15px;line-height:1.5;color:var(--tp-ink);font-weight:600}
 .tp-sheet .dn b{color:var(--tp-orange);font-weight:800}
+
+/* v16 실제 카피용 칸 (2026-11-30): 없으면 숨김, 첫 화면 작은 줄, 마감 안내 줄, 오퍼 중간 제목, 마지막 카톡 버튼, 사례 고객 말, 서사 큰 줄 */
+.t-flip .xs:empty,.t-price .cmp:empty,.t-price .chips:empty{display:none}
+.t-hero .lead{font-size:15px;line-height:1.5;color:var(--text-on-dark-sub);margin:10px 0 6px}
+.t-hero .prod{margin:14px 0 2px;font-size:16px;font-weight:800;color:var(--tp-white)}
+.t-hero .meta{margin:2px 0 0;font-size:13px;line-height:1.5;color:var(--text-on-dark-sub)}
+.t-urgency .when{margin:10px 0 4px;font-size:16px;font-weight:700}
+.t-urgency .nt{margin:4px 0 0}
+.t-offer .lead{margin:0 0 4px}
+.t-offer .mid{margin:22px 0 10px;font-size:20px;font-weight:800;color:var(--tp-orange);text-align:center}
+.t-final .body{margin:14px 0 6px;font-size:16px;line-height:1.6}
+.t-final .body strong{display:block;font-size:20px;margin:6px 0}
+.t-final .tp-btn.kakao{background:var(--tp-kakao);color:var(--tp-ink)}
+.t-case .nt{margin:6px 0 0;font-size:16px;font-weight:700}
+.t-case .qt{margin:10px 0 0;font-size:15px;line-height:1.55;opacity:.85}
+.t-story .body strong{display:block;font-size:20px;line-height:1.45;color:var(--text-strong);margin:8px 0}
+/* t-pricebox 일정·가격 상자 */
+.t-pricebox .pb{border:1px solid var(--tp-line2);border-radius:var(--t-r);padding:22px 18px;background:var(--tp-white);text-align:center}
+.t-pricebox .nm{margin:8px 0 10px;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.4}
+.t-pricebox .pr{display:flex;align-items:baseline;justify-content:center;gap:8px;flex-wrap:wrap}
+.t-pricebox .was{font-size:14px;color:var(--tp-body)}
+.t-pricebox .gen{font-size:13px;font-weight:800;color:var(--tp-white);background:var(--tp-orange);border-radius:999px;padding:3px 9px}
+.t-pricebox .now{font-size:34px;font-weight:900;color:var(--tp-ink);letter-spacing:-.02em}
+.t-pricebox .rs{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.t-pricebox .rs li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;text-align:left;background:var(--tp-soft);border-radius:12px;padding:11px 14px}
+.t-pricebox .rs b{font-size:15px;color:var(--tp-ink)}
+.t-pricebox .rs .lf{font-size:15px;font-weight:800;color:var(--tp-orange)}
+.t-pricebox .rs .dl{grid-column:1/-1;font-size:12.5px;color:var(--tp-body)}
+.t-pricebox .rs li.off .lf{color:var(--tp-body)}
+.t-pricebox .ft{margin:14px 0 4px;font-size:14px;color:var(--tp-body)}
+.t-pricebox .tp-btn{margin-top:12px;width:100%}
+/* 결제 창이 있는 페이지는 기존 하단 띠를 숨기고 결제 창 하단 바 하나만 */
+body:has(.tp-sticky) #odSticky{display:none!important}
+
+/* v16 실제 페이지 손질 */
+.t-hero{overflow:hidden}
+.t-reviews .rv img.full{filter:none;width:100%;max-width:100%;height:auto;border-radius:10px}
+#vs2 .two p{text-align:left;font-size:14.5px;line-height:1.6}
+.t-flip .ans{font-size:34px}
+.t-profile{overflow:hidden}

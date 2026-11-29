@@ -1,0 +1,10 @@
+<!-- meta: bg=white pad=md id=pricebox -->
+<!-- 구획 템플릿 t-pricebox · 첫 화면 바로 아래 일정·가격 상자 (크리투스 08-CR-7 가격 박스 구조, 핏크닉 F15 날짜 카드). 상품 이름 → 정가 → 1기 값(가장 큼) → 회차별 남은 자리(config 진짜 값으로 바뀜) → 결제 마감 → 조건 한 줄 → 버튼 1. 정가는 취소선 없이 글로만(실판매 실적 없을 때) -->
+<div class="tp t-pricebox"><span class="tp-type">t-pricebox 일정·가격 상자</span><div class="tw"><div class="pb">
+  {{#tag}}<span class="tp-pill pill-s">{{tag}}</span>{{/tag}}
+  <p class="nm" data-slot="상품 이름">{{product}}</p>
+  <div class="pr" data-slot="정가 · 기수 · 값">{{#was}}<span class="was">{{was}}</span>{{/was}}{{#gen}}<span class="gen">{{gen}}</span>{{/gen}}<b class="now">{{now}}</b></div>
+  <ul class="rs" data-slot="회차별 남은 자리(config)">{{#rounds}}<li data-sid="{{sid}}"><b>{{date}}</b><span class="lf">{{left}}</span><small class="dl">{{dl}}</small></li>{{/rounds}}</ul>
+  {{#facts}}<p class="ft">{{{facts}}}</p>{{/facts}}
+  {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="pricebox">{{cta}}</a>{{/cta}}
+</div></div></div>

@@ -1,0 +1,356 @@
+# ============================================================
+# 그룹 원데이 「대표를 위한 AI 위임 클래스 (ft. 클로드코드)」 상세페이지 · 비공개 확인용 (noindex, 메뉴·사이트맵 연결 없음)
+# 카피 = 볼트 「02. Wiki/사업/카피라이팅/03 상세페이지/그룹 원데이 상세페이지 카피 v13 모듈판 (2026-11-29 밤).md」 글자 그대로 (카피 세션 검수 통과 11/30 00:53)
+# 디자인 = 구획 템플릿 t-* (세스 디자인 세션). 신청 카드·결제·카톡·추적 = /p/oneday 와 같은 od-apply + oneday.js + config.json
+# 줄 머리 숫자 [Lnn] = 카피 파일 줄 번호. 「(확인 전)」「(계산 값)」 표시는 화면에서 뗐고 그 줄은 아래 주석 「확인 전」에 모아 둠(지영님 답 오면 그 줄만 바꿈)
+# 확인 전 줄: L28 장소·일정 줄 / L43 메인 「내 일을 넘겨받는 AI 직원…」 / L40·L42·L43·L44·L45 문제 공감 / L82 「위임 시스템 전문 컨설팅 회사」
+#   / L104 「2022년 가을」 / L114 / L116 / L132 / L148 / L149 / L170 / L180~L186 하루 커리큘럼 / L193·L195·L196 오퍼 / L208·L210·L212 / L218 / L224
+#   / L231·L233·L235·L237·L239·L241~L245 FAQ / L270 장소 안내 / L30 정가 120만원 / L33 남은 자리(화면은 config.json 진짜 값)
+# 계산 값 줄: L221 월 82,500원 · L222 990,000원 ÷ 12개월 (화면은 config.json 값으로 계산)
+# ============================================================
+page:
+  slug: oneday-v13
+  base: base-product.html
+  nav_cta: 날짜 고르고 결제하기
+  title: 대표를 위한 AI 위임 클래스 (ft. 클로드코드) · 심플키
+  description: 내 일을 넘겨받는 AI 직원을 내 손으로 세우는 하루. 12월 12일(토) · 12월 19일(토) 오전 10시~오후 5시
+  extra_css:
+    - /system/tpl.css
+  noindex: true
+
+sections:
+  # [1 히어로] L20~L29
+  - pattern: t-hero
+    fields:
+      person: /assets/founder-cutout.png
+      tag: 심플키 | 시스템 빌더
+      lead: 직원이 있는 대표도, 1인 대표도<br>중요한 일에 집중하고 싶은 대표님을 위해
+      main: <span class="ln thin">지금 하고 있는 그 일,</span><span class="ln">대표님만 할 수 있는 일인가요?</span>
+      sub: 내 일을 넘겨받는 AI 직원을 내 손으로 세우는 하루
+      product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+      meta:
+      - 대표 대상 AI 위임 교육(클로드 코드) · 서지영 심플키 대표
+      - 12/12(토) · 12/19(토) 오전 10시~오후 5시 · 서울 잠실역 인근 · 오프라인
+      cta: 날짜 고르고 결제하기
+      href: "#apply"
+
+  # [2 일정·가격 박스] L28~L36 (남은 자리는 config.json 진짜 값으로 바뀜)
+  - pattern: t-pricebox
+    bg: warm
+    fields:
+      product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+      was: 정가 120만원
+      gen: 1기
+      now: 99만원
+      rounds:
+      - {sid: "1212", date: 12/12 회차, left: 남은 자리 5/5, dl: "결제 마감: 12/12 회차는 12/10 밤"}
+      - {sid: "1219", date: 12/19 회차, left: 남은 자리 5/5, dl: "결제 마감: 12/19 회차는 12/17 밤"}
+      facts: 6시간 수업 · 점심 제공
+      cta: 날짜 고르고 결제하기
+      href: "#apply"
+
+  - pattern: t-tabs
+    fields:
+      items:
+      - {name: 소개, to: ask}
+      - {name: 커리큘럼, to: steps}
+      - {name: 후기, to: reviews}
+      - {name: 자주 묻는 질문, to: faq}
+
+  # [3 문제 공감] L40~L45
+  - pattern: t-bubbles
+    bg: white
+    fields:
+      emoji: thinking
+      items:
+      - 클로드, GPT도 쓰시는 것 같은데
+      - 내 일은 아직도 그대로 내 손에 있나요?
+      closing: 그래서 일이 줄어드셨나요?
+  - pattern: t-band
+    fields:
+      line1: 질문에만 답하고, 시켜야 움직이는 AI. 그건 직원이 아니라
+      line2: 아르바이트입니다
+
+  # [4 서지영의 생각] L49~L61 (지영님 확정 글, 글자 그대로)
+  - pattern: t-letter
+    bg: white
+    fields:
+      title: 서지영의 생각
+      paras:
+      - 대표님이 사업을 시작한 이유가 있을 겁니다.<br>돈일 수도 있고, 자유일 수도 있습니다. 회사를 키우는 것일 수도, 지키는 것일 수도 있습니다.
+      - 그런데 그 꿈 앞에서 대표님 자신이 병목이 되어 있습니다.<br>꼭 내가 하지 않아도 되는 일에 발이 묶여, 사업이 멈춰 있습니다.
+      - 사람을 뽑으면 인건비가 부담입니다. 매번 설명해야 하고, 나가면 인수인계에 또 시간이 듭니다.
+      - 외주를 주면 돈은 많이 나가는데, 정해진 것만 합니다. 내 사업을 진심으로 이해하지 않으니 원하는 결과물을 얻기 어렵습니다.
+      - AI에게 맡겨 보면 그럴듯한 것만 만들어 놓고, 정작 내 일은 줄지 않습니다.
+      - <em>누구에게 맡겨도 같았던 이유는 하나입니다. 일을 넘길 시스템이 없었기 때문입니다.</em>
+      - 이제는 AI가 직원 역할을 하는 시대입니다.<br>그래서 대표는 AI를 쓰는 사람이 아니라 키우는 사람이 되어야 합니다.<br>직원을 교육하던 것처럼 AI를 가르치고, 내 일을 시스템으로 만들어 넘기는 법을 익혀야 합니다.
+      - 기술은 바뀝니다. 사람이든 AI든, 변하지 않는 본질은 이것입니다.
+      - <b>우리는 시스템으로 대표님의 시간을 확보해, 대표님이 원래 원하시던 목표, 대표님의 꿈을 이루도록 돕겠습니다.</b>
+
+  # [5 솔루션] L65~L77
+  - pattern: t-flip
+    bg: warm
+    fields:
+      main: 일이 안 넘어가는 이유, 답은 하나예요
+      ans: 위임 역량
+      sub: AI 직원이 생기고,<br><b>내 일을 직접 넘길 수 있습니다</b>
+  - pattern: t-vs
+    bg: white
+    fields:
+      main: 대표님의 질문이 다릅니다.
+      l_label: 일반 대표님들은
+      l_text: "\"이 일을 누구에게 맡길까\"<br>고민합니다."
+      r_label: 하지만 일을 넘기는 대표님들은
+      r_text: "\"이 일을 어떻게 시스템으로 만들 수 있지?\""
+      after: 이 모든 과정,<br><b>[심플키] 위임 4단계 로드맵으로 완성됩니다</b>
+
+  # [6 다른 AI 강의와 다른 점] L81~L95
+  - pattern: t-flip
+    id: diff
+    bg: warm
+    fields:
+      main: AI 기술 말고,<br><em>위임 시스템 전문 컨설팅 회사</em>
+      hl: under
+      sub: 2022년부터 주먹구구식으로 일하는 150개 회사를 프로세스와 매뉴얼로 돌아가는 체계적인 회사로 만들고 성장시켜 왔습니다
+  - pattern: t-band
+    id: band2
+    fields:
+      line1: 이젠 더 이상 기술을 배우지 마세요.
+      line2: AI 시대에도 변하지 않는 역량을 키우세요.
+  - pattern: t-vs
+    id: vs2
+    bg: white
+    fields:
+      main: 어떤 강의로 시작하실 건가요?
+      l_label: 기술을 가르치는 AI 강의
+      l_text: "- 새 기술이 나올 때마다 다시 배워야 합니다<br>- 배워도 내 일은 그대로입니다"
+      r_label: 심플키 위임 클래스
+      r_text: "- 기술이 바뀌어도 변하지 않는 위임 역량을 세웁니다<br>- 회당 5명, 소수로 진행합니다<br>- 대표님 회사 일 하나를 그 자리에서 직접 넘겨 봅니다<br>- 끝난 뒤에도 2주 동안 질문방이 열려 있습니다"
+
+  # [7 신뢰·대표 서사] L99~L134
+  - pattern: t-profile
+    bg: dark
+    fields:
+      tag: 이 클래스를 만든 사람을 소개합니다.
+      photo: /assets/founder-cutout.png
+      main: 서지영<br>심플키 대표
+      lines: [컨설팅 5년차 (2022년 시작)]
+  - pattern: t-story
+    bg: warm
+    fields:
+      main: 저라고 처음부터<br><b>일을 잘 넘기는 대표였을까요?</b>
+      chapters:
+      - {yr: 2022년 가을, body: "<strong>아뇨!</strong>전 혼자 시간 관리 컨설팅을 시작한 1인 대표였습니다<br>- 인스타 글이 퍼져 두 달 만에 대기자 수십 명<br>- 주 7일 일하는 상태<br>- 내가 아프면 전부 멈췄습니다"}
+      - {body: "<strong>그렇다고 바로 편해졌을까요?</strong>내가 직접 다 하는 것으로 버텼지만,<br>대기자는 수십 명인데, 내가 받을 수 있는 데는 한계가 있었어요.<strong>내 시간이 끝나는 곳에서 매출도 끝났다.</strong>이유는<br><b>돈과 시간을 1:1로 맞바꾸는 구조.</b><br>「내가 직접 해야 돌아간다」고 믿고 있었으니까요"}
+      - {yr: 2023년 2월, body: "사업가 모임에서<br>매장에 안 나가도 매장이 굴러가는 프랜차이즈 대표님을 봤어요. 일하는 방식을 전부 시스템으로 만들어 놓았기 때문이었어요", pull: "나만 할 수 있는 코어적인 부분만 남기고, 다른 부분은 모두 매뉴얼화해서 위임해야 한다"}
+      - {body: "그러던 중 직원을 뽑아<br>일을 넘기기 시작했고...<br>직원이 회의실에서 첫 워크숍을 하던 날, 저는 옆 라운지에서 그 소리를 들었고<strong>「내가 없어도 이렇게 하네? 직원이 해 주네?」 심장이 뛰었어요.</strong>그날 일을 대하는 눈이 바뀌었어요.<strong>'꼭 내가 아니어도 다른 사람이 이 일을 할 수 있다'</strong>"}
+      - {yr: 지금, body: "<strong>그 결과!</strong>현재는<br>내가 워크숍에 들어가 있어도, 여행을 가 있어도<strong>나머지 일은 멈추지 않습니다</strong><strong>한때 연구개발·미팅의 약 80%와 마케팅까지 직원에게 넘겼습니다</strong><strong>지금은 미팅 1건 준비 1시간과 정리 30분이 사라졌고, 미팅 10분 전에 AI가 브리핑을 먼저 보내 줍니다</strong>"}
+      - {body: "일을 다 하는 사람에서<strong>시스템을 만드는 사람으로</strong><small>이번 클래스의 결과는 아닙니다</small><br><br>저는 이 길을 먼저 돌아왔지만,<br><b>대표님은 그렇게 고생할 필요 없습니다</b>"}
+
+  # [8 증거·사회적 증거] L138~L157
+  - pattern: t-case
+    bg: dark
+    fields:
+      items:
+      - {before: 이커머스 대표님 · 위임 시스템 컨설팅 사례, when: 약 1년 반 만에, big: "연 10억대 → 80억대", quote: "「심플키 잡고 들어간게 신의한수였던거같아요」"}
+      - {before: 뷰티 · 5인 (P사), when: 약 1.5개월 만에, big: "월 매출 7억 → 21억", note: 업무 효율 5배}
+      - {before: 마케팅 회사, when: 컨설팅 뒤, big: "신입 교육 3달 → 2주", fine: "컨설팅 사례이며, 이번 클래스의 결과가 아닙니다"}
+  - pattern: t-reviews
+    bg: white
+    fields:
+      main: 우리 업종엔 안 맞을 것 같다고요?
+      count: "★ 5.0"
+      sources: [카톡 후기]
+      items:
+      - {initial: 비, name: 비○○슨, who: 혼자 일하는 이커머스 대표님, date: "2026.10.01", stars: 5, stars_txt: "★★★★★", tags: [이커머스, 1인], head: "진짜 능력있는 경력자 직원 2~3명 데리고 있는거 같아요.", img: /assets/oneday/review-b-kakao.jpg, img_full: true, src: 카톡 후기}
+      - {initial: 쇼, name: 쇼핑몰 대표님, stars: 5, stars_txt: "★★★★★", tags: [쇼핑몰], head: "메뉴얼도 시스템도 없이 꾸역꾸역 일을 해나가던,, 저희를 구해주셨습니다", src: 카톡 후기}
+      - {initial: 건, name: 건기식 대표님, stars: 5, stars_txt: "★★★★★", tags: [건기식], head: "진짜 핵심은 \"툴이 아니라 시스템\"이라는 걸 느꼈어요", src: 카톡 후기}
+  - pattern: t-flip
+    id: how
+    bg: warm
+    fields:
+      main: 위임으로 어떻게<br><em>이런 일이 가능했을까요?</em>
+      hl: under
+
+  # [9 이날 넘겨 보는 일] L161~L170 (실제 시연 영상 4개, 자동 재생 무음)
+  - pattern: t-showcase
+    bg: dark
+    fields:
+      main: 이날, 이런 일처럼<br><em>대표님 일 하나를 넘겨 봐요</em>
+      hl: chip
+      items:
+      - {big: /assets/oneday-v13/v-inquiry.jpg, big_video: /assets/oneday-v13/v-inquiry.mp4, result: "카톡·인스타·네이버 문의가 시트 한 장에 모여요"}
+      - {big: /assets/oneday-v13/v-contract.jpg, big_video: /assets/oneday-v13/v-contract.mp4, result: "계약서 빈칸이 거래처 값으로 알아서 채워져요"}
+      - {big: /assets/oneday-v13/v-quote.jpg, big_video: /assets/oneday-v13/v-quote.mp4, result: "견적서 품목·단가·세액이 한 번에 들어가요"}
+      - {big: /assets/oneday-v13/v-followup.jpg, big_video: /assets/oneday-v13/v-followup.mp4, result: "미팅이 끝나면 팔로업 메일 초안이 먼저 와 있어요", fine: "심플키 실습 화면이며, 하루 동안 대표님이 써 온 회사 일 목록에서 하나를 골라 직접 넘겨요"}
+
+  # [10 프로세스] L174~L186
+  - pattern: t-lit
+    bg: warm
+    fields:
+      main: 심플키 위임 4단계 로드맵
+      items:
+      - {tag: STEP 1, body: 넘길 일 고르기, lit: true}
+      - {tag: STEP 2, body: 내 회사를 AI에게 가르치기}
+      - {tag: STEP 3, body: 지시서로 맡기고 검수하기}
+      - {tag: STEP 4, body: 부르면 혼자 돌아가게 하기}
+  - pattern: t-steps
+    bg: white
+    fields:
+      main: 하루 커리큘럼
+      items:
+      - {n: "01", title: 내 일이 왜 안 넘어갔는지 알게 돼요}
+      - {n: "02", title: 막힌 곳 3개와 넘길 일 하나가 정해져요}
+      - {n: "03", title: 내 회사를 아는 AI 직원이 생겨요}
+      - {n: "04", title: 일 맡기는 순서를 몸으로 익혀요}
+      - {n: "05", title: 내 일을 어떻게 쪼갤지 정해져요}
+      - {n: "06", title: 내 일이 실제로 넘어가 돌아가요}
+      - {n: "07", title: 스킬 이름만 불러도 혼자 돌아가는 걸 봐요}
+
+  # [11 오퍼] L190~L197
+  - pattern: t-offer
+    bg: warm
+    fields:
+      emoji: gift
+      lead: 원데이에 함께 드려요
+      main: 참가비 안에 다 들어 있어요
+      items:
+      - {em: calendar, title: 원데이 클래스, desc: "10:00~17:00 6시간, 점심·커피 제공"}
+      - {em: books, title: 일잘러 지침서, desc: 어떤 일을 줘도 기준대로 일하게 만드는 지침서}
+      - {mid: 지침서가 끝이 아닙니다!, em: key, n: 첫번째., title: 위임 마스터 스킬팩, desc: "말로 털면 업무 지시서로 써 주고, 결과를 검수하고, 일을 쪼개 나눠 주는 스킬 3종"}
+      - {em: laptop, n: 두번째., title: 비서 세팅 스타터팩, desc: "설치에서 헤매는 시간과 요금 사고를 줄여 주는 설정값, 요금 고르는 표, 연결 순서"}
+      - {em: speech, title: 2주 위임 정착 케어, desc: 끝난 뒤 2주 동안 오픈채팅방에서 배운 내용을 물어볼 수 있어요}
+
+  # [12 반론·비교·필터] L201~L212
+  - pattern: t-checks
+    bg: white
+    fields:
+      main: 이런 대표님께<br><b>추천드립니다</b>
+      items: [꿈과 열정이 큰 대표님, 지금 사업이 자리 잡은 대표님, 방향이 정해져 있는 대표님, 믿고 과제를 직접 주도하는 대표님]
+  - pattern: t-notfor
+    bg: warm
+    fields:
+      emoji: stop
+      main: 이런 분들은<br><b>신청하지 말아주세요!</b>
+      items:
+      - {n: "01", title: 내 일을 대신 만들어 주길 바라는 대표님, body: 이 클래스는 납품이 아니라 대표님이 직접 AI 직원을 세우는 하루}
+      - {n: "02", title: 하루 만에 모든 게 끝나길 바라는 대표님, body: 사전 과제를 해 오고, 집에서 다음 일을 넘겨 보는 시간까지가 한 세트}
+      - {n: "03", title: 배운 내용 밖의 것까지 봐 주길 바라는 대표님, body: 여러 비서 연결이나 회사 전체 설계는 컨설팅에서 다룹니다}
+
+  # [13 가격 부담] L216~L226 (월 금액·나눗셈은 config.json 값 기준 계산 값)
+  - pattern: t-price
+    bg: dark
+    fields:
+      pill: 가격
+      main: 99만 원이 부담되시나요?
+      sub: 정가 120만 원은 크게 느껴져도, 1기는 21만 원 줄어든 99만 원이에요
+      mpill: 할부
+      mtitle: 12개월 할부 가능
+      mval: "월 <b>82,500</b><small>원</small>"
+      mcalc: "990,000원 ÷ 12개월"
+      mnote: "12개월 할부 기준 · 카드사 할부 수수료는 카드사 기준에 따라요"
+      after: 한 번에 내기 부담되면 나눠서 내셔도 괜찮아요.
+      ask: 1년 뒤에도 지금처럼<br><b>내 일을 전부 들고 계실 건가요?</b>
+      cta: 날짜 고르고 결제하기 →
+      href: "#apply"
+      cta_note: "12개월 할부 가능 · 결제 마감 12/10 밤·12/17 밤"
+
+  # [14 FAQ] L230~L245
+  - pattern: t-faq2
+    bg: warm
+    fields:
+      main: FAQ 자주 묻는 질문
+      items:
+      - {i: 1, total: 5, q: "저는 <b>코딩을 하나도 몰라요...</b>", a: "몰라도 됩니다. 시킬 일을 말로 설명하면 지시서까지 AI가 써 줘요.<br>다만 버튼 한 번에 다 되길 바라시면 맞지 않아요. 이날도 대표님 손으로 직접 해 봅니다."}
+      - {i: 2, total: 5, q: "직원 없이 혼자 일하는<br><b>1인 대표도 되나요?</b>", a: "직원이 있는 대표도, 1인 대표도 함께하는 클래스예요."}
+      - {i: 3, total: 5, q: "끝난 뒤에 <b>막히면 어떡하죠?</b>", a: "기수마다 오픈채팅방을 하나 열고, 워크숍 날부터 <strong>2주 동안</strong> 열어 둡니다.<br>평일 하루 한 번 몰아서 답하고, 배운 내용에 대한 질문만 받아요."}
+      - {i: 4, total: 5, q: "<b>전화 상담</b>도 되나요?<br>날짜 <b>변경 취소</b>는요?", a: "통화 대신 카카오톡 채널로 상담해요.<br><br>날짜 변경은 받지 않아요. 취소는 바로 아래 환불 안내를 따라 주세요."}
+      - {i: 5, total: 5, q: "<b>준비물이 걱정돼요</b>", a: "신청 전에 아래 두 가지를 확인해 주세요<br><br><strong>(1)</strong> 노트북(램 16GB 이상), 앱·git 설치, 저장공간 20GB, 크롬 로그인·메일<br><strong>(2)</strong> 클로드 맥스 요금제(월 100달러 권장)는 대표님 본인 계정에서 결제합니다<br><br>윈도우 노트북도 됩니다. 사전 과제에서 Git for Windows를 깔고 버전이 뜨는지까지 확인해 오시면 돼요."}
+
+  # [15 환불] L249~L253
+  - pattern: t-info
+    id: refund
+    bg: white
+    fields:
+      main: 환불 안내
+      blocks:
+      - {h: 기간 · 환불 비율, items: ["수업 7일 전까지 · <b>100% 환불</b>", "수업 3일 전까지 · <b>50% 환불</b>", "그 뒤 · 환불 불가"]}
+
+  # [16 신청·상담] L257~L259
+  - pattern: t-final
+    id: ask2
+    bg: warm
+    fields:
+      box: 결제 전에 카카오톡 채널로 먼저 물어보세요
+      main: 결제가 아직<br><b>고민되시나요?</b>
+      kakao: 카카오톡 채널로 상담하기
+
+  # [17 긴급성·타이밍] L263~L270 (남은 자리 점은 config.json 진짜 값)
+  - pattern: t-urgency
+    bg: dark
+    fields:
+      main: 대표를 위한 AI 위임 클래스
+      sub: 위임을 제대로 시작하고 싶다면<br><b>꼭 와야 할 그룹 원데이</b>
+      rounds:
+      - {sid: "1212", date: 12월 12일 토요일, left: [1,1,1,1,1], left_n: 5, cap: 5}
+      - {sid: "1219", date: 12월 19일 토요일, left: [1,1,1,1,1], left_n: 5, cap: 5}
+      when: 오전 10시~오후 5시
+      notes:
+      - 12/12는 인원과 관계없이 진행하고, 12/19는 2명 미만이면 다음 날짜로 옮깁니다
+      - 자세한 장소는 신청하신 분께 안내해 드려요
+
+  # [18 클로징] L274~L284
+  - pattern: t-final
+    bg: orange
+    fields:
+      box: 끝까지 읽으셨고, 내 일을 넘기고 싶으시다면
+      main: 시스템만 잘 만들면 됩니다<br><b>나는 시스템 빌더다.</b>
+      body: "반복되는 일을 시스템으로 만들어 사람이나 AI에게 넘기고, 그 일이 나에게 다시 돌아오지 않게 하는 사람<strong>나는 시스템을 만드는 사람이다.</strong><br><strong>6시간</strong>대표를 위한 AI 위임 클래스<br><br>원데이 일정<br><b>12월 12일, 19일 토요일 10:00~17:00</b><br>회차당 5명만 진행합니다"
+      cta: 원하는 날짜 고르고 결제하기
+      href: "#apply"
+
+  # 신청 카드 (/p/oneday 와 같은 od-apply · oneday.js · config.json)
+  - pattern: od-apply
+    fields:
+      headline: 진행 방식·가격
+      product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+      label_date: 날짜 선택
+      loading: 불러오는 중
+      label_was: 정가
+      label_now: 1기
+      label_inst: 12개월 할부
+      label_time: 시간
+      label_cap: 정원
+      label_place: 장소
+      pay: 결제하기
+      hint_pick: 날짜를 먼저 골라 주세요
+      kakao: 카카오톡 채널로 먼저 물어보기
+
+  # 하단 고정 바 + 결제 단계 창 (config.json 진짜 값, 월 할부 금액 크게)
+  # 화면 안내 글(날짜 고르기·주문 확인·동의·버튼 이름)은 카피 v13에 없는 조작 안내라 카피 세션 확인 대상
+  - pattern: t-sticky
+    fields:
+      config: /assets/oneday/config.json
+      price_view: monthly
+      mo_note: "12개월 할부 기준 · 카드사 할부 수수료는 카드사 기준에 따라요"
+      left: "남은 자리<strong>5/5</strong>"
+      btn1: 날짜 고르고 결제하기
+      float: 카톡 상담
+      float_href: "#apply"
+      sheet_note: "수업 7일 전까지 100% 환불 · 3일 전까지 50% 환불"
+      sheet_title: 날짜 고르기
+      rounds:
+      - {date: "12월 12일(토)", time: "10:00~17:00", left: 남은 자리 5 / 5, pay: "https://www.latpeed.com/products/XiESp/pay?theme=dark"}
+      - {date: "12월 19일(토)", time: "10:00~17:00", left: 남은 자리 5 / 5, pay: "https://www.latpeed.com/products/XiESp/pay?theme=dark"}
+      sum_label: 총 결제 금액
+      sum: "990,000원"
+      monthly: "12개월 할부 시 월 82,500원"
+      next_btn: 다음
+      btn2: 카카오톡 채널로 상담하기
+      href2: "#apply"
+      confirm_title: 주문 확인
+      product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+      date_note: "래피드 결제 화면의 『참석 날짜』 질문에서 지금 고른 {회차}를 똑같이 골라 주세요"
+      agree: "환불 안내(수업 7일 전까지 100% · 3일 전까지 50% · 그 뒤 불가)를 확인했어요"
+      pay_note: 결제는 래피드 결제 화면에서 진행돼요
+      pay_btn: 결제하러 가기

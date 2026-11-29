@@ -6,16 +6,16 @@
   {{#sub}}<p class="tp-sub" data-slot="서브 2줄">{{{sub}}}</p>{{/sub}}
   <i class="tp-line"></i>
   <div class="cmp" data-slot="같은 단위 비교 카드 2개">{{#cmp}}<div class="c{{#ours}} ours{{/ours}}"><span class="tp-ico ico-{{ico}}"></span><b>{{name}}</b><small>{{calc}}</small><p><strong>{{{val}}}</strong><span>{{unit}}</span></p></div>{{/cmp}}</div>
-  <p class="concl" data-slot="결론 2줄">{{{concl}}}</p>
-  <i class="hair"></i>
+  {{#concl}}<p class="concl" data-slot="결론 2줄">{{{concl}}}</p>
+  <i class="hair"></i>{{/concl}}
   <div class="mcard" data-slot="흰 카드(페이지 최대 숫자)">{{#mpill}}<span class="mp">{{mpill}}</span>{{/mpill}}<p class="mt">{{{mtitle}}}</p><p class="mv">{{{mval}}}</p><p class="mf">{{mcalc}}</p>{{#mnote}}<p class="mn">{{mnote}}</p>{{/mnote}}</div>
   {{#after}}<p class="tp-sub">{{{after}}}</p>{{/after}}
   <i class="tp-line"></i>
   <p class="q" data-slot="시간 질문 3줄">{{{ask}}}</p>
   <div class="chips">{{#chips}}<span>{{k}} <strong>{{v}}</strong></span>{{/chips}}</div>
   {{#chips_note}}<p class="tp-fine">{{chips_note}}</p>{{/chips_note}}
-  <i class="hair"></i>
-  <p class="end" data-slot="결론 3줄·이 구획 가장 큰 글">{{{end}}}</p>
-  {{#cta}}<a class="tp-btn glow" href="{{href}}" data-sheet="open">{{cta}} →</a>{{/cta}}
+  {{#end}}<i class="hair"></i>
+  <p class="end" data-slot="결론 3줄·이 구획 가장 큰 글">{{{end}}}</p>{{/end}}
+  {{#cta}}<a class="tp-btn glow" href="{{href}}" data-sheet="open" data-od-cta="price">{{cta}}</a>{{/cta}}
   {{#cta_note}}<p class="tp-fine">{{{cta_note}}}</p>{{/cta_note}}
 </div></div>

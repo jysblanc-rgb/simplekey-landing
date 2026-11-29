@@ -1,6 +1,7 @@
 <!-- meta: bg=white pad=md id=letter -->
 <!-- 구획 템플릿 t-letter · 편지: 큰 따옴표 + 문단(2~4줄씩, 문단 사이 넉넉히) + 가운데 핵심 한두 줄만 색 상자 + 맺음 한 줄 (에센셜 s16 인용 선언) -->
 <div class="tp t-letter{{#edge}} edge-{{edge}}{{/edge}}"><span class="tp-type">t-letter 편지</span><div class="tw">{{#connect}}<i class="tp-line"></i>{{/connect}}{{#emoji}}<img class="tp-emoji {{emoji_size}}" src="/assets/tpl-emoji/{{emoji}}.png" alt="" loading="lazy">{{/emoji}}{{#badge}}<span class="tp-badge tp-ico ico-{{badge}}"></span>{{/badge}}{{#urgent}}<span class="tp-hot">{{urgent}}</span>{{/urgent}}
+  {{#title}}<h2 class="tp-main" data-slot="메인 1줄(구획 이름)">{{title}}</h2>{{/title}}
   <div class="q">“</div>
   <div class="paras" data-slot="서브 문단 4~6개·문단당 2~4줄">{{#paras}}<p>{{{.}}}</p>{{/paras}}</div>
   {{#sign}}<p class="tp-main sign" data-slot="메인 1줄(맺음)"><b>{{sign}}</b></p>{{/sign}}

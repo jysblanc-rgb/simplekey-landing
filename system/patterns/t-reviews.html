@@ -3,7 +3,7 @@
 <div class="tp t-reviews"><span class="tp-type">t-reviews 후기 목록</span><div class="tw">
   <h2 class="tp-main tp-c" data-slot="메인 1~2줄">{{{main}}}</h2>
   <div class="rv-top"><b>{{{count}}}</b><span class="rv-chips">{{#sources}}<i>{{.}}</i>{{/sources}}</span></div>
-  <div class="rv-list">{{#items}}<article class="rv"><header><span class="av">{{initial}}</span><div><b>{{name}}</b><small>{{who}} · {{date}}</small></div><span class="badge">{{product}}</span></header><span class="tags">{{#tags}}<i>{{.}}</i>{{/tags}}</span>{{#stars}}<span class="stars" aria-label="별점 {{stars}}">{{stars_txt}}</span>{{/stars}}<p class="hl">{{{head}}}</p><p class="bd">{{{body}}}</p>{{#img}}<img src="{{img}}" alt="" loading="lazy">{{/img}}<p class="src">{{src}}</p></article>{{/items}}</div>
+  <div class="rv-list">{{#items}}<article class="rv"><header><span class="av">{{initial}}</span><div><b>{{name}}</b><small>{{who}}{{#date}} · {{date}}{{/date}}</small></div>{{#product}}<span class="badge">{{product}}</span>{{/product}}</header><span class="tags">{{#tags}}<i>{{.}}</i>{{/tags}}</span>{{#stars}}<span class="stars" aria-label="별점 {{stars}}">{{stars_txt}}</span>{{/stars}}<p class="hl">{{{head}}}</p><p class="bd">{{{body}}}</p>{{#img}}<img{{#img_full}} class="full"{{/img_full}} src="{{img}}" alt="" loading="lazy">{{/img}}<p class="src">{{src}}</p></article>{{/items}}</div>
   {{#more}}<a class="tp-more" href="{{more_href}}">{{more}}<i>›</i></a>{{/more}}
   {{#fine}}<p class="tp-fine tp-c">{{fine}}</p>{{/fine}}
 </div></div>
