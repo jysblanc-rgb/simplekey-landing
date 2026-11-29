@@ -17,7 +17,7 @@
       addEventListener('scroll',g,{passive:true}); g(); } }
   function sheetStep(sh,n){ sh.querySelectorAll('.pg').forEach(function(p,i){ p.hidden=(i!==n-1); }); sh.querySelectorAll('.steps3 li').forEach(function(l,i){ l.classList.toggle('on',i<=n-1); }); }
   document.addEventListener('change',function(e){ var sh=e.target.closest('.tp-sheet'); if(!sh)return;
-    if(e.target.name==='tp-round'){ sh.querySelector('.go2').disabled=false; sh.querySelector('.o-round').textContent=e.target.value; sh.dataset.pay=e.target.dataset.pay||''; }
+    if(e.target.name==='tp-round'){ sh.querySelector('.go2').disabled=false; sh.querySelector('.o-round').textContent=e.target.value; sh.dataset.pay=e.target.dataset.pay||''; var dn=sh.querySelector('.dn'); if(dn){ var b=document.createElement('b'); b.textContent=e.target.value; var t=dn.getAttribute('data-tpl').split('{회차}'); dn.textContent=''; t.forEach(function(x,i){ if(i)dn.appendChild(b.cloneNode(true)); dn.appendChild(document.createTextNode(x)); }); } }
     if(e.target.classList.contains('ag')){ var b=sh.querySelector('.go3'); b.classList.toggle('off',!e.target.checked); b.href=e.target.checked?(sh.dataset.pay||'#'):'#'; } });
   document.addEventListener('click',function(e){ var sh=e.target.closest('.tp-sheet'); if(sh){ if(e.target.closest('.go2')){ sheetStep(sh,2); return; } if(e.target.closest('.back')){ sheetStep(sh,1); return; } } });
   document.addEventListener('DOMContentLoaded',function(){ if(document.querySelector('.tp-sheet')){ document.querySelectorAll('.nav .nav-cta,.nav a[href="#apply"]').forEach(function(a){ a.setAttribute('data-sheet','open'); }); } });

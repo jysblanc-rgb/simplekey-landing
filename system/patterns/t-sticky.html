@@ -19,6 +19,7 @@
   <div class="pg pg2" hidden>
     <p class="st">{{confirm_title}}</p>
     <dl class="ord"><dt>상품</dt><dd>{{product}}</dd><dt>회차</dt><dd class="o-round">-</dd><dt>결제 금액</dt><dd>{{{sum}}}</dd>{{#monthly}}<dt>할부</dt><dd>{{{monthly}}}</dd>{{/monthly}}</dl>
+    {{#date_note}}<p class="dn" data-slot="참석 날짜 안내(고른 회차가 {회차} 자리에 들어감)" data-tpl="{{date_note}}">{{date_note}}</p>{{/date_note}}
     <label class="agree"><input type="checkbox" class="ag"> <span>{{agree}}</span></label>
     <p class="tp-fine">{{pay_note}}</p>
     <a class="tp-btn go3 off" href="#" data-od-cta="sheet">{{pay_btn}}</a>

@@ -695,3 +695,7 @@ section[data-pattern^="t-"]:not([data-pattern=t-hero]):not([data-pattern=t-facts
 .tp-sheet .agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--tp-ink);background:var(--tp-cream);border-radius:10px;padding:12px}
 .tp-sheet .agree input{accent-color:var(--tp-orange);margin-top:3px}
 .tp-sheet button.tp-link{background:none;border:0;font:inherit;width:100%;cursor:pointer}
+
+/* v15 참석 날짜 안내: 주문 확인 창에서 고른 회차를 강조 (래피드 단일 판매 · 날짜는 구매자 질문에서 받음) */
+.tp-sheet .dn{margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:var(--tp-tint);border:1px solid var(--tp-orange);font-size:15px;line-height:1.5;color:var(--tp-ink);font-weight:600}
+.tp-sheet .dn b{color:var(--tp-orange);font-weight:800}
