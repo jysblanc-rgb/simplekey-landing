@@ -1,0 +1,8 @@
+<!-- meta: bg=white pad=md id=ph -->
+<!-- tags: 역할 = 00 연결(다리) · 재료 꼴 = 사진·영상 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-ph · 사진 한 장 또는 사진 자리 상자. copy2yml 이 카피의 [그림] 줄로 만든다: 경로면 사진, 설명 글이면 회색 상자에 설명을 그대로 써서 「아직 안 채운 사진」이 화면에서 보이게 한다 -->
+<div class="tp t-ph tp-c"><span class="tp-type">t-ph 사진·자리</span><div class="tw">
+  {{#src}}<img class="ph-img" src="{{src}}" alt="{{alt}}" loading="lazy">{{/src}}
+  {{#want}}<div class="ph-box" data-slot="사진 자리(아직 안 채움)"><b>사진 자리</b><span>{{want}}</span></div>{{/want}}
+</div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

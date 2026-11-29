@@ -39,6 +39,13 @@
           if(sh.getAttribute('data-price-view')==='monthly'){ var sm=sh.querySelector('.sum'); if(sm)sm.innerHTML='<span>'+c.installment_months+'개월 할부 시</span><b>월 '+m+'</b>'; var mo=sh.querySelector('.mo'); if(mo)mo.textContent='총 '+won(c.price_now)+(sh.getAttribute('data-mo-note')?' · '+sh.getAttribute('data-mo-note'):''); } } }
       if(c.product){ var pd=sh.querySelector('.ord dd'); if(pd)pd.textContent=c.product; }
       window.__tpCfg=c; document.body.classList.toggle('no-was', c.show_was===false);
+      if(c.mode==='direct'){ /* 회차 없는 상시 상품: 결제 버튼이 상품 결제 주소로 바로 */
+        var cn=c.content_name||'product', inf=document.querySelector('.tp-sticky .info');
+        if(inf&&c.price_now) inf.innerHTML=(c.installment_months?'<small>'+c.installment_months+'개월 할부</small><strong>월 '+won(Math.round(c.price_now/c.installment_months))+'</strong>':'<strong>'+won(c.price_now)+'</strong>');
+        if(cn!=='group-oneday') tpTrack('track','ViewContent',{content_name:cn,content_ids:[cn],value:c.price_now,currency:'KRW'});
+        document.addEventListener('click',function(e){ var t=e.target.closest('[data-sheet="open"], .nav-cta'); if(!t||!c.pay_url)return; e.preventDefault(); e.stopImmediatePropagation();
+          tpTrack('track','InitiateCheckout',{content_name:cn,content_ids:[cn],value:c.price_now,currency:'KRW',source:(t.getAttribute('data-od-cta')||'direct')}); var to=tpWithParams(c.pay_url); setTimeout(function(){ location.href=to; },250); },true);
+        return; }
       (c.sessions||[]).forEach(function(s){ var left=Math.max(0,cap-(s.sold||0)); var dl=s.deadline?Date.parse(s.deadline):0; var shut=left<=0||(dl&&dl<now)||!s.pay_url;
         document.querySelectorAll('.t-pricebox [data-sid="'+s.id+'"]').forEach(function(li){ li.classList.toggle('off',shut); var lf=li.querySelector('.lf'); if(lf)lf.textContent=shut?'마감':'남은 자리 '+left+' / '+cap; });
         document.querySelectorAll('.t-urgency .rd[data-sid="'+s.id+'"]').forEach(function(rd){ var d=rd.querySelector('.dots'); if(d){ var h=''; for(var i=0;i<cap;i++)h+=i<(cap-left)?'<i class="x"></i>':'<i></i>'; d.innerHTML=h; } var st=rd.querySelector('em strong'); if(st)st.textContent=shut?0:left; }); });

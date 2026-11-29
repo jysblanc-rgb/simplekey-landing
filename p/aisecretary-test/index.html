@@ -73,6 +73,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </section>
 
+<section id="ph" class="sec bg-white pad-md" data-pattern="t-ph">
+<!-- tags: 역할 = 00 연결(다리) · 재료 꼴 = 사진·영상 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-ph · 사진 한 장 또는 사진 자리 상자. copy2yml 이 카피의 [그림] 줄로 만든다: 경로면 사진, 설명 글이면 회색 상자에 설명을 그대로 써서 「아직 안 채운 사진」이 화면에서 보이게 한다 -->
+<div class="tp t-ph tp-c"><span class="tp-type">t-ph 사진·자리</span><div class="tw">
+  
+  <div class="ph-box" data-slot="사진 자리(아직 안 채움)"><b>사진 자리</b><span>서지영 대표 사진(첫 화면 배경)</span></div>
+</div></div>
+
+
+</section>
+
 <section id="quote" class="sec bg-warm pad-md" data-pattern="t-quote">
 <!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 고객 말 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-quote · 증거 한 장: 숫자 든 고객 말 3줄, 숫자 하나만 오렌지 (리얼코치 메인 2번) -->
@@ -271,6 +282,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   
 </div></div>
 
+
+</section>
+
+<section id="sticky" class="sec bg-white pad-md" data-pattern="t-sticky">
+<!-- tags: 역할 = 11 신청·리드폼(행동(신청)) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
+<a class="tp-float" href="#" data-od-kakao="float" rel="noopener" aria-label="카톡 상담"><span>카톡 상담</span></a><div class="tp-sticky" data-slot="하단 고정 바">
+  
+  <div class="bt"><div class="info">월 <strong>183,333원</strong></div><button type="button" class="b1" data-sheet="open">구매하고 사전 과제 받기</button></div>
+</div>
+<div class="tp-sheet" aria-hidden="true" data-config="/assets/aisecretary/config.json"><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="결제">
+  <i class="grip"></i>
+  <ol class="steps3"><li class="on">회차</li><li>주문 확인</li><li>결제</li></ol>
+  <div class="pg pg1">
+    
+    <p class="st">결제</p>
+    <div class="opts"></div>
+    <div class="sum"><span>총 결제 금액</span><b>2,200,000원</b></div>
+    
+    <button type="button" class="tp-btn go2" disabled>다음</button>
+    
+  </div>
+  <div class="pg pg2" hidden>
+    <p class="st">주문 확인</p>
+    <dl class="ord"><dt>상품</dt><dd></dd><dt>회차</dt><dd class="o-round">-</dd><dt>결제 금액</dt><dd>2,200,000원</dd></dl>
+    
+    <label class="agree"><input type="checkbox" class="ag"> <span>확인했어요</span></label>
+    <p class="tp-fine"></p>
+    <a class="tp-btn go3 off" href="#" data-od-cta="sheet">결제하러 가기</a>
+    <button type="button" class="tp-link back">← 회차 다시 고르기</button>
+  </div>
+</div></div>
 
 </section>
 </main>

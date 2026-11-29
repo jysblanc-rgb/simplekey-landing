@@ -792,3 +792,8 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* v18 첫 화면에선 카톡 버튼 숨김(하단 바와 같이 등장), 정가 끄기(config show_was:false) */
 .tp-float:not(.show){visibility:hidden;pointer-events:none}
 .no-was [data-od-was],.no-was .od-apply-price .row:has([data-od-was]),.no-was .t-pricebox .was{display:none}
+/* t-ph 사진·사진 자리 상자 */
+.t-ph .ph-img{display:block;width:100%;border-radius:var(--t-r)}
+.t-ph .ph-box{border:2px dashed var(--tp-line2);border-radius:var(--t-r);background:var(--tp-soft);min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:20px;color:var(--tp-body)}
+.t-ph .ph-box b{font-size:13px;color:var(--tp-orange)}
+.t-ph .ph-box span{font-size:15px;line-height:1.5}

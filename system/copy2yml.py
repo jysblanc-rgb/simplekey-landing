@@ -58,7 +58,8 @@ BY_TPL = {
     "t-price": {"알약": "pill", "월 금액": "mval", "질문": "ask"},
     "t-faq2": {"질문": "items.q", "답": "items.a"},
 }
-SKIP = {"그림"}   # 사진·영상 자리 표시(파일 경로가 아니면 넘김)
+PIC_FIELD = {"t-hero": "person", "t-profile": "photo", "t-band": "photo", "t-case": "items.img", "t-showcase": "items.big"}
+PIC_TAGS = {"그림", "사진", "이미지", "캡처"}   # 경로면 틀의 사진 칸(없으면 t-ph 사진), 설명 글이면 t-ph 자리 상자
 
 
 class Fail(Exception):
@@ -151,8 +152,15 @@ def convert(md_text):
             cur["pattern"] = "t-case"; cur["fields"].pop("quote", None)
         if "·" in tag:
             key = tag.split("·", 1)[1].strip()
-        elif tag in SKIP:
-            gaps.append(f"L{i} [{tag}] {text[:30]} → 그림 자리(파일 경로 필요)"); continue
+        elif tag in PIC_TAGS:
+            is_path = text.startswith(("/", "http"))
+            if is_path and cur["pattern"] in PIC_FIELD:
+                put(cur["fields"], PIC_FIELD[cur["pattern"]], text); continue
+            ph = {"pattern": "t-ph", "fields": ({"src": text} if is_path else {"want": text})}
+            sections.insert(sections.index(cur) + 1, ph)
+            if not is_path:
+                gaps.append(f"L{i} [{tag}] {text[:30]} → 사진 자리 상자로 지음(경로를 적으면 사진)")
+            continue
         else:
             key = BY_TPL.get(cur["pattern"], {}).get(tag) or COMMON.get(tag)
             if not key:
