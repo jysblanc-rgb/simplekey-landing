@@ -1,6 +1,6 @@
 {
   "_설명": "그룹 원데이 신청 영역의 값. 이 파일만 고치면 페이지에 바로 반영된다(빌드 필요 없음). sold = 그 날짜에 결제 완료된 사람 수. pay_url = 래피드 결제 주소(비어 있으면 결제 버튼이 잠긴다). kakao_url = 카카오톡 채널 상담 주소. kakao_url = 휴대폰용(채팅 바로 열림), kakao_url_pc = PC용(채널 홈). time_label·place = 신청 카드의 시간·장소 줄.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-29 21:25",
   "product": "대표를 위한 AI 위임 클래스 (ft. 클로드코드)",
   "price_was": 1200000,
   "price_now": 990000,
@@ -16,7 +16,7 @@
       "deadline": "2026-12-10T23:59:59+09:00",
       "deadline_label": "12/10(목) 밤",
       "sold": 0,
-      "pay_url": ""
+      "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark"
     },
     {
       "id": "1219",
@@ -25,7 +25,7 @@
       "deadline": "2026-12-17T23:59:59+09:00",
       "deadline_label": "12/17(목) 밤",
       "sold": 0,
-      "pay_url": ""
+      "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark"
     }
   ],
   "kakao_url": "https://pf.kakao.com/_NxjnPxj/chat",
