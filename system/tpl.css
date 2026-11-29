@@ -461,3 +461,14 @@ section:has(> .edge-v){clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),50% 1
 .t-vs .r small{color:var(--tp-ink)}
 .tp-hot{color:var(--tp-ink)} .tp-hot::before{background:var(--tp-ink)}
 .bg-orange .tp-hot,.t-offer .tp-hot{color:var(--tp-white)} .bg-orange .tp-hot::before,.t-offer .tp-hot::before{background:var(--tp-orange)}
+/* v5 검수 반영: 첫 화면 인물은 가운데 뒤로 작게(얼굴 폭 16% 안), 제목이 얼굴 위를 지나감 (리얼코치 R1) */
+.t-hero .person{right:auto;left:50%;transform:translateX(-50%);bottom:auto;top:46px;height:min(53%,330px);filter:brightness(.38) saturate(.8)}
+.t-hero .tw{text-align:center}
+.t-hero .tp-btn{margin-left:auto}
+.t-hero .tp-main .thin{font-weight:700}
+/* 오렌지 구획 강조는 검은 상자 */
+.bg-orange .hl-under .tp-main em{border:0;background:var(--tp-ink);color:var(--tp-white);padding:0 8px}
+/* 견본 이름표는 칸 바깥 위로 */
+.tpl-slots [data-slot]::after{top:-17px;right:0}
+.t-hero .person{top:200px}
+.t-hero{min-height:min(560px,82vh)} .t-hero .person{top:120px} .t-hero .tw{padding-top:90px}
