@@ -55,6 +55,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="od-layout">
 <main class="od-main">
+<section id="news" class="sec bg-warm pad-md" data-pattern="t-news">
+<!-- tags: 역할 = 10 긴급성·타이밍(위기의식) · 재료 꼴 = 캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-news · 기사 제목 띠 쌓기: 매체 이름 + 제목 한 줄 가로 캡처(날짜·사진 없음, 지영님 11/30 16:12·16:15)를 카드로 위아래 쌓음 → 아래 한 줄로 결론. 기사 캡처는 원본 그대로(글자 고치지 않음) -->
+<div class="tp t-news"><span class="tp-type">t-news 기사 제목 띠</span><div class="tw">
+  <span class="tp-pill pill-s">(자리표시) 지금 일어나는 일</span>
+  <h2 class="tp-h" data-slot="메인 한 줄">(자리표시) 남들은 이미 시작했어요</h2>
+  
+  <div class="nw" data-slot="기사 띠(3장 안팎)"><figure class="n"><img src="/assets/oneday/news/1-newsis.png" alt="뉴시스 「"직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증」" loading="lazy"></figure><figure class="n"><img src="/assets/oneday/news/2-newspim.png" alt="뉴스핌 「AI직원 35명 고용 '무인 부서'…한달 인건비 단돈 300만원」" loading="lazy"></figure><figure class="n"><img src="/assets/oneday/news/3-yonhap.png" alt="연합뉴스 「오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"」" loading="lazy"></figure></div>
+  <p class="na" data-slot="결론 한 줄">(자리표시) 카피 세션 결론 한 줄</p>
+</div></div>
+
+
+</section>
+
 <section id="pricebox" class="sec bg-white pad-md" data-pattern="t-pricebox">
 <!-- tags: 역할 = 08 오퍼(오퍼) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
 <!-- 구획 템플릿 t-pricebox · 첫 화면 바로 아래 일정·가격 상자 (크리투스 08-CR-7 가격 박스 구조, 핏크닉 F15 날짜 카드). 상품 이름 → 정가 → 1기 값(가장 큼) → 회차별 남은 자리(config 진짜 값으로 바뀜) → 결제 마감 → 조건 한 줄 → 버튼 1. 정가는 취소선 없이 글로만(실판매 실적 없을 때) -->
@@ -63,8 +77,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="nm" data-slot="상품 이름">대표를 위한 AI 위임 클래스 (ft. 클로드코드)</p>
   <div class="pr" data-slot="정가 · 기수 · 값"><span class="was">정가 120만원</span><span class="gen">1기</span><b class="now">99만원</b></div>
   <p class="wh" data-slot="시간·장소 한 줄">오전 10시~오후 5시 · 6시간 수업</p>
-  <ul class="rs" data-slot="회차별 남은 자리(config)"><li data-sid="1212"><b>12/12(토) 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감 12/10(목) 밤</small></li></ul>
-  <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)"><p class="ft">(자리표시) 결제하기를 누르면 바로 결제 화면으로 넘어가요</p></div>
+  <ul class="rs" data-slot="회차별 남은 자리(config)"><li data-sid="1212"><b>12/12(토) 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감 12/10(목) 밤</small></li><li data-sid="1219"><b>12/19(토) 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감 12/17(목) 밤</small></li></ul>
+  <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)"><p class="ft">12개월 할부 시 월 82,500원</p></div>
   <a class="tp-btn" href="" data-sheet="open" data-od-cta="pricebox">날짜 고르고 결제하기</a>
   <div class="alts" data-slot="다른 길 두 개(1:1 신청·카톡 상담, 비우면 안 보임)"></div>
   <div class="one" data-slot="1:1 줄(가격만 + 누르면 카톡 채널, 비우면 안 보임)"><p class="ol">하루를 통째로 비우기 어렵다면,</p><p class="on">내 회사에 딱 맞춘 1:1</p><p class="od">심플키 대표가 직접 1:1로 세팅해 드립니다</p><a class="ob" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-kakao="pricebox-one" data-od-cta="pricebox-one" target="_blank" rel="noopener"><span class="op">1:1 220만 원~</span><span class="oc">카톡으로 1:1 상담하기 ›</span></a></div>
@@ -127,7 +141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
 <div class="tp-sticky" data-slot="하단 고정 바">
   
-  <a class="one" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-kakao="bar-one" data-od-cta="sticky-one" target="_blank" rel="noopener" data-slot="1:1 한 줄(가격 + 카톡, 비우면 안 보임)">(자리표시) 하루가 어렵다면 <b>1:1 220만 원~</b> · 카톡 상담 ›</a>
+  <a class="one" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-kakao="bar-one" data-od-cta="sticky-one" target="_blank" rel="noopener" data-slot="1:1 한 줄(가격 + 카톡, 비우면 안 보임)">심플키 대표가 직접 1:1 · <b>220만 원~</b> · 카톡 상담 ›</a>
   <div class="bt"><div class="info">남은 자리<strong>5/5</strong></div><button type="button" class="b1" data-sheet="open">날짜 고르고 결제하기</button></div>
 </div>
 <div class="tp-sheet" aria-hidden="true"><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="날짜 고르기">

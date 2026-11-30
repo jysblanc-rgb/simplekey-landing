@@ -9,6 +9,18 @@ page:
   - /system/tpl.css
   noindex: true
 sections:
+- pattern: t-news
+  fields:
+    tag: (자리표시) 지금 일어나는 일
+    main: (자리표시) 남들은 이미 시작했어요
+    items:
+    - img: /assets/oneday/news/1-newsis.png
+      alt: 뉴시스 「"직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증」
+    - img: /assets/oneday/news/2-newspim.png
+      alt: 뉴스핌 「AI직원 35명 고용 '무인 부서'…한달 인건비 단돈 300만원」
+    - img: /assets/oneday/news/3-yonhap.png
+      alt: 연합뉴스 「오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"」
+    after: (자리표시) 카피 세션 결론 한 줄
 - pattern: t-pricebox
   fields:
     product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
@@ -21,8 +33,12 @@ sections:
       left: 남은 자리 5/5
       dl: 결제 마감 12/10(목) 밤
       sid: '1212'
+    - date: 12/19(토) 회차
+      left: 남은 자리 5/5
+      dl: 결제 마감 12/17(목) 밤
+      sid: '1219'
     facts:
-    - (자리표시) 결제하기를 누르면 바로 결제 화면으로 넘어가요
+    - 12개월 할부 시 월 82,500원
     cta: 날짜 고르고 결제하기
     one:
       lead: 하루를 통째로 비우기 어렵다면,
@@ -73,7 +89,7 @@ sections:
   fields:
     left: 남은 자리<strong>5/5</strong>
     btn1: 날짜 고르고 결제하기
-    one: (자리표시) 하루가 어렵다면 <b>1:1 220만 원~</b> · 카톡 상담 ›
+    one: 심플키 대표가 직접 1:1 · <b>220만 원~</b> · 카톡 상담 ›
     one_href: https://pf.kakao.com/_NxjnPxj/chat
     sheet_title: 날짜 고르기
     sum_label: 결제 금액

@@ -849,3 +849,8 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* t-sticky 위 1:1 한 줄 */
 .tp-sticky .one{display:block;max-width:560px;margin:0 auto 8px;padding:7px 12px;border-radius:10px;background:var(--tp-soft);font-size:13px;font-weight:700;color:var(--tp-ink);text-align:center;text-decoration:none}
 .tp-sticky .one b{color:var(--tp-ink);font-weight:900}
+/* t-news 기사 제목 띠 쌓기 */
+.t-news .nw{display:grid;gap:10px;margin-top:18px}
+.t-news .n{margin:0;background:var(--tp-white);border:1px solid var(--tp-line2);border-radius:12px;padding:8px 10px;box-shadow:0 6px 16px rgba(35,24,21,.06)}
+.t-news .n img{display:block;width:100%;height:auto}
+.t-news .na{margin:16px 0 0;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.5}

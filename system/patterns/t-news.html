@@ -1,0 +1,11 @@
+<!-- meta: bg=warm pad=md id=news -->
+<!-- tags: 역할 = 10 긴급성·타이밍(위기의식) · 재료 꼴 = 캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-news · 기사 제목 띠 쌓기: 매체 이름 + 제목 한 줄 가로 캡처(날짜·사진 없음, 지영님 11/30 16:12·16:15)를 카드로 위아래 쌓음 → 아래 한 줄로 결론. 기사 캡처는 원본 그대로(글자 고치지 않음) -->
+<div class="tp t-news"><span class="tp-type">t-news 기사 제목 띠</span><div class="tw">
+  {{#tag}}<span class="tp-pill pill-s">{{tag}}</span>{{/tag}}
+  {{#main}}<h2 class="tp-h" data-slot="메인 한 줄">{{{main}}}</h2>{{/main}}
+  {{#sub}}<p class="tp-sub" data-slot="서브 한 줄">{{{sub}}}</p>{{/sub}}
+  <div class="nw" data-slot="기사 띠(3장 안팎)">{{#items}}<figure class="n"><img src="{{img}}" alt="{{alt}}" loading="lazy"></figure>{{/items}}</div>
+  {{#after}}<p class="na" data-slot="결론 한 줄">{{{after}}}</p>{{/after}}
+</div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
