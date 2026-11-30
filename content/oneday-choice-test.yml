@@ -13,15 +13,12 @@ sections:
   fields:
     main: 그렇게 미루는 사이<br>발 빠른 대표님들은 소리소문 없이<br><mark>AI 팀을 세팅해 일을 넘기고 있습니다</mark>
     items:
-    - media: 뉴시스
-      logo: /assets/oneday/news/logo-newsis.png
-      title: <b>"직원 뽑을 바엔 AI 쓴다"</b>…매출 100만달러 넘는 <b>'AI 1인 기업'</b> 2년 만에 2배 급증
-    - media: 뉴스핌
-      logo: /assets/oneday/news/logo-newspim.png
-      title: <b>"AI직원 35명 고용 '무인 부서'</b>…한달 <b>'인건비'</b> 단돈 <b>300만원"</b>
-    - media: 연합뉴스
-      logo: /assets/oneday/news/logo-yonhap.png
-      title: '[AI프리즘] 오픈AI <b>"AI 잘 쓰는 기업 8.6배 앞서</b>…업무를 재설계하라"'
+    - img: /assets/oneday/news/1-newsis.png?v=4
+      alt: 뉴시스 「"직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증」
+    - img: /assets/oneday/news/2-newspim.png?v=4
+      alt: 뉴스핌 「"AI직원 35명 고용 '무인 부서'…한달 '인건비' 단돈 300만원"」
+    - img: /assets/oneday/news/3-yonhap.png?v=4
+      alt: 연합뉴스 「[AI프리즘] 오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"」
     after: 격차는 이미 벌어지고 있습니다.<br>2027년, AI로 일을 넘기지 못한 회사는<br><b>살아남기 어렵습니다</b>
 - pattern: t-pricebox
   fields:

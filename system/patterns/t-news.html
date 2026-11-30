@@ -1,11 +1,11 @@
 <!-- meta: bg=dark pad=md id=news -->
-<!-- tags: 역할 = 10 긴급성·타이밍(위기의식) · 재료 꼴 = 기사 카드 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
-<!-- 구획 템플릿 t-news · 위기의식 + 기사 카드: 어두운 바탕, 메인 한 줄 중 핵심 줄만 주황 상자(CCFM ccs19 「경쟁사에 비해 뒤처집니다!」 띠 상자), 가운데 기사 카드(매체 로고·이름 + 제목 원문 두 줄, 글자로 짬), 맨 아래 결론의 마지막 줄을 크게 주황 두 줄(핏크닉 fc6s27 「100만원도 벌 수 없습니다」). 강조는 main의 <mark>, after의 <b>. 캡처 이미지를 통째로 붙이지 않는다. 날짜·사진 없음(지영님 11/30 16:12·16:15) -->
-<div class="tp t-news"><span class="tp-type">t-news 기사 카드</span><div class="tw">
+<!-- tags: 역할 = 10 긴급성·타이밍(위기의식) · 재료 꼴 = 기사 캡처 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-news · 위기의식 + 기사 증거. 빌린 조각: 리얼코치 rc3s9(진한 색 판 위에 증거 문서 사진을 흰 카드로 겹쳐 쌓기) · 핏크닉 fc1s14(핵심 줄에 기울어진 형광 띠) · 핏크닉 fc1s13(맨 아래 큰 결론) · 프드프 pds10(시대 선언 크게). 기사는 매체·제목 두 줄 원본 캡처(지영님 11/30 16:12·16:15·16:28·16:31, 같은 폭으로 늘이지 않음), 강조는 main의 <mark>, after의 <b> -->
+<div class="tp t-news"><span class="tp-type">t-news 위기의식 + 기사 증거</span><div class="tw">
   {{#tag}}<span class="tp-pill pill-s">{{tag}}</span>{{/tag}}
-  {{#main}}<h2 class="tp-h" data-slot="메인 한 줄">{{{main}}}</h2>{{/main}}
+  {{#main}}<h2 class="tp-h" data-slot="메인(핵심 줄은 <mark>)">{{{main}}}</h2>{{/main}}
   {{#sub}}<p class="tp-sub" data-slot="서브 한 줄">{{{sub}}}</p>{{/sub}}
-  <div class="nw" data-slot="기사 카드(3장 안팎)">{{#items}}<article class="n"><p class="src">{{#logo}}<img class="lg" src="{{logo}}" alt="" loading="lazy">{{/logo}}<span class="md">{{media}}</span></p><p class="ttl">{{{title}}}</p></article>{{/items}}</div>
-  {{#after}}<p class="na" data-slot="결론 한 줄">{{{after}}}</p>{{/after}}
+  <div class="pn" data-slot="기사 캡처(3장 안팎, 같은 폭)">{{#items}}<figure class="n"><img src="{{img}}" alt="{{alt}}" loading="lazy"></figure>{{/items}}</div>
+  {{#after}}<p class="na" data-slot="결론(마지막 줄 <b> 크게)">{{{after}}}</p>{{/after}}
 </div></div>
 {{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
