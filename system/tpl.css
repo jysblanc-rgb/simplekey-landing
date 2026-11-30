@@ -849,11 +849,14 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* t-sticky 위 1:1 한 줄 */
 .tp-sticky .one{display:block;max-width:560px;margin:0 auto 8px;padding:7px 12px;border-radius:10px;background:var(--tp-soft);font-size:13px;font-weight:700;color:var(--tp-ink);text-align:center;text-decoration:none}
 .tp-sticky .one b{color:var(--tp-ink);font-weight:900}
-/* t-news 기사 카드 쌓기 (글자로 짠 기사 카드) */
-.t-news .nw{display:grid;gap:12px;margin-top:20px}
-.t-news .n{background:var(--tp-white);border:1px solid var(--tp-line2);border-radius:14px;padding:16px 18px;box-shadow:0 6px 18px rgba(35,24,21,.07);text-align:left}
-.t-news .src{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px;font-weight:700;color:var(--tp-body)}
+/* t-news 위기의식 + 기사 카드 (CCFM ccs19 주황 띠 상자, 핏크닉 fc6s27 큰 주황 결론) */
+.t-news .tp-h{color:var(--tp-white)}
+.t-news .tp-h mark{padding:1px 8px;border-radius:6px;background:var(--tp-orange);color:var(--tp-white);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.t-news .nw{display:grid;gap:10px;margin-top:22px}
+.t-news .n{background:var(--tp-white);border-radius:14px;padding:14px 16px;text-align:left;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.t-news .src{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:13px;font-weight:700;color:var(--tp-body)}
 .t-news .lg{width:22px;height:22px;border-radius:6px;object-fit:contain}
-.t-news .ttl{margin:0;font-size:17px;font-weight:600;line-height:1.5;color:var(--tp-ink);letter-spacing:-.01em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.t-news .ttl b{font-weight:800;background:linear-gradient(transparent 62%,var(--tp-tint) 62%)}
-.t-news .na{margin:18px 0 0;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.5}
+.t-news .ttl{margin:0;font-size:16.5px;font-weight:600;line-height:1.5;color:var(--tp-ink);letter-spacing:-.01em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.t-news .ttl b{font-weight:800}
+.t-news .na{margin:26px 0 0;font-size:17px;font-weight:700;color:var(--tp-white);line-height:1.5;opacity:.92}
+.t-news .na b{display:block;margin-top:6px;font-size:30px;font-weight:900;line-height:1.3;color:var(--tp-orange);opacity:1;letter-spacing:-.02em}

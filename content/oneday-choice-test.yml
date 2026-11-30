@@ -11,7 +11,7 @@ page:
 sections:
 - pattern: t-news
   fields:
-    main: 그렇게 미루는 사이<br>발 빠른 대표님들은 소리소문 없이<br>AI 팀을 세팅해 일을 넘기고 있습니다
+    main: 그렇게 미루는 사이<br>발 빠른 대표님들은 소리소문 없이<br><mark>AI 팀을 세팅해 일을 넘기고 있습니다</mark>
     items:
     - media: 뉴시스
       logo: /assets/oneday/news/logo-newsis.png
@@ -22,7 +22,7 @@ sections:
     - media: 연합뉴스
       logo: /assets/oneday/news/logo-yonhap.png
       title: '[AI프리즘] 오픈AI <b>"AI 잘 쓰는 기업 8.6배 앞서</b>…업무를 재설계하라"'
-    after: 격차는 이미 벌어지고 있습니다.<br>2027년, AI로 일을 넘기지 못한 회사는<br>살아남기 어렵습니다
+    after: 격차는 이미 벌어지고 있습니다.<br>2027년, AI로 일을 넘기지 못한 회사는<br><b>살아남기 어렵습니다</b>
 - pattern: t-pricebox
   fields:
     product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
