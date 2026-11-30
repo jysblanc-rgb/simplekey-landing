@@ -11,8 +11,7 @@ page:
 sections:
 - pattern: t-news
   fields:
-    tag: (자리표시) 지금 일어나는 일
-    main: (자리표시) 남들은 이미 시작했어요
+    main: 그렇게 미루는 사이<br>발 빠른 대표님들은 소리소문 없이<br>AI 팀을 세팅해 일을 넘기고 있습니다
     items:
     - img: /assets/oneday/news/1-newsis.png
       alt: 뉴시스 「"직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증」
@@ -20,7 +19,7 @@ sections:
       alt: 뉴스핌 「AI직원 35명 고용 '무인 부서'…한달 인건비 단돈 300만원」
     - img: /assets/oneday/news/3-yonhap.png
       alt: 연합뉴스 「오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"」
-    after: (자리표시) 카피 세션 결론 한 줄
+    after: 격차는 이미 벌어지고 있습니다.<br>2027년, AI로 일을 넘기지 못한 회사는 살아남기 어렵습니다
 - pattern: t-pricebox
   fields:
     product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
