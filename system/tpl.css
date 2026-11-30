@@ -849,8 +849,11 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* t-sticky 위 1:1 한 줄 */
 .tp-sticky .one{display:block;max-width:560px;margin:0 auto 8px;padding:7px 12px;border-radius:10px;background:var(--tp-soft);font-size:13px;font-weight:700;color:var(--tp-ink);text-align:center;text-decoration:none}
 .tp-sticky .one b{color:var(--tp-ink);font-weight:900}
-/* t-news 기사 제목 띠 쌓기 */
-.t-news .nw{display:grid;gap:10px;margin-top:18px}
-.t-news .n{margin:0;background:var(--tp-white);border:1px solid var(--tp-line2);border-radius:12px;padding:8px 10px;box-shadow:0 6px 16px rgba(35,24,21,.06)}
-.t-news .n img{display:block;width:100%;height:auto}
-.t-news .na{margin:16px 0 0;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.5}
+/* t-news 기사 카드 쌓기 (글자로 짠 기사 카드) */
+.t-news .nw{display:grid;gap:12px;margin-top:20px}
+.t-news .n{background:var(--tp-white);border:1px solid var(--tp-line2);border-radius:14px;padding:16px 18px;box-shadow:0 6px 18px rgba(35,24,21,.07);text-align:left}
+.t-news .src{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px;font-weight:700;color:var(--tp-body)}
+.t-news .lg{width:22px;height:22px;border-radius:6px;object-fit:contain}
+.t-news .ttl{margin:0;font-size:17px;font-weight:600;line-height:1.5;color:var(--tp-ink);letter-spacing:-.01em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.t-news .ttl b{font-weight:800;background:linear-gradient(transparent 62%,var(--tp-tint) 62%)}
+.t-news .na{margin:18px 0 0;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.5}
