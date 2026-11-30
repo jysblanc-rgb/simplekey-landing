@@ -27,7 +27,7 @@ sections:
     one:
       lead: 하루를 통째로 비우기 어렵다면,
       name: 내 회사에 딱 맞춘 1:1
-      desc: 내 일, 내 속도에 맞춰 위임 전문가가 1:1로 세팅해 드립니다
+      desc: 심플키 대표가 직접 1:1로 세팅해 드립니다
       price: 1:1 220만 원~
       href: https://pf.kakao.com/_NxjnPxj/chat
       cta: 카톡으로 1:1 상담하기 ›
@@ -61,6 +61,14 @@ sections:
         href: https://pf.kakao.com/_NxjnPxj/chat
         cta: (자리표시) 카톡 상담하기
     note: (자리표시) 결제 전 궁금한 점은 카톡으로 답해 드려요
+- pattern: t-faq2
+  fields:
+    main: FAQ 자주 묻는 질문
+    items:
+    - q: Q. 그룹 말고 1:1로도 되나요?
+      a: 됩니다. 일정을 맞추기 어렵거나 내 회사 일에 딱 맞춰 배우고 싶은 대표님은 심플키 대표가 직접 1:1로 세팅해 드려요. 1:1은 220만 원부터이고, 카카오톡 상담으로 일정과 범위를 정해요.
+      i: '1'
+      total: '1'
 - pattern: t-sticky
   fields:
     left: 남은 자리<strong>5/5</strong>
