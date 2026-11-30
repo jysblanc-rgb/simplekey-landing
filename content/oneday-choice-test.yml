@@ -24,13 +24,13 @@ sections:
     facts:
     - (자리표시) 결제하기를 누르면 바로 결제 화면으로 넘어가요
     cta: 날짜 고르고 결제하기
-    alts:
-    - kind: line
-      href: https://www.latpeed.com/products/QK5qT
-      label: (자리표시) 1:1로 신청
-    - kind: kakao
+    one:
+      lead: 하루를 통째로 비우기 어렵다면,
+      name: 내 회사에 딱 맞춘 1:1
+      desc: 내 일, 내 속도에 맞춰 위임 전문가가 1:1로 세팅해 드립니다
+      price: 1:1 220만 원~
       href: https://pf.kakao.com/_NxjnPxj/chat
-      label: (자리표시) 카톡 상담
+      cta: 카톡으로 1:1 상담하기 ›
 - pattern: t-choice
   fields:
     tag: (자리표시) 신청 방법
@@ -45,13 +45,14 @@ sections:
       pay:
         href: '#'
         cta: 날짜 고르고 결제하기
-    - kind: link
+    - kind: kakao
       badge: (자리표시) 1:1
       name: (자리표시) 1:1로 바로 신청
       desc: (자리표시) 내 일정에 맞춰 1:1로
-      link:
-        href: https://www.latpeed.com/products/QK5qT
-        cta: (자리표시) 1:1 신청하기
+      price: 220만 원~
+      kakao:
+        href: https://pf.kakao.com/_NxjnPxj/chat
+        cta: 카톡으로 1:1 상담하기
     - kind: kakao
       badge: (자리표시) 상담
       name: (자리표시) 먼저 물어보고 정할게요
@@ -60,3 +61,18 @@ sections:
         href: https://pf.kakao.com/_NxjnPxj/chat
         cta: (자리표시) 카톡 상담하기
     note: (자리표시) 결제 전 궁금한 점은 카톡으로 답해 드려요
+- pattern: t-sticky
+  fields:
+    left: 남은 자리<strong>5/5</strong>
+    btn1: 날짜 고르고 결제하기
+    one: (자리표시) 하루가 어렵다면 <b>1:1 220만 원~</b> · 카톡 상담 ›
+    one_href: https://pf.kakao.com/_NxjnPxj/chat
+    sheet_title: 날짜 고르기
+    sum_label: 결제 금액
+    sum: 99만원
+    next_btn: 다음
+    confirm_title: 주문 확인
+    product: 대표를 위한 AI 위임 클래스
+    agree: 환불 규정을 확인했어요
+    pay_note: 결제는 래피드에서 진행돼요
+    pay_btn: 결제하기

@@ -838,3 +838,14 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 .t-pricebox .alts:empty{display:none}
 .t-pricebox .alts a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;font-size:13.5px;font-weight:800;text-decoration:none;border:1.5px solid var(--tp-line2);color:var(--tp-ink);background:var(--tp-white)}
 .t-pricebox .alts a.kakao{background:var(--tp-kakao);border-color:var(--tp-kakao)}
+/* t-pricebox 1:1 줄: 가격만 보이고 누르면 카톡 채널 (AWC 가격 박스 1:1 칸 참고, 지영님 11/30 15:44) */
+.t-pricebox .one{margin-top:18px;padding-top:16px;border-top:1px dashed var(--tp-line2);text-align:left}
+.t-pricebox .one .ol{margin:0;font-size:13.5px;color:var(--tp-body)}
+.t-pricebox .one .on{margin:2px 0 0;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.4}
+.t-pricebox .one .od{margin:4px 0 0;font-size:13.5px;color:var(--tp-body);line-height:1.5}
+.t-pricebox .one .ob{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;min-height:52px;padding:0 16px;border-radius:12px;background:var(--tp-kakao);color:var(--tp-ink);text-decoration:none}
+.t-pricebox .one .op{font-size:17px;font-weight:900}
+.t-pricebox .one .oc{font-size:14px;font-weight:800;white-space:nowrap}
+/* t-sticky 위 1:1 한 줄 */
+.tp-sticky .one{display:block;max-width:560px;margin:0 auto 8px;padding:7px 12px;border-radius:10px;background:var(--tp-soft);font-size:13px;font-weight:700;color:var(--tp-ink);text-align:center;text-decoration:none}
+.tp-sticky .one b{color:var(--tp-ink);font-weight:900}

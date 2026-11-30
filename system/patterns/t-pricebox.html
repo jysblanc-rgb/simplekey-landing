@@ -10,5 +10,6 @@
   <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)">{{#facts}}<p class="ft">{{{.}}}</p>{{/facts}}</div>
   {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="pricebox">{{cta}}</a>{{/cta}}
   <div class="alts" data-slot="다른 길 두 개(1:1 신청·카톡 상담, 비우면 안 보임)">{{#alts}}<a class="{{kind}}" href="{{href}}" data-od-cta="pricebox-{{kind}}" rel="noopener">{{label}}</a>{{/alts}}</div>
+  {{#one}}<div class="one" data-slot="1:1 줄(가격만 + 누르면 카톡 채널, 비우면 안 보임)">{{#lead}}<p class="ol">{{{lead}}}</p>{{/lead}}<p class="on">{{{name}}}</p>{{#desc}}<p class="od">{{{desc}}}</p>{{/desc}}<a class="ob" href="{{href}}" data-od-kakao="pricebox-one" data-od-cta="pricebox-one" target="_blank" rel="noopener"><span class="op">{{price}}</span><span class="oc">{{cta}}</span></a></div>{{/one}}
 </div></div></div>
 {{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

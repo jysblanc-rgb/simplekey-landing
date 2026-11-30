@@ -66,7 +66,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <ul class="rs" data-slot="회차별 남은 자리(config)"><li data-sid="1212"><b>12/12(토) 회차</b><span class="lf">남은 자리 5/5</span><small class="dl">결제 마감 12/10(목) 밤</small></li></ul>
   <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)"><p class="ft">(자리표시) 결제하기를 누르면 바로 결제 화면으로 넘어가요</p></div>
   <a class="tp-btn" href="" data-sheet="open" data-od-cta="pricebox">날짜 고르고 결제하기</a>
-  <div class="alts" data-slot="다른 길 두 개(1:1 신청·카톡 상담, 비우면 안 보임)"><a class="line" href="https://www.latpeed.com/products/QK5qT" data-od-cta="pricebox-line" rel="noopener">(자리표시) 1:1로 신청</a><a class="kakao" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-cta="pricebox-kakao" rel="noopener">(자리표시) 카톡 상담</a></div>
+  <div class="alts" data-slot="다른 길 두 개(1:1 신청·카톡 상담, 비우면 안 보임)"></div>
+  <div class="one" data-slot="1:1 줄(가격만 + 누르면 카톡 채널, 비우면 안 보임)"><p class="ol">하루를 통째로 비우기 어렵다면,</p><p class="on">내 회사에 딱 맞춘 1:1</p><p class="od">내 일, 내 속도에 맞춰 위임 전문가가 1:1로 세팅해 드립니다</p><a class="ob" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-kakao="pricebox-one" data-od-cta="pricebox-one" target="_blank" rel="noopener"><span class="op">1:1 220만 원~</span><span class="oc">카톡으로 1:1 상담하기 ›</span></a></div>
 </div></div></div>
 
 
@@ -87,14 +88,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="tp-btn" href="#" data-sheet="open" data-od-cta="choice-pay">날짜 고르고 결제하기</a>
     
     
-  </div><div class="op op-link">
+  </div><div class="op op-kakao">
     <span class="bd">(자리표시) 1:1</span>
     <p class="on">(자리표시) 1:1로 바로 신청</p>
     <p class="od">(자리표시) 내 일정에 맞춰 1:1로</p>
+    <p class="opr">220만 원~</p>
     
     
-    <a class="tp-btn line" href="https://www.latpeed.com/products/QK5qT" data-od-cta="choice-link" rel="noopener">(자리표시) 1:1 신청하기</a>
-    
+    <a class="tp-btn kakao" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-cta="choice-kakao" rel="noopener">카톡으로 1:1 상담하기</a>
   </div><div class="op op-kakao">
     <span class="bd">(자리표시) 상담</span>
     <p class="on">(자리표시) 먼저 물어보고 정할게요</p>
@@ -107,6 +108,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="cn" data-slot="아래 작은 안내">(자리표시) 결제 전 궁금한 점은 카톡으로 답해 드려요</p>
 </div></div>
 
+
+</section>
+
+<section id="sticky" class="sec bg-white pad-md" data-pattern="t-sticky">
+<!-- tags: 역할 = 11 신청·리드폼(행동(신청)) · 재료 꼴 = 숫자 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-sticky · 하단 고정 바 + 결제 단계 창: 첫 화면 버튼을 지나면 바가 올라옴(왼쪽 남은 자리 n/5·마감 D-n, 오른쪽 주 버튼 폭 약 67%). 주 버튼(또는 페이지의 [data-sheet=open] 버튼)을 누르면 아래에서 창이 올라와 ① 회차 고르기(회차별 남은 자리, 마감된 회차는 잠김) → ② 주문 확인(상품·회차·값·할부 월 금액·환불 규정 동의 체크) → ③ 결제 화면으로 이동(래피드, 회차별 pay_url). 숫자·주소는 config 진짜 값 (크리투스 K17·K18, 아누아 B2, 메디큐브·무신사 C10, 뷰앤디 G6) -->
+<div class="tp-sticky" data-slot="하단 고정 바">
+  
+  <a class="one" href="https://pf.kakao.com/_NxjnPxj/chat" data-od-kakao="bar-one" data-od-cta="sticky-one" target="_blank" rel="noopener" data-slot="1:1 한 줄(가격 + 카톡, 비우면 안 보임)">(자리표시) 하루가 어렵다면 <b>1:1 220만 원~</b> · 카톡 상담 ›</a>
+  <div class="bt"><div class="info">남은 자리<strong>5/5</strong></div><button type="button" class="b1" data-sheet="open">날짜 고르고 결제하기</button></div>
+</div>
+<div class="tp-sheet" aria-hidden="true"><div class="dim" data-sheet="close"></div><div class="panel" role="dialog" aria-label="날짜 고르기">
+  <i class="grip"></i>
+  <ol class="steps3"><li class="on">회차</li><li>주문 확인</li><li>결제</li></ol>
+  <div class="pg pg1">
+    
+    <p class="st">날짜 고르기</p>
+    <div class="opts"></div>
+    <div class="sum"><span>결제 금액</span><b>99만원</b></div>
+    
+    <button type="button" class="tp-btn go2" disabled>다음</button>
+    
+  </div>
+  <div class="pg pg2" hidden>
+    <p class="st">주문 확인</p>
+    <dl class="ord"><dt>상품</dt><dd>대표를 위한 AI 위임 클래스</dd><dt>회차</dt><dd class="o-round">-</dd><dt>결제 금액</dt><dd>99만원</dd></dl>
+    
+    <label class="agree"><input type="checkbox" class="ag"> <span>환불 규정을 확인했어요</span></label>
+    <p class="tp-fine">결제는 래피드에서 진행돼요</p>
+    <a class="tp-btn go3 off" href="#" data-od-cta="sheet">결제하기</a>
+    <button type="button" class="tp-link back">← 회차 다시 고르기</button>
+  </div>
+</div></div>
 
 </section>
 </main>
