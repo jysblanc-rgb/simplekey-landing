@@ -9,5 +9,6 @@
   <ul class="rs" data-slot="회차별 남은 자리(config)">{{#rounds}}<li data-sid="{{sid}}"><b>{{date}}</b><span class="lf">{{left}}</span><small class="dl">{{dl}}</small></li>{{/rounds}}</ul>
   <div class="fts" data-slot="안내 줄 여러 개(대상·직함·결제 안내)">{{#facts}}<p class="ft">{{{.}}}</p>{{/facts}}</div>
   {{#cta}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="pricebox">{{cta}}</a>{{/cta}}
+  <div class="alts" data-slot="다른 길 두 개(1:1 신청·카톡 상담, 비우면 안 보임)">{{#alts}}<a class="{{kind}}" href="{{href}}" data-od-cta="pricebox-{{kind}}" rel="noopener">{{label}}</a>{{/alts}}</div>
 </div></div></div>
 {{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}

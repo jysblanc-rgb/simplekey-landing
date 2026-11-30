@@ -1,0 +1,62 @@
+# 시험 페이지(세스 디자인 세션 11/30): 가격 박스 아래 다른 길 두 개 + 신청 길 고르기 t-choice. 카피는 자리표시, 카피 세션 판이 오면 바꿈. 공개 X(noindex·메뉴 연결 없음)
+page:
+  slug: oneday-choice-test
+  base: base-product.html
+  nav_cta: 날짜 고르고 결제하기
+  title: 신청 길 고르기 시험 · 심플키
+  description: 시험 페이지
+  extra_css:
+  - /system/tpl.css
+  noindex: true
+sections:
+- pattern: t-pricebox
+  fields:
+    product: 대표를 위한 AI 위임 클래스 (ft. 클로드코드)
+    was: 정가 120만원
+    gen: 1기
+    now: 99만원
+    when: 오전 10시~오후 5시 · 6시간 수업
+    rounds:
+    - date: 12/12(토) 회차
+      left: 남은 자리 5/5
+      dl: 결제 마감 12/10(목) 밤
+      sid: '1212'
+    facts:
+    - (자리표시) 결제하기를 누르면 바로 결제 화면으로 넘어가요
+    cta: 날짜 고르고 결제하기
+    alts:
+    - kind: line
+      href: https://www.latpeed.com/products/QK5qT
+      label: (자리표시) 1:1로 신청
+    - kind: kakao
+      href: https://pf.kakao.com/_NxjnPxj/chat
+      label: (자리표시) 카톡 상담
+- pattern: t-choice
+  fields:
+    tag: (자리표시) 신청 방법
+    main: (자리표시) 나에게 맞는 길을 고르세요
+    sub: (자리표시) 카피 세션 판이 오면 바뀌어요
+    options:
+    - kind: pay
+      badge: (자리표시) 그룹 원데이
+      name: 대표를 위한 AI 위임 클래스
+      desc: (자리표시) 하루 6시간, 5명 소수
+      price: 99만원 <small>월 82,500원</small>
+      pay:
+        href: '#'
+        cta: 날짜 고르고 결제하기
+    - kind: link
+      badge: (자리표시) 1:1
+      name: (자리표시) 1:1로 바로 신청
+      desc: (자리표시) 내 일정에 맞춰 1:1로
+      link:
+        href: https://www.latpeed.com/products/QK5qT
+        cta: (자리표시) 1:1 신청하기
+    - kind: kakao
+      badge: (자리표시) 상담
+      name: (자리표시) 먼저 물어보고 정할게요
+      desc: (자리표시) 카톡으로 편하게 물어보세요
+      kakao:
+        href: https://pf.kakao.com/_NxjnPxj/chat
+        cta: (자리표시) 카톡 상담하기
+    note: (자리표시) 결제 전 궁금한 점은 카톡으로 답해 드려요

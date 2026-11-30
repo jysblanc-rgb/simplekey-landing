@@ -819,3 +819,22 @@ section[data-pattern=t-showcase],section[data-pattern=t-profile],section[data-pa
 /* 비공개 빌드에서만 보이는 「확인 전」 표시(공개 빌드는 이 줄이 있으면 빌드가 멈춘다) */
 .unconf{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;background:#FFE08A;color:#231815;font-size:10px;font-weight:700;line-height:1.5;letter-spacing:0;vertical-align:super;white-space:nowrap;-webkit-text-fill-color:#231815}
 .t-profile .tx{max-width:60%;position:relative;z-index:1}
+/* t-choice 신청 길 고르기(그룹 결제 · 1:1 신청 · 카톡 상담) */
+.t-choice .ch{display:grid;gap:12px;margin-top:18px}
+.t-choice .op{background:var(--tp-white);border:1px solid var(--tp-line2);border-radius:var(--t-r);padding:18px 16px;text-align:left}
+.t-choice .op:first-child{border:2px solid var(--tp-orange)}
+.t-choice .bd{display:inline-block;font-size:12px;font-weight:800;color:var(--tp-orange);background:var(--tp-tint);border-radius:999px;padding:3px 9px}
+.t-choice .op-kakao .bd{color:var(--tp-ink);background:var(--tp-kakao)}
+.t-choice .on{margin:8px 0 4px;font-size:17px;font-weight:800;color:var(--tp-ink);line-height:1.4}
+.t-choice .od{margin:0;font-size:14px;color:var(--tp-body);line-height:1.55}
+.t-choice .opr{margin:8px 0 0;font-size:20px;font-weight:900;color:var(--tp-ink)}
+.t-choice .opr small{font-size:13px;font-weight:700;color:var(--tp-body);margin-left:4px}
+.t-choice .tp-btn{margin-top:14px;width:100%}
+.t-choice .tp-btn.line{background:var(--tp-white);color:var(--tp-ink);border:1.5px solid var(--tp-ink)}
+.t-choice .tp-btn.kakao{background:var(--tp-kakao);color:var(--tp-ink)}
+.t-choice .cn{margin:12px 2px 0;font-size:13px;color:var(--tp-body)}
+/* t-pricebox 아래 다른 길 두 개(1:1·카톡), 비면 안 보임 */
+.t-pricebox .alts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.t-pricebox .alts:empty{display:none}
+.t-pricebox .alts a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;font-size:13.5px;font-weight:800;text-decoration:none;border:1.5px solid var(--tp-line2);color:var(--tp-ink);background:var(--tp-white)}
+.t-pricebox .alts a.kakao{background:var(--tp-kakao);border-color:var(--tp-kakao)}

@@ -1,0 +1,19 @@
+<!-- meta: bg=warm pad=md id=choice -->
+<!-- tags: 역할 = 11 신청·리드폼(행동·신청) · 재료 꼴 = 선택지 카드 · 모든 틀 끝에 next(다리 한 줄) 칸 -->
+<!-- 구획 템플릿 t-choice · 신청 길 고르기(지영님 11/30 15:33 「그룹도 결제하되 1대1 그 항목도 열어서 1대1로도 신청 … 카톡 상담을 할 수도 있게」). 카드 = 꼬리표 → 이름 → 한 줄 → 값(비우면 줄이 안 보임) → 버튼 1. 버튼 종류: pay(이 페이지 결제 시트) · link(다른 상품 결제 주소) · kakao(카톡 상담). 첫 카드만 주황 강조 -->
+<div class="tp t-choice"><span class="tp-type">t-choice 신청 길 고르기</span><div class="tw">
+  {{#tag}}<span class="tp-pill pill-s">{{tag}}</span>{{/tag}}
+  {{#main}}<h2 class="tp-h" data-slot="메인 한 줄">{{{main}}}</h2>{{/main}}
+  {{#sub}}<p class="tp-sub" data-slot="서브 한 줄">{{{sub}}}</p>{{/sub}}
+  <div class="ch" data-slot="선택지 카드(2~3개)">{{#options}}<div class="op op-{{kind}}">
+    {{#badge}}<span class="bd">{{badge}}</span>{{/badge}}
+    <p class="on">{{name}}</p>
+    {{#desc}}<p class="od">{{{desc}}}</p>{{/desc}}
+    {{#price}}<p class="opr">{{{price}}}</p>{{/price}}
+    {{#pay}}<a class="tp-btn" href="{{href}}" data-sheet="open" data-od-cta="choice-pay">{{cta}}</a>{{/pay}}
+    {{#link}}<a class="tp-btn line" href="{{href}}" data-od-cta="choice-link" rel="noopener">{{cta}}</a>{{/link}}
+    {{#kakao}}<a class="tp-btn kakao" href="{{href}}" data-od-cta="choice-kakao" rel="noopener">{{cta}}</a>{{/kakao}}
+  </div>{{/options}}</div>
+  {{#note}}<p class="cn" data-slot="아래 작은 안내">{{{note}}}</p>{{/note}}
+</div></div>
+{{#next}}<div class="tp-next" data-slot="다리 한 줄(다음 구획 예고)"><i class="tp-line"></i><p>{{{next}}}</p></div>{{/next}}
