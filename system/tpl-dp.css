@@ -9,7 +9,7 @@
 
 /* --- t-demo : crs6 순서 + 이상한 s02 흐르는 줄 + crs3 카드 --- */
 .t-demo{overflow:hidden}
-.t-demo .dm-mqs{display:flex;flex-direction:column;gap:8px;margin-top:28px}               /* crs6 칩 줄 간격 6~8 */
+.t-demo .dm-mqs{display:flex;flex-direction:column;gap:8px;margin-top:48px}               /* crs6 칩 줄 간격 6~8 */
 .t-demo .dm-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .t-demo .dm-trk{display:flex;gap:6px;width:max-content;animation:dm-l 38s linear infinite}
 .t-demo .dm-mq.r .dm-trk{animation-name:dm-r;animation-duration:32s}
