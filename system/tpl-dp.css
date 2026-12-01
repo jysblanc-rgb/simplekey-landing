@@ -44,8 +44,8 @@
 .t-worry .wr-big{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:12px}
 
 /* --- t-turn : crs18 --- */
-.t-turn .tn-s{font-size:var(--t-sub);line-height:1.55;color:var(--text-on-dark-sub)}
-.t-turn .tn-m{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark);margin-top:28px}
+.t-turn .tn-s{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark)}
+.t-turn .tn-m{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark);margin-top:28px}
 .t-turn .tn-h{font-size:var(--t-main);line-height:1.42;font-weight:800;color:var(--text-on-dark);margin-top:10px}
 .t-turn .tn-h .big{display:block;font-size:var(--t-word);line-height:1.2;color:var(--tp-orange);margin:6px 0}   /* crs18 셋째 줄만 크게 강조색 */
 .t-turn .tn-t{font-size:var(--t-sub);line-height:1.55;color:var(--text-on-dark-sub);margin-top:28px}
@@ -68,10 +68,11 @@
 .t-case2 .c2+.c2{margin-top:96px}                     /* crs9→crs10 조각 사이 빈칸(아래 114+위 127) 범위 아래쪽 */
 .t-case2 .c2-lab{display:inline-block;font-size:var(--t-body);font-weight:700;color:var(--text-on-dark);padding:2px 14px;border-left:2px solid var(--tp-orange);border-right:2px solid var(--tp-orange)}   /* crs9 대괄호 이름표 */
 .t-case2 .c2-pre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark);margin-top:30px}
+.t-case2 .c2-big{font-size:var(--t-word);line-height:1.2;font-weight:900;color:var(--tp-orange);margin-top:4px}
 .t-case2 .c2-main{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:8px}
 .t-case2 .c2-shot{margin:32px auto 0;max-width:340px;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
 .t-case2 .c2-shot img{display:block;width:100%;height:auto}
 .t-case2 .c2-vl{display:block;width:1px;height:80px;background:var(--text-on-dark);opacity:.35;margin:64px auto 40px}
-.t-case2 .c2-endpre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark-sub)}
+.t-case2 .c2-endpre{font-size:var(--t-main);line-height:1.38;color:var(--text-on-dark)}
 .t-case2 .c2-end{font-size:var(--t-main);line-height:1.38;font-weight:400;color:var(--text-on-dark);margin-top:8px}
 .t-case2 .c2-end b{font-weight:900}

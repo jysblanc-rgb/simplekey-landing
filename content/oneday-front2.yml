@@ -101,7 +101,7 @@ sections:
     - 'no': '12'
       nm: 보고서 작성
       ds: 보고서가 자동으로 써짐
-      want: 화면 준비 중
+      want: ' '
     - 'no': '13'
       nm: 타깃 리서치
       ds: 누구에게 팔지 리서치를 한 장으로 정리
@@ -114,11 +114,11 @@ sections:
     - 'no': '15'
       nm: 광고 캠페인 세팅
       ds: 메타 광고 관리자에 캠페인과 소재 세팅
-      want: 화면 준비 중
+      want: ' '
     - 'no': '16'
       nm: 광고 예산 관리
       ds: 광고 예산을 보며 운영하는 화면
-      want: 화면 준비 중
+      want: ' '
     - 'no': '17'
       nm: 세금계산서 매월 자동 발행
       ds: 매월 세금계산서 자동 발행
@@ -169,12 +169,15 @@ sections:
   fields:
     items:
     - lab: 포트린 대표님
-      pre: 넘기는 법만 배우고 <span class="acc">12일 뒤,</span>
+      pre: 넘기는 법만 배우고
+      big: 12일 뒤,
       main: 재고·주문·CS·SNS를<br>스스로 넘겼습니다
       img: /assets/oneday/review-portrin.jpg
       alt: 포트린 대표님 인터뷰 화면
     - lab: 비○○슨 대표님
-      main: 경력자 직원 <span class="acc">2명</span> 채용을<br>접을 만큼 일을 넘겼습니다
+      pre: 경력자 직원
+      big: 2명
+      main: 채용을 접을 만큼<br>일을 넘겼습니다
       img: /assets/oneday/review-b-kakao-top.jpg
       alt: 비○○슨 대표님 카톡 후기
     endpre: 영역마다 수백만 원 내는 대신
