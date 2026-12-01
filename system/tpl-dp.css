@@ -92,3 +92,107 @@
 .t-demo .dm-pill::after{content:"";position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);border:10px solid transparent;border-bottom:0;border-top-color:var(--tp-tint)}   /* 핏크닉 fc1s1 말풍선 꼬리 */
 /* 12/01 17:08 지영님 「간격 왤케 좁아 위아래」: 말풍선→제목 40 · 제목 줄 사이 넓힘 · 제목→카드 56 · 카드→칩 48 · 칩→끝줄 72 (묶음 사이 48 이상 규칙) */
 .t-demo .dm-h{margin-top:40px;line-height:1.5}.t-demo .dm-h b{margin:10px 0 12px}.t-demo .dm-sw{margin-top:56px}.t-demo .dm-mqs{margin-top:48px}.t-demo .dm-tail{margin-top:72px}.t-demo .dm-tl{margin-bottom:18px}.t-demo .dm-tb{line-height:1.55}
+/* 12/01 17:08 「말풍선 너무 커」: 서브 18 → 본문 16, 안쪽 여백 줄임 */
+.t-demo .dm-pill{padding:7px 16px;font-size:var(--t-body);margin-bottom:12px}
+/* ============ 12/01 앞 1/3 (작업자, detail-page-design) ============ */
+/* t-case2 확장: ## 5 후기 · ## 8 사례 — crs9 순서 + crs14 큰 결과 + 3535_00 캡처 아래 띠 */
+.t-case2 .c2-lab{line-height:1.5;padding:4px 14px}
+.t-case2 .c2-big{margin-top:8px}
+.t-case2 .c2-big small{font-size:var(--t-main);font-weight:800;color:var(--text-on-dark);margin-left:4px}
+.t-case2 .c2-shot.dash{border:2px dashed rgba(232,114,0,.75);border-radius:12px;padding:6px;background:rgba(255,255,255,.04);box-shadow:none;margin-top:36px}   /* crs9·crs14 점선 테두리(하늘색 → 강조색), 큰 줄 → 캡처 약 35 */
+.t-case2 .c2-shot.dash img{border-radius:6px}
+.t-case2 .c2-q{margin:8px 0 0;padding:12px 14px;background:var(--tp-white);color:var(--tp-ink);border-radius:8px;font-size:var(--t-body);font-weight:700;line-height:1.5;text-align:center;word-break:keep-all}   /* 3535_00 확대 띠 = 그림 밑(B4) */
+.t-case2 .c2-q+.c2-q{margin-top:6px}
+.t-case2.one .c2{padding-top:8px}
+/* t-pain 1-1 — fc5s3 + crs13 */
+.t-pain .pn-fig{display:block;width:120px;height:120px;margin:0 auto 22px}            /* crs13 이모지 45 → fc5s3 사이렌 130 사이, 감정 자리라 크게 */
+.t-pain .pn-lead{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin:0 0 10px}
+.t-pain .pn-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin:0}
+.t-pain .pn-hand{font-size:var(--t-main);color:rgba(255,255,255,.82);margin:10px 0 0}
+.t-pain .pn-dots,.t-fr .fr-dots{display:block;width:6px;height:60px;margin:30px auto;background:radial-gradient(circle,rgba(255,255,255,.55) 2.5px,transparent 3px) 0 0/6px 20px repeat-y}   /* fc5s3 점 3개 · crs68 점 3개 */
+.t-pain .pn-worries p{margin:0 0 12px;font-size:var(--t-sub);line-height:1.5;font-weight:700;word-break:keep-all}
+.t-pain .pn-worries p:nth-child(1){color:#fff}.t-pain .pn-worries p:nth-child(2){color:rgba(255,255,255,.55)}.t-pain .pn-worries p:nth-child(3){color:rgba(255,255,255,.35)}   /* fc5s3 글자색 3단계 */
+.t-pain .pn-end{margin:48px 0 0;font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);word-break:keep-all}.t-pain .pn-end em{font-style:normal;color:var(--accent)}
+/* t-fr 새 줄 종류 */
+.t-fr .tp-hand{font-weight:400}
+.bg-dark .t-fr .ln.tp-hand{color:rgba(255,255,255,.85)}
+.t-fr .dot2{position:relative;display:inline-block}.t-fr .dot2::before{content:"• •";position:absolute;left:0;right:0;top:-.55em;text-align:center;font-size:.5em;letter-spacing:.2em;color:var(--accent);font-family:Pretendard,sans-serif}   /* crs13 핵심어 위 점 2개 */
+.t-fr .fr-emoimg{display:block;width:96px;height:96px;margin:0 auto 14px}
+.t-fr .fr-x{display:flex;gap:12px;align-items:flex-start;max-width:340px;margin:0 auto 10px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.06);text-align:left;font-size:var(--t-body);line-height:1.5;color:var(--text-on-dark-sub);word-break:keep-all}
+.t-fr .fr-x i{flex:none;font-style:normal;font-weight:900;color:#D9342B;line-height:1.5}
+.t-fr .fr-x span{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.35)}   /* 핏크닉 F12 착각 카드 ✕ */
+.t-fr .fr-shot{margin:0 auto 16px;max-width:320px;border:2px dashed rgba(232,114,0,.8);border-radius:12px;padding:6px;background:var(--tp-white)}
+.t-fr .fr-shot img{display:block;width:100%;height:auto;border-radius:6px}   /* crs69·70 물결 테두리 + 볼 줄 네모 */
+.t-fr .fr-v{margin:0 -4px;border-radius:14px;overflow:hidden;background:#000}.t-fr .fr-v video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.t-fr .fr-chip{display:inline-block;margin:0 3px 8px;padding:8px 14px;border-radius:999px;font-size:var(--t-label);font-weight:700;background:var(--tp-white);color:var(--tp-ink);box-shadow:inset 0 0 0 1px var(--tp-line2)}   /* crs6 칩 */
+.t-fr .fr-strip{overflow:hidden;margin:0 -24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.t-fr .fr-trk{display:flex;gap:10px;width:max-content;animation:dm-l 40s linear infinite}
+.t-fr .fr-trk figure{margin:0;flex:none;width:220px}.t-fr .fr-trk img{display:block;width:220px;height:150px;object-fit:cover;border-radius:10px}
+.t-fr .fr-trk figcaption{margin-top:6px;font-size:var(--t-label);color:var(--text-body);text-align:center}
+@media (prefers-reduced-motion:reduce){.t-fr .fr-trk{animation:none}}
+.t-fr .pl-o .fr-pill{background:none;color:var(--text-on-dark-sub);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);font-size:var(--t-label);font-weight:700}   /* CCFM 05 테두리 알약 */
+.t-fr .qt{font-family:"Nanum Myeongjo","Noto Serif KR",serif}
+.t-fr .qmk{display:block;font-size:var(--t-word);line-height:.6;color:var(--accent);font-family:Georgia,serif;margin-bottom:6px}   /* CCFM 05 큰 따옴표 */
+#s10b{background:radial-gradient(ellipse 60% 55% at 50% 58%,rgba(255,255,255,.16),transparent 70%),var(--bg-dark)}   /* crs19 스포트라이트 */
+/* t-host 10-1 — crs20 */
+.t-host .hs-pre{font-size:var(--t-body);line-height:1.6;color:var(--tp-body);margin:0;word-break:keep-all}
+.t-host .hs-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--tp-ink);margin:14px 0 0;word-break:keep-all}.t-host .hs-h em{font-style:normal;color:var(--accent)}
+.t-host .hs-ph{width:220px;height:220px;margin:28px auto 0;border-radius:50%;overflow:hidden;background:var(--tp-orange)}.t-host .hs-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}   /* crs20 동그란 사진 폭 56% */
+.t-host .hs-card{list-style:none;margin:-18px auto 0;padding:22px 18px 16px;max-width:340px;background:var(--tp-white);border-radius:16px;box-shadow:0 10px 26px rgba(35,24,21,.1);text-align:left;position:relative}
+.t-host .hs-card li{font-size:var(--t-body);line-height:1.5;color:var(--tp-ink);padding:10px 0;word-break:keep-all}.t-host .hs-card li+li{border-top:1px solid var(--tp-line)}.t-host .hs-card b{color:var(--accent)}
+/* t-firms ## 11 — crs18 제목 + crs22 카드 */
+.t-firms .fm-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin:0;word-break:keep-all}.t-firms .fm-h em{font-style:normal;color:var(--accent)}
+.t-firms .fm-list{display:grid;gap:12px;margin-top:48px;text-align:left}
+.t-firms .fm{display:flex;gap:14px;align-items:center;padding:16px;border-radius:14px;background:rgba(255,255,255,.06)}
+.t-firms .fm-logo{flex:none;width:76px;height:44px;border-radius:8px;background:var(--tp-white);display:grid;place-items:center;padding:4px 6px}.t-firms .fm-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.t-firms .fm-who{margin:0;font-size:var(--t-label);line-height:1.45;color:var(--text-on-dark-sub);word-break:keep-all}
+.t-firms .fm-res{margin:4px 0 0;font-size:var(--t-sub);line-height:1.45;font-weight:800;color:var(--text-on-dark);word-break:keep-all}.t-firms .fm-res em{font-style:normal;color:var(--accent)}
+.t-firms .fm-q{margin:6px 0 0;font-size:var(--t-label);line-height:1.5;color:var(--text-on-dark-sub)}
+.t-fr .ln small{font-size:var(--t-main);font-weight:800;margin-left:2px}   /* crs4 「의」처럼 꼬리말은 작게 같은 줄 */
+.bg-warm .t-fr .fr-dots,.bg-white .t-fr .fr-dots{background-image:radial-gradient(circle,var(--tp-orange) 2.5px,transparent 3px)}
+.t-host .hs-card b{color:var(--tp-ink);font-weight:800}
+.t-case2 .c2-shot.dash{max-width:290px}   /* crs9 캡처 폭 56~72% → 글:그림 비율 맞춤(B9) */
+.t-case2 .c2-q{padding:10px 12px}
+.t-fr .fr-x span{text-decoration:none;color:var(--text-on-dark)}
+#s1-3c .fr-cmp{margin-top:20px;padding:18px 12px;border-radius:14px;background:rgba(255,255,255,.06);gap:12px}#s1-3c .fr-cmp .s16{font-size:var(--t-sub);text-decoration:line-through;opacity:.7}#s1-3c .fr-cmp .s26{font-size:var(--t-word)}#s1-3c .fr-cmp .s20{font-size:var(--t-main)}   /* crs38 빙산 대비 = 작은 것 vs 큰 것 */
+.t-fr .fr-shotrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scrollbar-width:none;align-items:flex-start}.t-fr .fr-shotrow::-webkit-scrollbar{display:none}
+.t-fr .fr-shotrow .fr-shot{flex:0 0 70%;margin:0;scroll-snap-align:center}   /* 옆 캡처는 30% 보이게(B5 기준) */
+.t-host .hs-ph{background:var(--tp-tint)}.t-host .hs-ph img{object-fit:cover;object-position:50% 0;transform:translateY(14px)}   /* crs20 색 원 + 누끼 */
+.t-firms .fm-logo{width:84px;height:48px;padding:6px 8px}
+/* 지적 기준표 B8: 제목 → 다음 덩어리(그림·카드·띠) 48 이상 (지영님 12/01 15:17) */
+.t-case2 .c2-shot,.t-case2 .c2-shot.dash{margin-top:48px}
+.t-fr .fr-r:has(.fr-n),.t-fr .fr-r:has(.fr-strip),.t-fr .fr-shotrow,.t-fr .fr-r:has(.fr-cmp),.t-fr .fr-r:has(.fr-shot){margin-top:48px}
+.t-host .hs-ph{margin-top:48px}
+.t-fr .fr-shot{max-width:300px;margin:0 auto 28px}
+.t-fr .fr-q{margin:6px -6px -6px;padding:10px 12px;background:var(--tp-ink);color:var(--tp-white);border-radius:0 0 10px 10px;font-size:var(--t-body);font-weight:700;line-height:1.5;text-align:center;word-break:keep-all}   /* 3535_00 확대 띠 = 그림 밑(B4) */
+/* 손글씨(강조규칙 손글씨 절): 1-1 속마음 = 서브 18 자리 → 26 흰색 / 1-2 말풍선 속마음 = 본문 16 자리 → 한 단계 위 (세스 17:4x 검수) */
+.t-pain .pn-hand{color:#fff;font-size:var(--t-main)}
+.t-worry .wr-b.tp-hand{font-size:var(--t-lead);line-height:1.35;padding:10px 16px}
+/* 나눔펜 글자 높이가 같은 px 프리텐다드의 약 70%라 26으로도 안 읽힘(12/01 390 캡처 실측) → 확정 단계 안에서 한 칸 더: 1-1 44, 1-2 말풍선 26 */
+.t-pain .pn-hand{font-size:var(--t-word);line-height:1.2;margin-top:12px}
+.t-worry .wr-b.tp-hand{font-size:var(--t-main);line-height:1.3}
+/* 12/01 17:53·17:55 지영님 지적 반영 */
+.t-demo .dm-h{font-size:var(--t-word);font-weight:900;line-height:1.22;letter-spacing:-.03em}   /* 둘레 줄 44 (레퍼런스 히어로 둘레 줄도 큰 제목급: 핏크닉 fc1s1 「2주 만에 광고비 0원」 폭 85%) */
+.t-demo .dm-h b{font-size:var(--t-hero);line-height:1.15;margin:8px 0 6px;letter-spacing:-.03em}
+.t-demo .dm-ch{margin:56px 0 0;font-size:var(--t-sub);font-weight:700;color:var(--text-on-dark-sub);text-align:center}.t-demo .dm-ch+.dm-sw{margin-top:16px}   /* crs3 카드 위 머리 띠 = 이어 붙이기 18 */
+.t-demo .dm-st{list-style:none;margin:20px auto 0;padding:6px 20px;max-width:342px;border-radius:16px;background:rgba(255,255,255,.07);text-align:left}
+.t-demo .dm-st li{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2px 10px;padding:16px 0}.t-demo .dm-st li+li{border-top:1px solid rgba(255,255,255,.12)}
+.t-demo .dm-st .k{grid-column:1;font-size:var(--t-body);color:var(--text-on-dark-sub)}
+.t-demo .dm-st b{grid-column:1/3;font-size:var(--t-word);line-height:1.1;font-weight:900;color:var(--accent);letter-spacing:-.02em}
+.t-demo .dm-st .s{grid-column:1/3;font-size:var(--t-sub);font-weight:700;color:var(--text-on-dark)}   /* crs20 숫자 카드: 이름 작게 → 값 크게 강조색 */
+/* 확대 칸: 3535_00 노란 칸 확대 + crs9 확대 조각 → 캡처 끝에 겹쳐 크게 */
+.t-case2 .c2-zm,.t-fr .fr-zm{position:relative;z-index:2;margin:-30px auto 0;max-width:318px;padding:14px 14px;background:var(--tp-white);color:var(--tp-ink);border:3px solid var(--tp-orange);border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.4);font-size:var(--t-sub);font-weight:700;line-height:1.45;text-align:center;word-break:keep-all}
+.t-case2 .c2-zm b,.t-fr .fr-zm b{font-weight:900;background:linear-gradient(transparent 55%,rgba(232,114,0,.28) 55%)}
+.t-case2 .c2-zm+.c2-zm,.t-fr .fr-zm+.fr-zm{margin-top:10px}
+.t-case2 .c2-shot video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.t-fr .fr-shotw{margin:0 auto 36px;max-width:320px}.t-fr .fr-shotw .fr-shot{margin:0 auto}
+.t-demo .dm-st li{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px}.t-demo .dm-st .k{flex:0 0 100%}.t-demo .dm-st .s{white-space:nowrap}
+.t-case2 .c2-shot.dash{padding-bottom:40px}.t-fr .fr-shot{padding-bottom:40px}   /* 확대 칸이 캡처 형광펜 줄을 덮지 않게 겹치는 자리는 테두리 안 빈칸 */
+/* 12/01 세스 검수 2차 */
+.t-demo .dm-sw{gap:48px}   /* B5: 멈췄을 때 옆 카드 0% (카드 342 + 양옆 24 여백 → 간격 48이면 이웃이 화면 밖) */
+.t-firms .fm{display:grid;grid-template-columns:84px 1fr;column-gap:12px;row-gap:8px;align-items:center}.t-firms .fm-tx{display:contents}.t-firms .fm-who{grid-column:2}.t-firms .fm-res,.t-firms .fm-q{grid-column:1/3;margin:0}
+.t-firms .fm:not(:has(.fm-logo)) .fm-who{grid-column:1/3}   /* 결과 줄은 카드 전체 폭(약 310) = 서브 17자 줄바꿈 */
+#s1-3c .fr-cmp{align-items:center;gap:14px;padding:22px 12px}
+#s1-3c .fr-cmp .s16{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.08);font-size:var(--t-sub);text-decoration:none;opacity:1;color:var(--text-on-dark-sub)}
+#s1-3c .fr-cmp .s20{display:grid;place-items:center;width:150px;height:150px;border-radius:50%;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-main);font-weight:900;line-height:1.25;text-align:center;padding:10px;word-break:keep-all}   /* crs38 빙산: 보이는 작은 것(새 툴) < 아래 큰 것(일을 넘기는 법) = 원 크기로 대비 */
+#s1-3c .fr-cmp .s20{width:160px;height:160px}

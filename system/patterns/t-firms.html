@@ -1,0 +1,7 @@
+<!-- meta: bg=dark pad=lg id=firms -->
+<!-- tags: 역할 = 05 신뢰 + 07 증거 · 재료 꼴 = 회사 카드 반복 · 그룹 원데이 ## 11(12/01 detail-page-design) -->
+<!-- 구획 템플릿 t-firms · 빌린 패턴: ① 큰 제목 3줄, 마지막 줄만 강조색 = 크리투스 crs18(refs/slices/cr/crs18.jpg) ② 같은 틀 카드 반복(그림 → 제목 → 증거) = 크리투스 crs22(refs/slices/cr/crs22.jpg, 번호 원 대신 회사 로고) ③ 숫자·결과 낱말만 강조색 = 00 공통 원칙 1번. 로고가 없으면 칸이 안 보이고 이름만 -->
+<div class="tp t-firms tp-c"><div class="tw">
+<h2 class="fm-h">{{{head}}}</h2>
+<div class="fm-list">{{#items}}<article class="fm">{{#logo}}<span class="fm-logo"><img src="{{logo}}" alt="" loading="lazy"></span>{{/logo}}<div class="fm-tx"><p class="fm-who">{{{who}}}</p><p class="fm-res">{{{res}}}</p>{{#q}}<p class="fm-q">{{{q}}}</p>{{/q}}</div></article>{{/items}}</div>
+</div></div>

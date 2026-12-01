@@ -1,13 +1,14 @@
-# detail-page-design 3구획 시험 빌드(12/01). 확정본 ## 2 · 1-2 · 1-3b. 손으로 쓴 yml(copy2yml은 t-fr 이전 틀 기준이라 새 틀 칸을 못 만듦). 공개 X
+# detail-page-design 앞 1/3 시험 빌드(12/01). 확정본 ## 1 ~ ## 11. 손으로 쓴 yml(copy2yml은 t-fr 이전 틀 기준이라 새 틀 칸을 못 만듦). 판단표 = ~/simplekey-work/group-workshop/oneday-front2-판단표-1201.md. 공개 X
 page:
   slug: oneday-front2
   base: base-product.html
   nav_cta: 날짜 고르고 결제하기
-  title: 그룹 원데이 상세페이지 3구획 시험판 · 심플키
-  description: detail-page-design 3구획(## 2 · 1-2 · 1-3b) 시험 빌드 (비공개)
+  title: 그룹 원데이 상세페이지 앞 1/3 시험판 · 심플키
+  description: 'detail-page-design 앞 1/3(## 1 ~ ## 11) 시험 빌드 (비공개)'
   extra_css:
   - /system/tpl.css
   - /system/tpl-dp.css
+  - /system/tpl-hand.css
   noindex: true
 sections:
 - pattern: t-demo
@@ -44,7 +45,6 @@ sections:
     - 코딩 1도 몰랐던 대표님들이
     head: AI 직원으로<br><b>하루 4시간</b>삭제한 방법!
     tail_lead: 수많은 대표님들이 지금도
-    tail: '<b>알아서 일하는 AI 팀</b>을 만들고<br>인건비 수천만 원을<br>절약하고 있습니다'
     cards:
     - nm: 문의 관리 대시보드
       ds: 카톡·인스타·네이버 문의가 시트로 쌓이고 답변 초안이 붙음
@@ -63,7 +63,7 @@ sections:
       vid: /assets/oneday/demo-contract-review-c.mp4
       poster: /assets/oneday/demo-contract-review-c.jpg
     - nm: 콘텐츠 주제 뽑기
-      ds: 「11월 콘텐츠 주제 뽑아줘」, 노션에 카드 13개
+      ds: 11월 콘텐츠 주제 뽑아줘 한마디에 노션 카드 13개
       vid: /assets/oneday/demo-topics-c.mp4
       poster: /assets/oneday/demo-topics-c.jpg
     - nm: 3채널 글 동시 작성
@@ -106,6 +106,73 @@ sections:
     - nm: 세금계산서 매월 자동 발행
       ds: 매월 세금계산서 자동 발행
       img: /assets/oneday/demo-tax-invoice-c.jpg
+    cardhead: AI 직원이 실제로 해낸 일들
+    stat_on: 1
+    stats:
+    - k: 알아서 일하는
+      v: AI 팀을
+      s: 만들고
+    - k: 인건비
+      v: 수천만 원을
+      s: 절약하고 있습니다
+- pattern: t-case2
+  bg: dark
+  id: s5-1
+  pad: lg
+  fields:
+    items:
+    - lab: AI 자동화가 막막하기만 했던<br>마케팅 회사 대표
+      pre: 심플키를 만나고
+      big: 하루 만에 해결
+      img: /assets/oneday/m/k5-goodfeel.jpg
+      alt: 굿필마케팅 대표님 카톡 후기
+      dash: 1
+      z:
+      - 어디서부터 해야 하는 건지<br>감이 안 오고 막막했습니다
+      - 오늘 심플키 만나고<br><b>4시간 만에 해결</b>됐습니다
+- pattern: t-case2
+  bg: dark
+  id: s5-2
+  pad: lg
+  fields:
+    items:
+    - lab: 클로드를 깔아만 놨던<br>1인 이커머스 대표
+      pre: 깔아만 놨던 클로드에게
+      big: 반복 업무를<br>맡기기 시작
+      alt: 1인 이커머스 대표님 미팅 영상 후기
+      dash: 1
+      vid: /assets/oneday/m/portrin-clip-delegate.mp4
+      poster: /assets/oneday/m/portrin-clip-delegate.jpg
+      z:
+      - 반복 업무는 당연히<br><b>클로드에게 맡겨야</b> 합니다
+- pattern: t-case2
+  bg: dark
+  id: s5-3
+  pad: lg
+  fields:
+    items:
+    - lab: 직원 없이 혼자 일하던<br>1인 커머스 대표
+      pre: 직원 없이 혼자였는데
+      big: 일 맡길 직원이<br>생겼다
+      img: /assets/oneday/m/k5-bison.jpg
+      alt: 1인 커머스 대표님 카톡 후기
+      dash: 1
+      z:
+      - 능력 있는 <b>경력자 직원 2~3명</b><br>데리고 있는 것 같아요
+      - 1인임에도 사업 확장을<br>할 여유가 생겼습니다
+- pattern: t-pain
+  bg: dark
+  id: s1-1
+  pad: lg
+  fields:
+    fig: /assets/oneday/emo-siren-3d.png
+    lead: 하지만 대표님은요?
+    head: AI, 다들 쓴다는데
+    hand: 나만 제대로<br>못 쓰는 것 같죠?
+    worries:
+    - 클로드도 깔았는데<br>이렇게 쓰는 게 맞는지 모르겠고
+    - 옆 회사는<br>“우리 싹 다 AI로 자동화했어”라는데
+    end: 나만 뒤처지는 것 같아<br><em>불안</em>하시죠?
 - pattern: t-worry
   bg: dark
   id: s1-2
@@ -115,12 +182,98 @@ sections:
     head: 또 새로 나왔다고?
     bubbles:
     - 이것도 배워야 하나?
-    - 지난달 배운 건 벌써 옛날 거라는데...
-    - 다 따라가다간 정작 내 일은 언제 하지...
+    - 지난달 배운 건<br>벌써 옛날 거라는데...
+    - 다 따라가다간<br>정작 내 일은 언제 하지...
     mid: 그렇게 오늘도
     pill: 업무에 치여서
     big: 하루를 마감합니다
     fig: /assets/oneday/emo-facepalm-3d.png
+- pattern: t-fr
+  bg: dark
+  id: s1-2b
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 발 빠른 대표님들은 이미
+        c: s26 w8
+      - t: AI에게 일을 넘기고 있습니다
+        c: s26 w8
+    - k: fr-stack
+      stack:
+      - img: /assets/oneday/news/1-newsis.png?v=4
+        alt: 뉴시스 기사 "직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증
+      - img: /assets/oneday/news/2-newspim.png?v=4
+        alt: 뉴스핌 기사 "AI직원 35명 고용 '무인 부서'…한달 '인건비' 단돈 300만원"
+      - img: /assets/oneday/news/3-yonhap.png?v=4
+        alt: 연합뉴스 기사 [AI프리즘] 오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"
+    - vl: 1
+    - ln:
+      - t: 격차는 벌어지는<br>중입니다
+        c: s44 w9 a
+- pattern: t-fr
+  bg: dark
+  id: s1-23
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 그래서 더 배우는데도
+        c: s18 m
+    - ln:
+      - t: '''이렇게 많이 배우는데<br>왜 내 일은 그대로지?'''
+        c: s44 tp-hand
+    - vl: 1
+    - ln:
+      - t: 이유는
+        c: s18 m
+      - t: 처음부터 이렇게<br>믿었기 때문입니다
+        c: s26 w8
+- pattern: t-fr
+  bg: dark
+  id: s1-3a
+  pad: lg
+  fields:
+    rows:
+    - xs:
+      - 새 툴이 나오면 그것부터 배워야 한다
+      - 남들 하는 자동화는 나도 다 따라 해야 한다
+      - 터미널 띄우고 코딩까지 알아야 제대로 쓴다
+    - vl: 1
+    - emoimg: /assets/oneday/emo-no-3d.png
+    - k: tight
+      ln:
+      - t: 전부
+        c: s26 w8
+    - ln:
+      - t: 틀렸습니다!
+        c: s44 w9 a
+- pattern: t-fr
+  bg: dark
+  id: s1-3c
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 넘기는 법을 모르면<br>툴이 바뀔 때마다 처음부터
+        c: s18 m
+    - ln:
+      - t: 알면 어떤 툴이 와도<br>일은 넘어갑니다
+        c: s26 w8
+    - vl: 1
+    - k: tight
+      ln:
+      - t: AI에게 일을 맡길 때 결과를 가르는 건
+        c: s18 m
+      - t: AI 기술이 아닌
+        c: s18
+    - ln:
+      - t: 위임 역량입니다!
+        c: s44 w9 a
+    - cmp:
+        l: 새 툴
+        r: 일을 넘기는 법
 - pattern: t-turn
   bg: dark
   id: s1-3b-1
@@ -129,6 +282,7 @@ sections:
     sub: 먼저 해 본 대표님들은
     mid: 일마다 따로 자동화를 배운 게 아닙니다
     head: AI 직원에게 일을 넘기는 법<br><b>하나만</b> 배웠습니다
+    tail: 그런데 스스로 이것도,<br>저것도 넘기기 시작했어요
 - pattern: t-vsone
   bg: warm
   id: s1-3b-2
@@ -151,14 +305,249 @@ sections:
   pad: lg
   fields:
     items:
-    - lab: 포트린 대표님
+    - lab: 이커머스 대표님
       pre: 넘기는 법만 배우고 12일 뒤,
       main: 재고·주문·CS·SNS를<br>스스로 넘겼습니다
       img: /assets/oneday/review-portrin.jpg
       alt: 포트린 대표님 인터뷰 화면
-    - lab: 비○○슨 대표님
+    - lab: 커머스 대표님
       main: 경력자 직원 <b>2명</b> 채용을<br>접을 만큼 일을 넘겼습니다
-      img: /assets/oneday/review-b-kakao-top.jpg
-      alt: 비○○슨 대표님 카톡 후기
     endpre: 영역마다 수백만 원 내는 대신
     end: <b>넘기는 법</b><br><b>한 번</b>이면 됩니다
+- pattern: t-fr
+  bg: dark
+  id: s1-4a
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: AI를 쓰는 건 출발점일 뿐입니다.
+        c: s18 m
+    - ln:
+      - t: 중요한 건, 내 일이<br>'<em>실제로 넘어가느냐</em>'입니다.
+        c: s26 w5
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 직원에게도, AI에게도 일을 넘기는 공식
+        c: s18 m
+    - k: tight
+      ln:
+      - t: 상위 1% 대표들의
+        c: s26 w8
+    - ln:
+      - t: 위임 공식
+        c: s54 w9 a
+- pattern: t-fr
+  bg: dark
+  id: s1-4b
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 정말 넘어가냐고요?
+        c: s44 tp-hand
+    - k: tight
+      ln:
+      - t: 이 공식으로 일을 넘긴 대표님들의 이야기
+        c: s18 m
+    - ln:
+      - t: 그대로 보여 드립니다
+        c: s26 w8
+    - dots: 1
+- pattern: t-fr
+  bg: warm
+  id: s6
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 심플키를 만난
+        c: s26 w8
+    - k: tight
+      ln:
+      - t: 대표님들의 후기
+        c: s44 w9 a
+    - ln:
+      - t: 모두 카톡으로 직접 남겨 주신 말입니다
+        c: s16 m
+    - dots: 1
+    - shots:
+      - img: /assets/oneday/m/k6-probel.jpg
+        alt: 구강용품 브랜드 대표님 카톡 후기
+        q: 1월에 7억, 2월에 7.5억 했습니다
+      - img: /assets/oneday/m/k6-beauty.jpg
+        alt: A뷰티 커머스 대표님 카톡 후기
+        q: 지금처럼 월 6억이라는 매출을<br>단 3명으로 만들지는 못했을 겁니다
+      - img: /assets/oneday/m/k6-latrope.jpg
+        alt: 라트로프 대표님 카톡 후기
+        q: 이전에 걸리던 기간보다<br>2배 이상 속도가 나오게 됐습니다
+      - img: /assets/oneday/m/k6-wellness.jpg
+        alt: 웰니스엠에스 대표님 카톡 후기
+        q: 신입 교육이 기존 2~3달<br>걸리던 게 2주로 줄었고요
+- pattern: t-fr
+  bg: dark
+  id: s7
+  pad: lg
+  fields:
+    rows:
+    - emoimg: /assets/oneday/emo-shrug-3d.png
+    - ln:
+      - t: 저 대표님들이 <span class="dot2">특별</span>해서<br>된 거 아니냐고요?
+        c: s44 tp-hand
+    - ln:
+      - t: 아니요. 다들 이런 일에<br>붙잡혀 있던 대표님들이었습니다
+        c: s18 m
+- pattern: t-case2
+  bg: dark
+  id: s8-3
+  pad: lg
+  fields:
+    items:
+    - lab: 모든 일을 직접 더블체크하던<br>스튜디오 대표
+      pre: 일을 넘긴 뒤
+      big: “운영팀 0.5인분”
+      img: /assets/oneday/m/k8-dooz.png
+      alt: 스튜디오 대표님 카톡 후기
+      dash: 1
+      z:
+      - 제가 <b>더블체크 안 해도</b> 돼서 좋고
+- pattern: t-fr
+  bg: dark
+  id: s9
+  pad: lg
+  fields:
+    rows:
+    - vid1:
+        src: /assets/oneday/m/review-portrin-720.mp4
+        poster: /assets/oneday/m/review-portrin-720-poster.jpg
+        ctl: 1
+    - k: tight
+      ln:
+      - t: 1인 이커머스 대표님이<br>실제 미팅에서 직접 하신 말을
+        c: s16 m
+    - ln:
+      - t: 그대로 보여 드립니다
+        c: s26 w8
+    - vl: 1
+    - ln:
+      - t: “이게 없었으면<br>사업을 하고 있을까”
+        c: s26 w8 qt
+- pattern: t-turn
+  bg: dark
+  id: s10a
+  pad: lg
+  fields:
+    head: 코딩 1도 모르던<br>대표님들에게도<span class="big">같은 일이</span>일어났습니다.
+- pattern: t-fr
+  bg: dark
+  id: s10b
+  pad: lg
+  fields:
+    rows:
+    - emoimg: /assets/oneday/emo-thinking-3d.png
+    - k: tight
+      ln:
+      - t: 어떻게 <em class="a">이런 일</em>이
+        c: s26 w8
+    - ln:
+      - t: 가능했을까요?
+        c: s18
+- pattern: t-host
+  bg: white
+  id: s10-1
+  pad: lg
+  fields:
+    pre: 안녕하세요,<br>150개가 넘는 회사에서<br>대표님의 일을 직원에게 넘기는 법을 설계해 온
+    head: 위임 시스템 전문가,<br><em>심플키 서지영</em>입니다
+    photo: /assets/founder-cutout.png
+    alt: 서지영 대표
+    lines:
+    - 업종이 다른 회사들의 업무 시스템 설계
+    - 패스트캠퍼스 AI 비서 강의 강사
+    - 유튜브 심플키 | 대표님의 AI 비서실
+- pattern: t-fr
+  bg: warm
+  id: s10-2a
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 업종을 가리지<br>않았습니다
+        c: s44 w9
+    - chips:
+      - 이커머스·쇼핑몰
+      - 뷰티·건기식 브랜드
+      - F&B 프랜차이즈
+      - 식품 공장·제조 공장
+      - 채석장·인쇄 공장
+      - 병원·치과
+      - 학원·헬스장
+      - 마케팅 에이전시·광고 대행사
+    - strip:
+        ph:
+        - img: /assets/oneday/m/site-quarry-meeting2.jpg
+          t: 채석장
+        - img: /assets/oneday/m/site-academy-slide.jpg
+          t: 학원
+        - img: /assets/oneday/m/site-factory-pots.jpg
+          t: 식품 공장
+        - img: /assets/oneday/m/site-office-meeting.jpg
+          t: 제조 공장
+        - img: /assets/oneday/m/site-quarry.jpg
+          t: 채석장
+        - img: /assets/oneday/m/site-academy-desk.jpg
+          t: 학원
+- pattern: t-fr
+  bg: warm
+  id: s10-2b
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 업종이 달라도<br>일이 넘어가는 순서는 하나였습니다
+        c: s18 m
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 답은
+        c: s18 m
+    - k: tight
+      ln:
+      - t: 상위 1% 대표들의
+        c: s26 w8
+    - ln:
+      - t: 위임 공식<small>입니다</small>
+        c: s54 w9 a
+- pattern: t-firms
+  bg: dark
+  id: s11
+  pad: lg
+  fields:
+    head: 수십억대부터<br>수백억 회사까지<br><em>대표님들이 찾는 곳</em>
+    items:
+    - logo: /assets/oneday/m/lg-beaund-vnd.png
+      who: 연 매출 200억대 뷰티 커머스 뷰앤디
+      res: 업무 시스템 구축 3개월 만에<br>업무 효율 <em>2배</em>
+    - logo: /assets/oneday/m/lg-pokealldays.png
+      who: 연 매출 200억 F&B 포케올데이
+      res: 1.5개월 만에 업무 효율 <em>2배</em>
+    - logo: /assets/oneday/m/lg-saladia.png
+      who: 100호점 이상 F&B 프랜차이즈 샐러디아
+      res: 신규 <em>3개 직무</em> 채용
+    - who: 뷰티 브랜드, 5명이 일하는 회사
+      res: 1.5개월 만에 월 매출 7억 → <em>21억</em>
+    - logo: /assets/oneday/m/lg-probel.png
+      who: 구강용품 브랜드 P사
+      res: 연 매출 10억대 →<br>약 1년 반 만에 <em>80억대</em>
+      q: '대표님 카톡: 심플키 잡고 들어간 게<br>신의 한 수였던 것 같아요'
+    - logo: /assets/oneday/m/lg-stretail.png
+      who: 제조 공장 에스티리테일
+      res: 체계적인 업무 전달로<br>대표·직원 간 불필요한 소통 시간 단축
+    - logo: /assets/oneday/m/lg-emmitt.png
+      who: 30인 이상 병원 에미뜨의원
+      res: 다른 병원 <em>4곳</em> 소개로 이어짐
+    - who: 건기식 브랜드 웰니스엠에스
+      res: 핵심은 툴이 아니라 시스템

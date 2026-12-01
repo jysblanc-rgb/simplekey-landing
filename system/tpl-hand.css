@@ -1,0 +1,3 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+/* 손글씨체 = 고객 속마음·고객 대신 질문 줄만(~/simplekey-work/parts/강조규칙.md 손글씨 절). 같은 자리 확정 단계보다 한 단계 크게 */
+.tp-hand{font-family:"Nanum Pen Script","Pretendard",cursive;font-weight:400;letter-spacing:0;line-height:1.3}
