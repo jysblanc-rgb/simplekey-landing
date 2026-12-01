@@ -71,11 +71,6 @@ sections:
       ds: 수량·단가만 주면 견적서 칸이 채워짐
       vid: /assets/oneday/demo-quote-c.mp4
       poster: /assets/oneday/demo-quote-c.jpg
-    - 'no': 08
-      nm: 미팅 팔로업 정리
-      ds: 미팅 내용을 개요·확정 사항·요청 서류로 정리
-      vid: /assets/oneday/demo-followup-notes-c.mp4
-      poster: /assets/oneday/demo-followup-notes-c.jpg
     - 'no': 09
       nm: 팔로업 메일 작성
       ds: 메일 작성창에 팔로업 메일이 써짐 (발송 전 임시보관)
