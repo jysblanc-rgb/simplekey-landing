@@ -13,10 +13,10 @@
 </div>
 {{#tail}}<div class="tw dm-tail"><p class="dm-tl">{{{tail_lead}}}</p><p class="dm-tb">{{{tail}}}</p></div>{{/tail}}{{#stat_on}}<div class="tw dm-tail"><p class="dm-tl">{{{tail_lead}}}</p><ul class="dm-st">{{#stats}}<li><span class="k">{{{k}}}</span><b>{{{v}}}</b><span class="s">{{{s}}}</span></li>{{/stats}}</ul></div>{{/stat_on}}
 </div>
-<script>(function(){var s=document.currentScript.previousElementSibling.querySelector('.dm-sw');if(!s)return;var cs=[].slice.call(s.children),i=0,hold=0,ms=+s.dataset.auto||1000;
-function go(n){i=(n+cs.length)%cs.length;var c=cs[i];s.scrollTo({left:c.offsetLeft-(s.clientWidth-c.offsetWidth)/2,behavior:i===0?'auto':'smooth'});var v=c.querySelector('video');if(v){v.currentTime=0;v.play&&v.play().catch(function(){});}}
+<script>(function(){var s=document.currentScript.previousElementSibling.querySelector('.dm-sw');if(!s)return;var cs=[].slice.call(s.children),i=0,hold=0,ms=+s.dataset.auto||1000,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(n){i=(n+cs.length)%cs.length;var c=cs[i];var L=c.offsetLeft-(s.clientWidth-c.offsetWidth)/2;s.style.scrollSnapType='none';try{s.scrollTo({left:L,behavior:(i===0||rm)?'auto':'smooth'});}catch(e){s.scrollLeft=L;}setTimeout(function(){if(Math.abs(s.scrollLeft-L)>4)s.scrollLeft=L;s.style.scrollSnapType='';},700);var v=c.querySelector('video');if(v){v.currentTime=0;v.play&&v.play().catch(function(){});}}
 ['touchstart','pointerdown','wheel'].forEach(function(e){s.addEventListener(e,function(){hold=Date.now()+3000;},{passive:true});});
 s.addEventListener('scroll',function(){if(Date.now()<hold){var m=s.scrollLeft+s.clientWidth/2,b=0,d=1e9;cs.forEach(function(c,k){var x=Math.abs(c.offsetLeft+c.offsetWidth/2-m);if(x<d){d=x;b=k;}});i=b;}},{passive:true});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(Date.now()>=hold&&!document.hidden)go(i+1);},ms);
+setInterval(function(){if(Date.now()>=hold&&!document.hidden)go(i+1);},ms);
 if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.currentTime=0;v.play&&v.play().catch(function(){});}else v.pause();});},{root:s,threshold:.6});s.querySelectorAll('video').forEach(function(v){io.observe(v);});}
 })();</script>
