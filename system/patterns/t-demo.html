@@ -7,7 +7,7 @@
 </div><div class="dm-mqs">
 {{#rows}}<div class="dm-mq {{dir}}"><div class="dm-trk">{{#chips}}<span class="dm-chip">{{.}}</span>{{/chips}}{{#chips}}<span class="dm-chip" aria-hidden="true">{{.}}</span>{{/chips}}</div></div>{{/rows}}
 </div>
-<div class="dm-sw" data-auto="1000">{{#cards}}<figure class="dm-c"><div class="dm-v">{{#vid}}<video src="{{vid}}" poster="{{poster}}" muted loop playsinline autoplay preload="metadata"></video>{{/vid}}{{#img}}<img src="{{img}}" alt="{{nm}}" loading="lazy">{{/img}}</div><figcaption class="dm-band">{{nm}}</figcaption></figure>{{/cards}}</div>
+<div class="dm-sw" data-auto="1500">{{#cards}}<figure class="dm-c"><div class="dm-v">{{#vid}}<video src="{{vid}}" poster="{{poster}}" muted loop playsinline autoplay preload="metadata"></video>{{/vid}}{{#img}}<img src="{{img}}" alt="{{nm}}" loading="lazy">{{/img}}</div><figcaption class="dm-band">{{nm}}</figcaption></figure>{{/cards}}</div>
 </div>
 <script>(function(){var s=document.currentScript.previousElementSibling.querySelector('.dm-sw');if(!s)return;var cs=[].slice.call(s.children),i=0,hold=0,ms=+s.dataset.auto||1000;
 function go(n){i=(n+cs.length)%cs.length;var c=cs[i];s.scrollTo({left:c.offsetLeft-(s.clientWidth-c.offsetWidth)/2,behavior:i===0?'auto':'smooth'});var v=c.querySelector('video');if(v){v.currentTime=0;v.play&&v.play().catch(function(){});}}
