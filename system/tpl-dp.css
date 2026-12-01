@@ -9,7 +9,7 @@
 
 /* --- t-demo : crs6 순서 + 이상한 s02 흐르는 줄 + crs3 카드 --- */
 .t-demo{overflow:hidden}
-.t-demo .dm-mqs{display:flex;flex-direction:column;gap:8px}               /* crs6 칩 줄 간격 6~8 */
+.t-demo .dm-mqs{display:flex;flex-direction:column;gap:8px;margin-top:28px}               /* crs6 칩 줄 간격 6~8 */
 .t-demo .dm-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .t-demo .dm-trk{display:flex;gap:6px;width:max-content;animation:dm-l 38s linear infinite}
 .t-demo .dm-mq.r .dm-trk{animation-name:dm-r;animation-duration:32s}
@@ -18,16 +18,16 @@
 .t-demo .dm-chip{flex:none;font-size:var(--t-label);line-height:1;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.1);color:var(--text-on-dark-sub);white-space:nowrap}
 .t-demo .dm-mq.r .dm-chip{background:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}   /* 업종 줄 = crs6 선택 칩처럼 테두리만 */
 @media (prefers-reduced-motion:reduce){.t-demo .dm-trk{animation:none;flex-wrap:wrap;justify-content:center;width:auto;padding:0 20px}.t-demo .dm-trk [aria-hidden]{display:none}.t-demo .dm-mq{-webkit-mask-image:none;mask-image:none}}
-.t-demo .dm-emo{display:block;font-size:var(--t-word);line-height:1;margin:44px 0 12px}      /* crs6 칩 → 이모지 약 40 */
+.t-demo .dm-emo{display:block;font-size:var(--t-word);line-height:1;margin:0 0 12px}      /* crs6 칩 → 이모지 약 40 */
 .t-demo .dm-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark)}
-.t-demo .dm-sw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(50% - 39%) 4px;margin-top:56px;scrollbar-width:none}   /* crs3 카드 사이 8, 제목 → 카드 묶음사이 88 범위 아래쪽 */
+.t-demo .dm-sw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(50% - 39%) 4px;margin-top:44px;scrollbar-width:none}   /* crs3 카드 사이 8, 제목 → 카드 묶음사이 88 범위 아래쪽 */
 .t-demo .dm-sw::-webkit-scrollbar{display:none}
-.t-demo .dm-c{flex:0 0 78%;max-width:420px;margin:0;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:var(--tp-white);text-align:left}
+.t-demo .dm-c{flex:0 0 78%;max-width:420px;margin:0;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:#000}
 .t-demo .dm-v{position:relative;aspect-ratio:16/10;background:#000}
 .t-demo .dm-v video,.t-demo .dm-v img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
-.t-demo .dm-no{position:absolute;left:10px;top:10px;z-index:2;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-label);font-weight:800;display:grid;place-items:center}
+.t-demo .dm-no{position:absolute;left:10px;top:10px;z-index:2;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:rgba(35,24,21,.78);color:var(--tp-white);font-size:var(--t-label);font-weight:800;display:grid;place-items:center}
 .t-demo .dm-want{position:absolute;inset:0;display:grid;place-items:center;padding:20px;font-size:var(--t-label);color:var(--text-on-dark-sub);text-align:center}
-.t-demo figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px}
+.t-demo .dm-band{min-height:64px;padding:10px 14px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-lead);font-weight:800;line-height:1.3;word-break:keep-all}   /* crs3 카드 아래 띠 높이 약 40(170폭) → 우리 카드 273폭 비율, 띠 안 큰 글 하나 */
 .t-demo .dm-nm{font-size:var(--t-sub);font-weight:800;color:var(--tp-ink);line-height:1.35}
 .t-demo .dm-ds{font-size:var(--t-label);color:var(--tp-body);line-height:1.5;word-break:keep-all}
 
