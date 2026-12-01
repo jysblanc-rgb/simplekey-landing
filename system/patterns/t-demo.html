@@ -1,14 +1,15 @@
 <!-- meta: bg=dark pad=lg id=demo -->
 <!-- tags: 역할 = 07 증거(증거) · 재료 꼴 = 칩 목록 + 영상 카드 · 그룹 원데이 ## 2 「AI 직원이 실제로 해낸 일들」(12/01 detail-page-design) -->
-<!-- 구획 템플릿 t-demo · 빌린 패턴: ① 순서 = 크리투스 crs6(칩 구름 → 이모지 → 큰 제목 → 증거 묶음, 07 증거 「카테고리 칩+프로필 3×3 격자」 cr_a.jsonl) ② 칩 움직임 = 이상한마케팅 slice_02(로고 줄 여러 개가 각기 다른 방향으로 흐름, 07 증거 (1 of 2) 「로고월 마퀴」 줄) ③ 카드 = 크리투스 crs3(옆으로 넘기는 영상 카드 + 왼쪽 위 원 번호 + 카드 아래 색 띠에 큰 글 하나 「135만」 → 우리는 업무 이름만, 원 번호는 뺌(지영님 12/01 15:12 「번호는 왜 붙이는지 모르겠네」), 지영님 11/30 배치판·12/01 15:08: 영상은 gif처럼 무음 반복, 1초에 하나씩 자동으로 옆으로 넘김, 끝나면 처음으로, 손으로 넘겨도 됨, cr_a.jsonl 「영상 썸네일 캐러셀+하단 조회수 띠」). 근거 이미지 = refs/slices/cr/crs6.jpg · cr/crs3.jpg · Documents/simplekey-refs/isanghan/slice_02.png. 바꾼 점: 레퍼런스 카드는 세로 영상이지만 우리 재료가 가로 화면 녹화라 카드 틀을 16:10 가로로, 띠 안 큰 숫자 대신 일 이름(우리 카피 줄) -->
+<!-- 구획 템플릿 t-demo · 히어로 판(12/01): 핏크닉 fc1s1 알약 꼬리표 2개 → 숫자만 화면 폭 60% 초대형 강조색 → 바로 아래 결과 화면 · 빌린 패턴: ① 순서 = 크리투스 crs6(칩 구름 → 이모지 → 큰 제목 → 증거 묶음, 07 증거 「카테고리 칩+프로필 3×3 격자」 cr_a.jsonl) ② 칩 움직임 = 이상한마케팅 slice_02(로고 줄 여러 개가 각기 다른 방향으로 흐름, 07 증거 (1 of 2) 「로고월 마퀴」 줄) ③ 카드 = 크리투스 crs3(옆으로 넘기는 영상 카드 + 왼쪽 위 원 번호 + 카드 아래 색 띠에 큰 글 하나 「135만」 → 우리는 업무 이름만, 원 번호는 뺌(지영님 12/01 15:12 「번호는 왜 붙이는지 모르겠네」), 지영님 11/30 배치판·12/01 15:08: 영상은 gif처럼 무음 반복, 1초에 하나씩 자동으로 옆으로 넘김, 끝나면 처음으로, 손으로 넘겨도 됨, cr_a.jsonl 「영상 썸네일 캐러셀+하단 조회수 띠」). 근거 이미지 = refs/slices/cr/crs6.jpg · cr/crs3.jpg · Documents/simplekey-refs/isanghan/slice_02.png. 바꾼 점: 레퍼런스 카드는 세로 영상이지만 우리 재료가 가로 화면 녹화라 카드 틀을 16:10 가로로, 띠 안 큰 숫자 대신 일 이름(우리 카피 줄) -->
 <div class="tp t-demo tp-c"><div class="tw">
 {{#emo}}<span class="dm-emo" aria-hidden="true">{{emo}}</span>{{/emo}}
-{{#sub}}<p class="dm-sub">{{{sub}}}</p>{{/sub}}
+{{#pills}}<span class="dm-pill">{{.}}</span>{{/pills}}
 <h2 class="dm-h">{{{head}}}</h2>
-</div><div class="dm-mqs">
-{{#rows}}<div class="dm-mq {{dir}}"><div class="dm-trk">{{#chips}}<span class="dm-chip">{{.}}</span>{{/chips}}{{#chips}}<span class="dm-chip" aria-hidden="true">{{.}}</span>{{/chips}}</div></div>{{/rows}}
 </div>
 <div class="dm-sw" data-auto="1500">{{#cards}}<figure class="dm-c"><div class="dm-v">{{#vid}}<video src="{{vid}}" poster="{{poster}}" muted loop playsinline autoplay preload="metadata"></video>{{/vid}}{{#img}}<img src="{{img}}" alt="{{nm}}" loading="lazy">{{/img}}</div><figcaption class="dm-band">{{nm}}</figcaption></figure>{{/cards}}</div>
+<div class="dm-mqs">
+{{#rows}}<div class="dm-mq {{dir}}"><div class="dm-trk">{{#chips}}<span class="dm-chip">{{.}}</span>{{/chips}}{{#chips}}<span class="dm-chip" aria-hidden="true">{{.}}</span>{{/chips}}</div></div>{{/rows}}
+</div>
 {{#tail}}<div class="tw dm-tail"><p class="dm-tl">{{{tail_lead}}}</p><p class="dm-tb">{{{tail}}}</p></div>{{/tail}}
 </div>
 <script>(function(){var s=document.currentScript.previousElementSibling.querySelector('.dm-sw');if(!s)return;var cs=[].slice.call(s.children),i=0,hold=0,ms=+s.dataset.auto||1000;

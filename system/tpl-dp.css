@@ -84,3 +84,8 @@
 
 .t-demo .dm-sub{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin:0 0 10px}   /* 히어로 앞줄 = 서브 18 (12/01 히어로 합침) */
 .t-demo .dm-tail{margin-top:56px}.t-demo .dm-tl{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin:0 0 12px}.t-demo .dm-tb{font-size:var(--t-main);line-height:1.42;font-weight:800;color:var(--text-on-dark);margin:0;word-break:keep-all}.t-demo .dm-h b{display:block;font-size:var(--t-word);line-height:1.25;margin-top:6px}   /* 히어로 큰 줄 = 강조 44 */   /* 끝줄 = 이어 붙이기 18 → 중간 헤드 26 */
+
+/* 히어로 판(12/01, 핏크닉 fc1s1): 알약 꼬리표 2개(밝은 바탕·진한 글자) → 숫자만 강조색 초대형(폭 약 60%) → 바로 아래 결과 화면 */
+.t-demo .dm-pill{display:table;margin:0 auto 10px;padding:8px 20px;border-radius:999px;background:var(--tp-tint);color:var(--tp-ink);font-size:var(--t-sub);font-weight:800;line-height:1.3}
+.t-demo .dm-h{margin-top:22px}.t-demo .dm-h b{color:var(--accent);font-size:var(--t-hero);font-weight:900;line-height:1.15;margin:4px 0}
+.t-demo .dm-sw{margin-top:32px}.t-demo .dm-mqs{margin-top:40px}
