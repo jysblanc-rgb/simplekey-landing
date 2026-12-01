@@ -101,7 +101,7 @@ sections:
     - 'no': '12'
       nm: 보고서 작성
       ds: 보고서가 자동으로 써짐
-      want: ' '
+      img: /assets/oneday/demo-report-brief.jpg
     - 'no': '13'
       nm: 타깃 리서치
       ds: 누구에게 팔지 리서치를 한 장으로 정리
@@ -114,11 +114,11 @@ sections:
     - 'no': '15'
       nm: 광고 캠페인 세팅
       ds: 메타 광고 관리자에 캠페인과 소재 세팅
-      want: ' '
+      img: /assets/oneday/demo-campaign-setup.jpg
     - 'no': '16'
       nm: 광고 예산 관리
       ds: 광고 예산을 보며 운영하는 화면
-      want: ' '
+      img: /assets/oneday/demo-ad-budget.jpg
     - 'no': '17'
       nm: 세금계산서 매월 자동 발행
       ds: 매월 세금계산서 자동 발행
