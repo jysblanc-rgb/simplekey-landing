@@ -81,3 +81,6 @@
 .t-case2 .c2-endpre{font-size:var(--t-main);line-height:1.38;color:var(--text-on-dark)}
 .t-case2 .c2-end{font-size:var(--t-main);line-height:1.38;font-weight:400;color:var(--text-on-dark);margin-top:8px}
 .t-case2 .c2-end b{font-weight:900}
+
+.t-demo .dm-sub{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin:0 0 10px}   /* 히어로 앞줄 = 서브 18 (12/01 히어로 합침) */
+.t-demo .dm-tail{margin-top:56px}.t-demo .dm-tl{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin:0 0 12px}.t-demo .dm-tb{font-size:var(--t-main);line-height:1.42;font-weight:800;color:var(--text-on-dark);margin:0;word-break:keep-all}.t-demo .dm-h b{display:block;font-size:var(--t-word);line-height:1.25;margin-top:6px}   /* 히어로 큰 줄 = 강조 44 */   /* 끝줄 = 이어 붙이기 18 → 중간 헤드 26 */
