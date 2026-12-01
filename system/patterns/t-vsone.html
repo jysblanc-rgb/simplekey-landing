@@ -1,0 +1,11 @@
+<!-- meta: bg=warm pad=lg id=vsone -->
+<!-- tags: 역할 = 09 비교 · 재료 꼴 = 대비 · 그룹 원데이 1-3b 둘째 묶음 「영역별 강의 vs 위임 공식」(12/01 detail-page-design, 결정 원장 핵심 증거 논리 09-PD-2 비교) -->
+<!-- 구획 템플릿 t-vsone · 빌린 패턴: ① 크리투스 crs64→crs65(회색 바탕 가운데 상대 문단 2개 흐린 글 → 큰 VS 강조색 → 이모지 → 큰 상품 이름 강조색, cr_a.jsonl 「VS 대비 문단」·「패키지 소개」) ② 우리 쪽 줄 = 핏크닉 fc2s19(오른쪽 칸 체크 표시 + 굵은 낱말 2줄씩, 09 비교 「두 칸 대비」 줄). 근거 이미지 = refs/slices/cr/crs64.jpg · cr/crs65.jpg · fc2/fc2s19.jpg. 바꾼 점: 상대 쪽에 작은 이름표(fc2s19 「타 업체 강사」 칸 머리), 크리투스 후기 캡처 자리는 다음 묶음(t-case2)으로 -->
+<div class="tp t-vsone tp-c"><div class="tw">
+<p class="vo-lab">{{them_label}}</p>
+<div class="vo-them">{{#them}}<p>{{{.}}}</p>{{/them}}</div>
+<p class="vo-vs">VS</p>
+{{#emo}}<span class="vo-emo" aria-hidden="true">{{emo}}</span>{{/emo}}
+<h2 class="vo-name">{{{name}}}</h2>
+<ul class="vo-us">{{#us}}<li>{{{.}}}</li>{{/us}}</ul>
+</div></div>

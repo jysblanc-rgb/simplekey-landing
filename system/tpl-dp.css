@@ -1,0 +1,77 @@
+/* ============================================================
+   detail-page-design 12/01 새 틀(t-demo · t-worry · t-turn · t-vsone · t-case2) 전용 모양.
+   글자 크기 = tpl.css 확정 단계 토큰만(--t-hero 54 · --t-word 44 · --t-main 26 · --t-lead 20 · --t-sub 18 · --t-body 16 · --t-label 13).
+   색 = tpl.css 토큰만(--tp-*). 여백 = 각 틀 머리말 레퍼런스 실측(parts/*.jsonl 「실측」·눈금) 범위 안.
+   ============================================================ */
+.t-demo .ln,.t-worry p,.t-turn p,.t-vsone p,.t-case2 p,.t-demo h2,.t-worry h2,.t-turn h2,.t-vsone h2,.t-case2 h2{margin:0;word-break:keep-all;letter-spacing:-.02em}
+.t-demo em,.t-worry em,.t-turn em,.t-vsone em,.t-case2 em{font-style:normal}
+.tp .acc{color:var(--tp-orange)}
+
+/* --- t-demo : crs6 순서 + 이상한 s02 흐르는 줄 + crs3 카드 --- */
+.t-demo{overflow:hidden}
+.t-demo .dm-mqs{display:flex;flex-direction:column;gap:8px}               /* crs6 칩 줄 간격 6~8 */
+.t-demo .dm-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.t-demo .dm-trk{display:flex;gap:6px;width:max-content;animation:dm-l 38s linear infinite}
+.t-demo .dm-mq.r .dm-trk{animation-name:dm-r;animation-duration:32s}
+@keyframes dm-l{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes dm-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.t-demo .dm-chip{flex:none;font-size:var(--t-label);line-height:1;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.1);color:var(--text-on-dark-sub);white-space:nowrap}
+.t-demo .dm-mq.r .dm-chip{background:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}   /* 업종 줄 = crs6 선택 칩처럼 테두리만 */
+@media (prefers-reduced-motion:reduce){.t-demo .dm-trk{animation:none;flex-wrap:wrap;justify-content:center;width:auto;padding:0 20px}.t-demo .dm-trk [aria-hidden]{display:none}.t-demo .dm-mq{-webkit-mask-image:none;mask-image:none}}
+.t-demo .dm-emo{display:block;font-size:var(--t-word);line-height:1;margin:44px 0 12px}      /* crs6 칩 → 이모지 약 40 */
+.t-demo .dm-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark)}
+.t-demo .dm-sw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(50% - 39%) 4px;margin-top:56px;scrollbar-width:none}   /* crs3 카드 사이 8, 제목 → 카드 묶음사이 88 범위 아래쪽 */
+.t-demo .dm-sw::-webkit-scrollbar{display:none}
+.t-demo .dm-c{flex:0 0 78%;max-width:420px;margin:0;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:var(--tp-white);text-align:left}
+.t-demo .dm-v{position:relative;aspect-ratio:16/10;background:#000}
+.t-demo .dm-v video,.t-demo .dm-v img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.t-demo .dm-no{position:absolute;left:10px;top:10px;z-index:2;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-label);font-weight:800;display:grid;place-items:center}
+.t-demo .dm-want{position:absolute;inset:0;display:grid;place-items:center;padding:20px;font-size:var(--t-label);color:var(--text-on-dark-sub);text-align:center}
+.t-demo figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px}
+.t-demo .dm-nm{font-size:var(--t-sub);font-weight:800;color:var(--tp-ink);line-height:1.35}
+.t-demo .dm-ds{font-size:var(--t-label);color:var(--tp-body);line-height:1.5;word-break:keep-all}
+
+/* --- t-worry : ccs7 제목 + CCFM07 말풍선 + crs 세로선 + fc5s6 테두리 상자 --- */
+.t-worry .wr-pre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark)}
+.t-worry .wr-h{font-size:var(--t-main);line-height:1.38;font-weight:900;color:var(--text-on-dark-sub);margin-top:6px}   /* 속마음 질문 = 회색 굵게(강조규칙) */
+.t-worry .wr-bb{display:flex;flex-direction:column;gap:14px;margin:40px auto 0;max-width:340px}   /* ccs7 제목 → 말풍선 약 40 */
+.t-worry .wr-b{position:relative;align-self:flex-start;max-width:84%;background:var(--tp-white);color:var(--tp-ink);font-size:var(--t-body);line-height:1.5;padding:12px 16px;border-radius:18px 18px 18px 4px;text-align:left}
+.t-worry .wr-b:nth-child(even){align-self:flex-end;border-radius:18px 18px 4px 18px}
+.t-worry .wr-vl{display:block;width:1px;height:56px;background:var(--text-on-dark);opacity:.35;margin:34px auto}   /* crs7 세로선 길이 120~250 중 짧게(묶음 짧음) */
+.t-worry .wr-mid{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub)}
+.t-worry .wr-box{margin:16px auto 0;max-width:330px;border:2px solid var(--tp-orange);border-radius:14px;padding:22px 16px 20px}   /* fc5s6 상자 폭 약 85% */
+.t-worry .wr-pill{display:inline-block;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-lead);font-weight:800;line-height:1.3;padding:6px 14px;border-radius:6px}
+.t-worry .wr-big{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:12px}
+
+/* --- t-turn : crs18 --- */
+.t-turn .tn-s{font-size:var(--t-sub);line-height:1.55;color:var(--text-on-dark-sub)}
+.t-turn .tn-m{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark);margin-top:28px}
+.t-turn .tn-h{font-size:var(--t-main);line-height:1.42;font-weight:800;color:var(--text-on-dark);margin-top:10px}
+.t-turn .tn-h .big{display:block;font-size:var(--t-word);line-height:1.2;color:var(--tp-orange);margin:6px 0}   /* crs18 셋째 줄만 크게 강조색 */
+.t-turn .tn-t{font-size:var(--t-sub);line-height:1.55;color:var(--text-on-dark-sub);margin-top:28px}
+
+/* --- t-vsone : crs64 → crs65 + fc2s19 체크 줄 --- */
+.t-vsone .vo-lab{display:inline-block;font-size:var(--t-label);font-weight:700;color:var(--tp-body);padding:6px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--tp-line2)}
+.t-vsone .vo-them{display:flex;flex-direction:column;gap:44px;margin-top:40px}            /* crs64 상대 문단 사이(142 실측, 문단 3개라 줄임) */
+.t-vsone .vo-them p{font-size:var(--t-sub);line-height:1.55;color:var(--tp-body)}
+.t-vsone .vo-them b{font-weight:700;color:var(--tp-ink)}
+.t-vsone .vo-vs{font-size:var(--t-word);font-weight:900;line-height:1;color:var(--tp-orange);margin:62px 0 0;letter-spacing:0}   /* crs64 VS 아래 여백 62 */
+.t-vsone .vo-emo{display:block;font-size:var(--t-word);line-height:1;margin-top:66px}      /* crs65 묶음사이 66 */
+.t-vsone .vo-name{font-size:var(--t-word);line-height:1.2;font-weight:900;color:var(--tp-orange);margin-top:12px}
+.t-vsone .vo-us{list-style:none;margin:28px auto 0;padding:0;max-width:340px;background:var(--tp-white);border-radius:14px;box-shadow:0 8px 24px rgba(35,24,21,.08);text-align:left}
+.t-vsone .vo-us li{position:relative;font-size:var(--t-sub);line-height:1.5;color:var(--tp-ink);padding:16px 18px 16px 46px;word-break:keep-all}
+.t-vsone .vo-us li+li{border-top:1px solid var(--tp-line)}
+.t-vsone .vo-us li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:8px;border-left:3px solid var(--tp-orange);border-bottom:3px solid var(--tp-orange);transform:rotate(-45deg)}   /* fc2s19 체크 표시 */
+.t-vsone .vo-us b{font-weight:800}
+
+/* --- t-case2 : crs9 사례 + crs65 캡처 + crs18 결론 --- */
+.t-case2 .c2+.c2{margin-top:96px}                     /* crs9→crs10 조각 사이 빈칸(아래 114+위 127) 범위 아래쪽 */
+.t-case2 .c2-lab{display:inline-block;font-size:var(--t-body);font-weight:700;color:var(--text-on-dark);padding:2px 14px;border-left:2px solid var(--tp-orange);border-right:2px solid var(--tp-orange)}   /* crs9 대괄호 이름표 */
+.t-case2 .c2-pre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark);margin-top:30px}
+.t-case2 .c2-main{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:8px}
+.t-case2 .c2-shot{margin:32px auto 0;max-width:340px;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.t-case2 .c2-shot img{display:block;width:100%;height:auto}
+.t-case2 .c2-vl{display:block;width:1px;height:80px;background:var(--text-on-dark);opacity:.35;margin:64px auto 40px}
+.t-case2 .c2-endpre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark-sub)}
+.t-case2 .c2-end{font-size:var(--t-main);line-height:1.38;font-weight:400;color:var(--text-on-dark);margin-top:8px}
+.t-case2 .c2-end b{font-weight:900}

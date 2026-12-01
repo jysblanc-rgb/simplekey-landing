@@ -1,0 +1,181 @@
+# detail-page-design 3구획 시험 빌드(12/01). 확정본 ## 2 · 1-2 · 1-3b. 손으로 쓴 yml(copy2yml은 t-fr 이전 틀 기준이라 새 틀 칸을 못 만듦). 공개 X
+page:
+  slug: oneday-front2
+  base: base-product.html
+  nav_cta: 날짜 고르고 결제하기
+  title: 그룹 원데이 상세페이지 3구획 시험판 · 심플키
+  description: detail-page-design 3구획(## 2 · 1-2 · 1-3b) 시험 빌드 (비공개)
+  extra_css:
+  - /system/tpl.css
+  - /system/tpl-dp.css
+  noindex: true
+sections:
+- pattern: t-demo
+  bg: dark
+  id: s2
+  pad: lg
+  fields:
+    rows:
+    - dir: l
+      chips:
+      - 재고 관리
+      - 주문 처리
+      - CS 응대
+      - SNS 운영
+      - 신입 교육
+      - 대표 더블체크
+      - 송장 업무
+      - 책 원고 초안
+      - 병원 수가 확인
+      - 음성으로 일 지시
+      - 이메일 브리핑
+    - dir: r
+      chips:
+      - 이커머스
+      - 뷰티
+      - F&B
+      - 병원
+      - 치과
+      - 마케팅
+      - 쇼핑몰
+      - 제조
+      - 1인 커머스
+    emo: 💼
+    head: AI 직원이<br><span class="acc">실제로 해낸 일들</span>
+    cards:
+    - 'no': '01'
+      nm: 문의 관리 대시보드
+      ds: 카톡·인스타·네이버 문의가 시트로 쌓이고 답변 초안이 붙음
+      vid: /assets/oneday/demo-inquiry-board.mp4
+      poster: /assets/oneday/demo-inquiry-board.jpg
+    - 'no': '02'
+      nm: CS 응대
+      ds: 카톡 채널 고객 문의에 AI 직원이 답장
+      vid: /assets/oneday/demo-cs.mp4
+      poster: /assets/oneday/demo-cs.jpg
+    - 'no': '03'
+      nm: 계약서 빈칸 자동 채우기
+      ds: 표준 비밀유지계약서 빈칸 19곳이 한 번에 채워짐
+      vid: /assets/oneday/demo-nda-fill.mp4
+      poster: /assets/oneday/demo-nda-fill.jpg
+    - 'no': '04'
+      nm: 계약서 조항 검토
+      ds: 불리한 조항에 노란 표시와 댓글이 달림
+      vid: /assets/oneday/demo-contract-review.mp4
+      poster: /assets/oneday/demo-contract-review.jpg
+    - 'no': '05'
+      nm: 콘텐츠 주제 뽑기
+      ds: 「11월 콘텐츠 주제 뽑아줘」, 노션에 카드 13개
+      vid: /assets/oneday/demo-topics.mp4
+      poster: /assets/oneday/demo-topics.jpg
+    - 'no': '06'
+      nm: 3채널 글 동시 작성
+      ds: 한 소재가 인스타·스레드·블로그 문체로 동시에 써짐
+      vid: /assets/oneday/demo-three-channel.mp4
+      poster: /assets/oneday/demo-three-channel.jpg
+    - 'no': '07'
+      nm: 견적서 자동 채우기
+      ds: 수량·단가만 주면 견적서 칸이 채워짐
+      vid: /assets/oneday/demo-quote.mp4
+      poster: /assets/oneday/demo-quote.jpg
+    - 'no': 08
+      nm: 미팅 팔로업 정리
+      ds: 미팅 내용을 개요·확정 사항·요청 서류로 정리
+      vid: /assets/oneday/demo-followup-notes.mp4
+      poster: /assets/oneday/demo-followup-notes.jpg
+    - 'no': 09
+      nm: 팔로업 메일 작성
+      ds: 메일 작성창에 팔로업 메일이 써짐 (발송 전 임시보관)
+      vid: /assets/oneday/demo-followup-mail.mp4
+      poster: /assets/oneday/demo-followup-mail.jpg
+    - 'no': '10'
+      nm: 회의록 자동 정리
+      ds: 안건별 논의와 품목·수량·금액 표로 정리
+      vid: /assets/oneday/demo-minutes.mp4
+      poster: /assets/oneday/demo-minutes.jpg
+    - 'no': '11'
+      nm: 일정 자동 배치
+      ds: 구글 캘린더에 일정이 종류별 색으로 채워짐
+      vid: /assets/oneday/hero-calendar.mp4
+      poster: /assets/oneday/hero-calendar.jpg
+    - 'no': '12'
+      nm: 보고서 작성
+      ds: 보고서가 자동으로 써짐
+      want: 화면 준비 중
+    - 'no': '13'
+      nm: 타깃 리서치
+      ds: 누구에게 팔지 리서치를 한 장으로 정리
+      img: /assets/oneday/demo-target-research.jpg
+    - 'no': '14'
+      nm: 거래처별 발주서
+      ds: 주문 엑셀이 거래처별 발주서로 나뉨
+      vid: /assets/oneday/demo-po-split.mp4
+      poster: /assets/oneday/demo-po-split.jpg
+    - 'no': '15'
+      nm: 광고 캠페인 세팅
+      ds: 메타 광고 관리자에 캠페인과 소재 세팅
+      want: 화면 준비 중
+    - 'no': '16'
+      nm: 광고 예산 관리
+      ds: 광고 예산을 보며 운영하는 화면
+      want: 화면 준비 중
+    - 'no': '17'
+      nm: 세금계산서 매월 자동 발행
+      ds: 매월 세금계산서 자동 발행
+      img: /assets/oneday/demo-tax-invoice.jpg
+- pattern: t-worry
+  bg: dark
+  id: s1-2
+  pad: lg
+  fields:
+    pre: 오늘은 이 툴, 다음 주엔 저 툴
+    head: 또 새로 나왔다고?
+    bubbles:
+    - 이것도 배워야 하나?
+    - 지난달 배운 건 벌써 옛날 거라는데...
+    - 다 따라가다간 정작 내 일은 언제 하지...
+    mid: 그렇게 오늘도
+    pill: 업무에 치여서
+    big: 하루를 마감합니다
+- pattern: t-turn
+  bg: dark
+  id: s1-3b-1
+  pad: lg
+  fields:
+    sub: 1인 이커머스 포트린 대표님도,<br>1인 커머스 비○○슨 대표님도
+    mid: 마케팅팀 위임법을 배운 게 아닙니다
+    head: AI 직원에게<span class="big">일을 넘기는 법</span>하나만 배웠습니다
+    tail: 그런데 스스로 이것도,<br>저것도 넘기기 시작했어요
+- pattern: t-vsone
+  bg: warm
+  id: s1-3b-2
+  pad: lg
+  fields:
+    them_label: 업무 영역별 자동화 강의·컨설팅
+    them:
+    - 마케팅팀 자동화 몇백만 원,<br><b>그 일만</b> 됩니다
+    - CS팀 자동화 또 몇백만 원,<br><b>그 일만</b> 됩니다
+    - 새 일이 생기면<br>처음부터 다시
+    emo: 🔑
+    name: 위임 공식 한 번
+    us:
+    - 넘기는 법 하나로 <b>어떤 일이든</b>
+    - 새 일이 생겨도 같은 순서로<br>대표님이 직접 넓혀 갑니다
+    - 일당백인 작은 회사 직원처럼<br>AI 직원에게 이것저것 맡깁니다
+- pattern: t-case2
+  bg: dark
+  id: s1-3b-3
+  pad: lg
+  fields:
+    items:
+    - lab: 포트린 대표님
+      pre: 넘기는 법만 배우고 <span class="acc">12일 뒤,</span>
+      main: 재고·주문·CS·SNS를<br>스스로 넘겼습니다
+      img: /assets/oneday/review-portrin.jpg
+      alt: 포트린 대표님 인터뷰 화면
+    - lab: 비○○슨 대표님
+      main: 경력자 직원 <span class="acc">2명</span> 채용을<br>접을 만큼 일을 넘겼습니다
+      img: /assets/oneday/review-b-kakao-top.jpg
+      alt: 비○○슨 대표님 카톡 후기
+    endpre: 영역마다 수백만 원 내는 대신
+    end: <b>넘기는 법</b><br><b>한 번</b>이면 됩니다
