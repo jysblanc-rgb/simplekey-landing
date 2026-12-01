@@ -27,7 +27,7 @@
 .t-demo .dm-v video,.t-demo .dm-v img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
 .t-demo .dm-no{position:absolute;left:10px;top:10px;z-index:2;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:rgba(35,24,21,.78);color:var(--tp-white);font-size:var(--t-label);font-weight:800;display:grid;place-items:center}
 .t-demo .dm-want{position:absolute;inset:0;display:grid;place-items:center;padding:20px;font-size:var(--t-label);color:var(--text-on-dark-sub);text-align:center}
-.t-demo .dm-band{min-height:64px;padding:10px 14px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-lead);font-weight:800;line-height:1.3;word-break:keep-all}   /* crs3 카드 아래 띠 높이 약 40(170폭) → 우리 카드 273폭 비율, 띠 안 큰 글 하나 */
+.t-demo .dm-c{position:relative}.t-demo .dm-band{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;text-align:center;background:rgba(232,114,0,.92);color:var(--tp-white);font-size:var(--t-body);font-weight:800;line-height:1.3;word-break:keep-all}   /* crs3 「135만」 띠 = 사진 아래쪽에 겹친 얇은 띠(카드 높이의 약 13%), 지영님 12/01 15:15 「주황색 하단 바가 왜 이리 커지고」 */
 .t-demo .dm-nm{font-size:var(--t-sub);font-weight:800;color:var(--tp-ink);line-height:1.35}
 .t-demo .dm-ds{font-size:var(--t-label);color:var(--tp-body);line-height:1.5;word-break:keep-all}
 
