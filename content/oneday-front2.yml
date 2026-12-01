@@ -128,8 +128,8 @@ sections:
   id: s1-3b-1
   pad: lg
   fields:
-    sub: 1인 이커머스 포트린 대표님도,<br>1인 커머스 비○○슨 대표님도
-    mid: 마케팅팀 위임법을 배운 게 아닙니다
+    sub: 먼저 해 본 대표님들은
+    mid: 일마다 따로 자동화를 배운 게 아닙니다
     head: AI 직원에게 일을 넘기는 법<br><b>하나만</b> 배웠습니다
 - pattern: t-vsone
   bg: warm

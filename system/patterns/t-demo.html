@@ -10,9 +10,9 @@
 <div class="dm-sw" data-auto="1000">{{#cards}}<figure class="dm-c"><div class="dm-v">{{#vid}}<video src="{{vid}}" poster="{{poster}}" muted loop playsinline autoplay preload="metadata"></video>{{/vid}}{{#img}}<img src="{{img}}" alt="{{nm}}" loading="lazy">{{/img}}</div><figcaption class="dm-band">{{nm}}</figcaption></figure>{{/cards}}</div>
 </div>
 <script>(function(){var s=document.currentScript.previousElementSibling.querySelector('.dm-sw');if(!s)return;var cs=[].slice.call(s.children),i=0,hold=0,ms=+s.dataset.auto||1000;
-function go(n){i=(n+cs.length)%cs.length;var c=cs[i];s.scrollTo({left:c.offsetLeft-(s.clientWidth-c.offsetWidth)/2,behavior:i===0?'auto':'smooth'});}
+function go(n){i=(n+cs.length)%cs.length;var c=cs[i];s.scrollTo({left:c.offsetLeft-(s.clientWidth-c.offsetWidth)/2,behavior:i===0?'auto':'smooth'});var v=c.querySelector('video');if(v){v.currentTime=0;v.play&&v.play().catch(function(){});}}
 ['touchstart','pointerdown','wheel'].forEach(function(e){s.addEventListener(e,function(){hold=Date.now()+3000;},{passive:true});});
 s.addEventListener('scroll',function(){if(Date.now()<hold){var m=s.scrollLeft+s.clientWidth/2,b=0,d=1e9;cs.forEach(function(c,k){var x=Math.abs(c.offsetLeft+c.offsetWidth/2-m);if(x<d){d=x;b=k;}});i=b;}},{passive:true});
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(Date.now()>=hold&&!document.hidden)go(i+1);},ms);
-if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play&&v.play().catch(function(){});}else v.pause();});},{root:s,threshold:.3});s.querySelectorAll('video').forEach(function(v){io.observe(v);});}
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.currentTime=0;v.play&&v.play().catch(function(){});}else v.pause();});},{root:s,threshold:.6});s.querySelectorAll('video').forEach(function(v){io.observe(v);});}
 })();</script>
