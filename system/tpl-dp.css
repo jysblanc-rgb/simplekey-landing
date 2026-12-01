@@ -23,7 +23,7 @@
 .t-demo .dm-sw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(50% - 39%) 4px;margin-top:44px;scrollbar-width:none}   /* crs3 카드 사이 8, 제목 → 카드 묶음사이 88 범위 아래쪽 */
 .t-demo .dm-sw::-webkit-scrollbar{display:none}
 .t-demo .dm-c{flex:0 0 78%;max-width:420px;margin:0;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:#000}
-.t-demo .dm-v{position:relative;aspect-ratio:16/10;background:#000}
+.t-demo .dm-v{position:relative;aspect-ratio:1/1;background:#000}   /* 띠를 영상 위에 겹친 뒤에도 카드 높이는 전과 같게(16:10 영상 + 64 띠 ≈ 6:5) */
 .t-demo .dm-v video,.t-demo .dm-v img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
 .t-demo .dm-no{position:absolute;left:10px;top:10px;z-index:2;min-width:34px;height:34px;padding:0 6px;border-radius:999px;background:rgba(35,24,21,.78);color:var(--tp-white);font-size:var(--t-label);font-weight:800;display:grid;place-items:center}
 .t-demo .dm-want{position:absolute;inset:0;display:grid;place-items:center;padding:20px;font-size:var(--t-label);color:var(--text-on-dark-sub);text-align:center}

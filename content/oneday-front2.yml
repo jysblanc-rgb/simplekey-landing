@@ -89,7 +89,7 @@ sections:
       ds: 구글 캘린더에 일정이 종류별 색으로 채워짐
       vid: /assets/oneday/hero-calendar.mp4
       poster: /assets/oneday/hero-calendar.jpg
-    - nm: 보고서 작성
+    - nm: 광고 성과 브리핑 자동 작성
       ds: 보고서가 자동으로 써짐
       img: /assets/oneday/demo-report.jpg
     - nm: 타깃 리서치
