@@ -110,10 +110,10 @@ sections:
     stat_on: 1
     stats:
     - k: 알아서 일하는
-      v: AI 팀을
+      v: <em>AI 팀</em>을
       s: 만들고
     - k: 인건비
-      v: 수천만 원을
+      v: <em>수천만 원</em>을
       s: 절약하고 있습니다
 - pattern: t-case2
   bg: dark
@@ -171,8 +171,8 @@ sections:
     hand: 나만 제대로<br>못 쓰는 것 같죠?
     worries:
     - 클로드도 깔았는데<br>이렇게 쓰는 게 맞는지 모르겠고
-    - 옆 회사는<br>“우리 싹 다 AI로 자동화했어”라는데
     end: 나만 뒤처지는 것 같아<br><em>불안</em>하시죠?
+    bubble: 옆 회사는<br>“우리 싹 다 AI로 자동화했어”라는데
 - pattern: t-worry
   bg: dark
   id: s1-2
@@ -402,6 +402,34 @@ sections:
         c: s18 m
 - pattern: t-case2
   bg: dark
+  id: s8-1
+  pad: lg
+  fields:
+    items:
+    - lab: 매일 송장 정리에<br>붙잡혀 있던 대표
+      pre: AI 직원에게 넘긴 뒤
+      big: “완전 신세계”
+      img: /assets/oneday/m/k8-songjang.jpg
+      alt: 송장 업무 카톡 후기
+      dash: 1
+      z:
+      - 송장 업무도 거래처마다 들어가서<br>다운받고 각자 업로드하고 이랬는데
+- pattern: t-case2
+  bg: dark
+  id: s8-2
+  pad: lg
+  fields:
+    items:
+    - lab: 원고를 혼자<br>붙들고 있던 대표
+      pre: AI 직원과 함께
+      big: <small>원고 1차안</small><br>50% → 100%
+      img: /assets/oneday/m/k8-wongo.jpg
+      alt: 책 원고 카톡 후기
+      dash: 1
+      z:
+      - 책 원고 50% 작성하다가 중단된 것을<br>AI 비서 활용해서 <b>100% 원고 1차안</b> 작성
+- pattern: t-case2
+  bg: dark
   id: s8-3
   pad: lg
   fields:
@@ -522,32 +550,56 @@ sections:
       - t: 위임 공식<small>입니다</small>
         c: s54 w9 a
 - pattern: t-firms
-  bg: dark
+  bg: white
   id: s11
   pad: lg
   fields:
     head: 수십억대부터<br>수백억 회사까지<br><em>대표님들이 찾는 곳</em>
-    items:
-    - logo: /assets/oneday/m/lg-beaund-vnd.png
-      who: 연 매출 200억대 뷰티 커머스 뷰앤디
-      res: 업무 시스템 구축 3개월 만에<br>업무 효율 <em>2배</em>
-    - logo: /assets/oneday/m/lg-pokealldays.png
-      who: 연 매출 200억 F&B 포케올데이
-      res: 1.5개월 만에 업무 효율 <em>2배</em>
-    - logo: /assets/oneday/m/lg-saladia.png
-      who: 100호점 이상 F&B 프랜차이즈 샐러디아
-      res: 신규 <em>3개 직무</em> 채용
+    rows:
+    - dir: l
+      logos:
+      - /assets/oneday/m/lg/l01.png
+      - /assets/oneday/m/lg/l02.png
+      - /assets/oneday/m/lg/l03.png
+      - /assets/oneday/m/lg/l04.png
+      - /assets/oneday/m/lg/l05.png
+      - /assets/oneday/m/lg/l06.png
+      - /assets/oneday/m/lg/l07.png
+      - /assets/oneday/m/lg/l08.png
+      - /assets/oneday/m/lg/l09.png
+      - /assets/oneday/m/lg/l10.png
+      - /assets/oneday/m/lg/l11.png
+      - /assets/oneday/m/lg/l12.png
+      - /assets/oneday/m/lg/l13.png
+    - dir: r
+      logos:
+      - /assets/oneday/m/lg/l14.png
+      - /assets/oneday/m/lg/l15.png
+      - /assets/oneday/m/lg/l16.png
+      - /assets/oneday/m/lg/l17.png
+      - /assets/oneday/m/lg/l18.png
+      - /assets/oneday/m/lg/l19.png
+      - /assets/oneday/m/lg/l20.png
+      - /assets/oneday/m/lg/l21.png
+      - /assets/oneday/m/lg/l22.png
+      - /assets/oneday/m/lg/l23.png
+      - /assets/oneday/m/lg/l24.png
+      - /assets/oneday/m/lg/l25.png
+    stats:
     - who: 뷰티 브랜드, 5명이 일하는 회사
-      res: 1.5개월 만에 월 매출 7억 → <em>21억</em>
-    - logo: /assets/oneday/m/lg-probel.png
-      who: 구강용품 브랜드 P사
-      res: 연 매출 10억대 →<br>약 1년 반 만에 <em>80억대</em>
-      q: '대표님 카톡: 심플키 잡고 들어간 게<br>신의 한 수였던 것 같아요'
-    - logo: /assets/oneday/m/lg-stretail.png
-      who: 제조 공장 에스티리테일
-      res: 체계적인 업무 전달로<br>대표·직원 간 불필요한 소통 시간 단축
-    - logo: /assets/oneday/m/lg-emmitt.png
-      who: 30인 이상 병원 에미뜨의원
-      res: 다른 병원 <em>4곳</em> 소개로 이어짐
-    - who: 건기식 브랜드 웰니스엠에스
-      res: 핵심은 툴이 아니라 시스템
+      when: 1.5개월 만에 월 매출
+      from: 7억 →
+      num: 21억
+    - who: 구강용품 브랜드 P사
+      when: 약 1년 반 만에 연 매출
+      from: 10억대 →
+      num: 80억대
+    - who: 연 매출 200억대 뷰티 커머스 뷰앤디
+      when: 업무 시스템 구축 3개월 만에 업무 효율
+      num: 2배
+    chips:
+    - 포케올데이 · 1.5개월 만에 업무 효율 2배
+    - 샐러디아 · 신규 3개 직무 채용
+    - 에미뜨의원 · 다른 병원 4곳 소개로 이어짐
+    - 에스티리테일 · 대표·직원 간 소통 시간 단축
+    - 웰니스엠에스 · 핵심은 툴이 아니라 시스템

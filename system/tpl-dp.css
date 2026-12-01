@@ -140,14 +140,6 @@
 .t-host .hs-ph{width:220px;height:220px;margin:28px auto 0;border-radius:50%;overflow:hidden;background:var(--tp-orange)}.t-host .hs-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}   /* crs20 동그란 사진 폭 56% */
 .t-host .hs-card{list-style:none;margin:-18px auto 0;padding:22px 18px 16px;max-width:340px;background:var(--tp-white);border-radius:16px;box-shadow:0 10px 26px rgba(35,24,21,.1);text-align:left;position:relative}
 .t-host .hs-card li{font-size:var(--t-body);line-height:1.5;color:var(--tp-ink);padding:10px 0;word-break:keep-all}.t-host .hs-card li+li{border-top:1px solid var(--tp-line)}.t-host .hs-card b{color:var(--accent)}
-/* t-firms ## 11 — crs18 제목 + crs22 카드 */
-.t-firms .fm-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin:0;word-break:keep-all}.t-firms .fm-h em{font-style:normal;color:var(--accent)}
-.t-firms .fm-list{display:grid;gap:12px;margin-top:48px;text-align:left}
-.t-firms .fm{display:flex;gap:14px;align-items:center;padding:16px;border-radius:14px;background:rgba(255,255,255,.06)}
-.t-firms .fm-logo{flex:none;width:76px;height:44px;border-radius:8px;background:var(--tp-white);display:grid;place-items:center;padding:4px 6px}.t-firms .fm-logo img{max-width:100%;max-height:100%;object-fit:contain}
-.t-firms .fm-who{margin:0;font-size:var(--t-label);line-height:1.45;color:var(--text-on-dark-sub);word-break:keep-all}
-.t-firms .fm-res{margin:4px 0 0;font-size:var(--t-sub);line-height:1.45;font-weight:800;color:var(--text-on-dark);word-break:keep-all}.t-firms .fm-res em{font-style:normal;color:var(--accent)}
-.t-firms .fm-q{margin:6px 0 0;font-size:var(--t-label);line-height:1.5;color:var(--text-on-dark-sub)}
 .t-fr .ln small{font-size:var(--t-main);font-weight:800;margin-left:2px}   /* crs4 「의」처럼 꼬리말은 작게 같은 줄 */
 .bg-warm .t-fr .fr-dots,.bg-white .t-fr .fr-dots{background-image:radial-gradient(circle,var(--tp-orange) 2.5px,transparent 3px)}
 .t-host .hs-card b{color:var(--tp-ink);font-weight:800}
@@ -158,7 +150,6 @@
 .t-fr .fr-shotrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scrollbar-width:none;align-items:flex-start}.t-fr .fr-shotrow::-webkit-scrollbar{display:none}
 .t-fr .fr-shotrow .fr-shot{flex:0 0 70%;margin:0;scroll-snap-align:center}   /* 옆 캡처는 30% 보이게(B5 기준) */
 .t-host .hs-ph{background:var(--tp-tint)}.t-host .hs-ph img{object-fit:cover;object-position:50% 0;transform:translateY(14px)}   /* crs20 색 원 + 누끼 */
-.t-firms .fm-logo{width:84px;height:48px;padding:6px 8px}
 /* 지적 기준표 B8: 제목 → 다음 덩어리(그림·카드·띠) 48 이상 (지영님 12/01 15:17) */
 .t-case2 .c2-shot,.t-case2 .c2-shot.dash{margin-top:48px}
 .t-fr .fr-r:has(.fr-n),.t-fr .fr-r:has(.fr-strip),.t-fr .fr-shotrow,.t-fr .fr-r:has(.fr-cmp),.t-fr .fr-r:has(.fr-shot){margin-top:48px}
@@ -190,9 +181,27 @@
 .t-case2 .c2-shot.dash{padding-bottom:40px}.t-fr .fr-shot{padding-bottom:40px}   /* 확대 칸이 캡처 형광펜 줄을 덮지 않게 겹치는 자리는 테두리 안 빈칸 */
 /* 12/01 세스 검수 2차 */
 .t-demo .dm-sw{gap:48px}   /* B5: 멈췄을 때 옆 카드 0% (카드 342 + 양옆 24 여백 → 간격 48이면 이웃이 화면 밖) */
-.t-firms .fm{display:grid;grid-template-columns:84px 1fr;column-gap:12px;row-gap:8px;align-items:center}.t-firms .fm-tx{display:contents}.t-firms .fm-who{grid-column:2}.t-firms .fm-res,.t-firms .fm-q{grid-column:1/3;margin:0}
-.t-firms .fm:not(:has(.fm-logo)) .fm-who{grid-column:1/3}   /* 결과 줄은 카드 전체 폭(약 310) = 서브 17자 줄바꿈 */
 #s1-3c .fr-cmp{align-items:center;gap:14px;padding:22px 12px}
 #s1-3c .fr-cmp .s16{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.08);font-size:var(--t-sub);text-decoration:none;opacity:1;color:var(--text-on-dark-sub)}
 #s1-3c .fr-cmp .s20{display:grid;place-items:center;width:150px;height:150px;border-radius:50%;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-main);font-weight:900;line-height:1.25;text-align:center;padding:10px;word-break:keep-all}   /* crs38 빙산: 보이는 작은 것(새 툴) < 아래 큰 것(일을 넘기는 법) = 원 크기로 대비 */
 #s1-3c .fr-cmp .s20{width:160px;height:160px}
+/* t-firms ## 11 다시(21:05): 이상한 s02 로고 마퀴 + crs20 숫자 카드 + crs6 칩 */
+.t-firms .fm-h{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--tp-ink);margin:0;word-break:keep-all}.t-firms .fm-h em{font-style:normal;color:var(--accent)}
+.t-firms .fm-mqs{display:flex;flex-direction:column;gap:18px;margin-top:40px;overflow:hidden}
+.t-firms .fm-mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.t-firms .fm-trk{display:flex;align-items:center;gap:30px;width:max-content;animation:dm-l 44s linear infinite}.t-firms .fm-mq.r .fm-trk{animation-name:dm-r;animation-duration:40s}
+.t-firms .fm-lg{flex:none;display:grid;place-items:center;height:40px}.t-firms .fm-lg img{height:40px;width:auto}   /* 이상한 s02 로고 높이 28~45 */
+@media (prefers-reduced-motion:reduce){.t-firms .fm-trk{animation:none}}
+.t-firms .fm-st{list-style:none;margin:40px auto 0;padding:4px 18px;max-width:342px;background:var(--tp-white);border-radius:16px;box-shadow:0 10px 26px rgba(35,24,21,.1);text-align:left}
+.t-firms .fm-st li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}.t-firms .fm-st li+li{border-top:1px solid var(--tp-line)}
+.t-firms .fm-who{display:flex;flex-direction:column;gap:2px;min-width:0}.t-firms .fm-who b{font-size:var(--t-label);font-weight:800;color:var(--tp-ink);line-height:1.4;word-break:keep-all}.t-firms .fm-who span{font-size:var(--t-label);color:var(--tp-body);line-height:1.4;word-break:keep-all}
+.t-firms .fm-num{flex:none;margin:0;text-align:right;line-height:1}.t-firms .fm-num small{display:block;font-size:var(--t-label);color:var(--tp-body);margin-bottom:4px}.t-firms .fm-num strong{font-size:var(--t-word);font-weight:900;color:var(--accent);letter-spacing:-.03em}   /* crs20 숫자 크게 강조색 · AWC 빅넘버 약 44 */
+.t-firms .fm-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:24px}.t-firms .fm-chips span{font-size:var(--t-label);font-weight:700;padding:8px 12px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);word-break:keep-all}
+/* 21:07 지영님: 숫자 카드는 「AI 팀」「수천만 원」만 주황 / 1-1 아래 줄 잘 보이게 */
+.t-demo .dm-st b{color:var(--text-on-dark)}.t-demo .dm-st b em{font-style:normal;color:var(--accent)}
+.t-pain .pn-worries p{font-size:var(--t-sub);color:#fff!important;font-weight:700;margin:0}
+.t-pain .pn-bb{position:relative;display:inline-block;margin:28px auto 0;max-width:330px;background:var(--tp-white);color:var(--tp-ink);font-size:var(--t-sub);font-weight:700;line-height:1.5;padding:14px 18px;border-radius:18px 18px 18px 4px;word-break:keep-all}   /* 1-2 말풍선(.t-worry .wr-b) 부품 그대로 */
+.t-firms .fm-lg,.t-firms .fm-lg img{height:34px}.t-firms .fm-trk{gap:34px}.t-firms .fm-mqs{margin-top:32px;gap:16px}
+.t-firms .fm-st{margin-top:32px}.t-firms .fm-st li{padding:11px 0}
+.t-firms .fm-chipq{margin-top:20px}.t-firms .fm-chipq .fm-trk{gap:8px;animation-duration:36s}.t-firms .fm-chip{flex:none;font-size:var(--t-label);font-weight:700;padding:8px 12px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);white-space:nowrap}
+.t-firms .fm-lg{height:32px;width:auto}.t-firms .fm-lg img{height:auto;width:auto;max-height:28px;max-width:104px}   /* 이상한 s02: 로고 높이 28~45, 넓은 로고는 폭으로 맞춤 */

@@ -1,7 +1,12 @@
-<!-- meta: bg=dark pad=lg id=firms -->
-<!-- tags: 역할 = 05 신뢰 + 07 증거 · 재료 꼴 = 회사 카드 반복 · 그룹 원데이 ## 11(12/01 detail-page-design) -->
-<!-- 구획 템플릿 t-firms · 빌린 패턴: ① 큰 제목 3줄, 마지막 줄만 강조색 = 크리투스 crs18(refs/slices/cr/crs18.jpg) ② 같은 틀 카드 반복(그림 → 제목 → 증거) = 크리투스 crs22(refs/slices/cr/crs22.jpg, 번호 원 대신 회사 로고) ③ 숫자·결과 낱말만 강조색 = 00 공통 원칙 1번. 로고가 없으면 칸이 안 보이고 이름만 -->
+<!-- meta: bg=white pad=lg id=firms -->
+<!-- tags: 역할 = 05 신뢰 + 07 증거 · 재료 꼴 = 로고 + 숫자 · 그룹 원데이 ## 11(12/01 detail-page-design, 21:05 지영님 「저게 최선인가?」 뒤 다시 지음) -->
+<!-- 구획 템플릿 t-firms · 빌린 패턴: ① 로고월 마퀴 = 이상한마케팅 slice_02(/Users/blanca/Documents/simplekey-refs/isanghan/slice_02.png: 흰 바탕, 로고 높이 28~45, 줄마다 반대 방향으로 흐름, 07 증거 (1 of 2) 「로고월 마퀴」 줄) → 「수십억대부터 수백억 회사까지」를 글 대신 로고 수로 ② 숫자 카드 = 크리투스 crs20(refs/slices/cr/crs20.jpg: 흰 카드, 왼쪽 이름 작게 · 오른쪽 숫자 크게 강조색, 줄 사이 가는 선) + AWC slice_06 빅넘버 3종(07 증거 (1 of 2) 잰 값: 숫자 3개 약 44px 굵게, 단위 작게 강조색. 이미지는 아이클라우드 온라인 전용이라 못 열어 잰 값으로) → 숫자가 가장 센 3곳만 ③ 나머지 회사 = 짧은 칩 한 줄이 흐름(크리투스 crs6 칩 + 이상한 s02 흐르는 줄, 높이 줄이려고). 숫자는 확정본 숫자만 -->
 <div class="tp t-firms tp-c"><div class="tw">
 <h2 class="fm-h">{{{head}}}</h2>
-<div class="fm-list">{{#items}}<article class="fm">{{#logo}}<span class="fm-logo"><img src="{{logo}}" alt="" loading="lazy"></span>{{/logo}}<div class="fm-tx"><p class="fm-who">{{{who}}}</p><p class="fm-res">{{{res}}}</p>{{#q}}<p class="fm-q">{{{q}}}</p>{{/q}}</div></article>{{/items}}</div>
-</div></div>
+</div>
+<div class="fm-mqs">{{#rows}}<div class="fm-mq {{dir}}"><div class="fm-trk">{{#logos}}<span class="fm-lg"><img src="{{.}}" alt="" loading="lazy"></span>{{/logos}}{{#logos}}<span class="fm-lg" aria-hidden="true"><img src="{{.}}" alt="" loading="lazy"></span>{{/logos}}</div></div>{{/rows}}</div>
+<div class="tw">
+<ul class="fm-st">{{#stats}}<li><div class="fm-who"><b>{{{who}}}</b><span>{{{when}}}</span></div><p class="fm-num">{{#from}}<small>{{{from}}}</small>{{/from}}<strong>{{{num}}}</strong></p></li>{{/stats}}</ul>
+</div>
+<div class="fm-mq fm-chipq"><div class="fm-trk">{{#chips}}<span class="fm-chip">{{{.}}}</span>{{/chips}}{{#chips}}<span class="fm-chip" aria-hidden="true">{{{.}}}</span>{{/chips}}</div></div>
+</div>
