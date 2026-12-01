@@ -1,0 +1,514 @@
+# 앞부분 13블록 시험 빌드(12/01). 생성: scratchpad gen_front.py (copy2yml 아님). 공개 X(noindex)
+page:
+  slug: oneday-front
+  base: base-product.html
+  nav_cta: 날짜 고르고 결제하기
+  title: 그룹 원데이 상세페이지 앞부분 시험판 · 심플키
+  description: 앞부분 13블록 시험 빌드 (비공개)
+  extra_css:
+  - /system/tpl.css
+  noindex: true
+sections:
+- pattern: t-fr
+  bg: dark
+  id: fr1
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      pill: 코딩 1도 몰랐던 대표님들이
+    - k: tight
+      ln:
+      - t: AI 직원에게
+        c: s26 w5
+    - ln:
+      - t: 하루 <em class="a">4시간</em>을
+        c: s54 w9
+      - t: 넘긴 방법
+        c: s54 w9
+    - phs: '[영상 제안] 시연 10초 안팎, 빠르게 이어 붙임: 계약서 빈칸 자동 채우기, 견적서 자동 채우기, 3채널 글 동시 작성 (패캠시연재료_2-3-1, 견적서_시트채우기_v3, 3-1-2). 편집 필요'
+    - ln:
+      - t: '''<em>알아서 일하는</em>'
+        c: s26 w4
+      - t: <em>AI 팀</em>'을 만들고
+        c: s26 w4
+    - ln:
+      - t: <em>인건비</em> <em class="a">수천만 원</em>을
+        c: s26 w4
+      - t: 절약했습니다.
+        c: s26 w4
+- pattern: t-fr
+  bg: warm
+  id: fr2
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 재고 관리 · 주문 처리 · CS 응대
+        c: s16 m
+      - t: SNS 운영 · 신입 교육 · 대표 더블체크
+        c: s16 m
+      - t: 송장 업무 · 책 원고 초안
+        c: s16 m
+      - t: 병원 수가 확인 · 음성으로 일 지시
+        c: s16 m
+      - t: 이메일 브리핑
+        c: s16 m
+    - ln:
+      - t: 이커머스 · 뷰티 · F&B · 병원 · 치과
+        c: s16 m
+      - t: 마케팅 · 쇼핑몰 · 제조 · 1인 커머스
+        c: s16 m
+    - ln:
+      - t: AI 직원이
+        c: s26 w8
+      - t: 실제로 해낸 일들
+        c: s26 w8
+    - k: fr-sw
+      cards:
+      - 'no': 01 / 17
+        nm: 문의 관리 대시보드
+        ds: 카톡·인스타·네이버 문의가 시트로 쌓이고 답변 초안이 붙음
+        vid: /assets/oneday/demo-inquiry-board.mp4
+        poster: /assets/oneday/demo-inquiry-board.jpg
+      - 'no': 02 / 17
+        nm: CS 응대
+        ds: 카톡 채널 고객 문의에 AI 직원이 답장
+        vid: /assets/oneday/demo-cs.mp4
+        poster: /assets/oneday/demo-cs.jpg
+      - 'no': 03 / 17
+        nm: 계약서 빈칸 자동 채우기
+        ds: 표준 비밀유지계약서 빈칸 19곳이 한 번에 채워짐
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_2-3-1_최종.mp4 (영상 20초)'
+      - 'no': 04 / 17
+        nm: 계약서 조항 검토
+        ds: 불리한 조항에 노란 표시와 댓글이 달림
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_2-3-3_최종.mp4 (영상 17초)'
+      - 'no': 05 / 17
+        nm: 콘텐츠 주제 뽑기
+        ds: 「11월 콘텐츠 주제 뽑아줘」, 노션에 카드 13개
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_3-1-1_311_final.mp4 (영상 10초)'
+      - 'no': 06 / 17
+        nm: 3채널 글 동시 작성
+        ds: 한 소재가 인스타·스레드·블로그 문체로 동시에 써짐
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_3-1-2_312_final.mp4 (영상 10초)'
+      - 'no': 07 / 17
+        nm: 견적서 자동 채우기
+        ds: 수량·단가만 주면 견적서 칸이 채워짐
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_견적서_시트채우기_v3.mp4 (영상 25초)'
+      - 'no': 08 / 17
+        nm: 미팅 팔로업 정리
+        ds: 미팅 내용을 개요·확정 사항·요청 서류로 정리
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_영업4_팔로업_v2.mp4 (영상 23초)'
+      - 'no': 09 / 17
+        nm: 팔로업 메일 작성
+        ds: 메일 작성창에 팔로업 메일이 써짐 (발송 전 임시보관)
+        vid: /assets/oneday/demo-followup-mail.mp4
+        poster: /assets/oneday/demo-followup-mail.jpg
+      - 'no': 10 / 17
+        nm: 회의록 자동 정리
+        ds: 안건별 논의와 품목·수량·금액 표로 정리
+        vid: /assets/oneday/demo-minutes.mp4
+        poster: /assets/oneday/demo-minutes.jpg
+      - 'no': 11 / 17
+        nm: 일정 자동 배치
+        ds: 구글 캘린더에 일정이 종류별 색으로 채워짐
+        vid: /assets/oneday/hero-calendar.mp4
+        poster: /assets/oneday/hero-calendar.jpg
+      - 'no': 12 / 17
+        nm: 보고서 작성
+        ds: 보고서가 자동으로 써짐
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_성과브리핑_완성본* (이미지)'
+      - 'no': 13 / 17
+        nm: 타깃 리서치
+        ds: 누구에게 팔지 리서치를 한 장으로 정리
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_타깃리서치* (이미지)'
+      - 'no': 14 / 17
+        nm: 거래처별 발주서
+        ds: 주문 엑셀이 거래처별 발주서로 나뉨
+        want: '영상·화면 연결 예정: 거버A7/운영/2-1-1. 거래처별 발주서 만들기.mp4 (영상 21초)'
+      - 'no': 15 / 17
+        nm: 광고 캠페인 세팅
+        ds: 메타 광고 관리자에 캠페인과 소재 세팅
+        want: '영상·화면 연결 예정: PM드라이브 3-3-2. 캠페인 및 소재 세팅 영상에서 캡처 (이미지)'
+      - 'no': 16 / 17
+        nm: 광고 예산 관리
+        ds: 광고 예산을 보며 운영하는 화면
+        want: '영상·화면 연결 예정: PM드라이브 3-3-3. 광고 예산 관리 및 운영 영상에서 캡처 (이미지)'
+      - 'no': 17 / 17
+        nm: 세금계산서 매월 자동 발행
+        ds: 매월 세금계산서 자동 발행
+        want: '영상·화면 연결 예정: 거버Raw/패캠시연재료_세금계산서발행* (이미지 3장+전체)'
+- pattern: t-fr
+  bg: dark
+  id: fr4
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 이게 전부가 아닙니다
+        c: s26 w8 a
+    - ln:
+      - t: 지금도
+        c: s20
+      - t: <em>일을 넘긴 대표님</em>이
+        c: s20
+      - t: 계속 늘고 있습니다
+        c: s20
+    - &id001
+      vl: true
+    - ln:
+      - t: 대표님들의 <em>하루</em>가
+        c: s20
+      - t: 실제로 달라지고 있습니다.
+        c: s20
+- pattern: t-fr
+  bg: white
+  id: fr5
+  pad: lg
+  fields:
+    rows:
+    - k: case
+      ln:
+      - t: '[AI 자동화가 막막하기만<br>했던 마케팅 회사 대표]'
+        c: s16 m
+      - t: 심플키를 만나고
+        c: s18 m
+      - t: <em class="a">하루 만에</em> 해결
+        c: s26 w5
+      - t: 「어떻게, 어디서부터 해야 하는 건지<br>감이 안 오고 너무 막막했습니다.」
+        c: s16 q
+      - t: 「오늘 심플키 만나고 4시간 만에 해결이 되었습니다.」
+        c: s16 q
+    - k: case
+      ln:
+      - t: '[클로드를 깔아만 놨던 1인 이커머스 대표]'
+        c: s16 m
+      - t: 깔아만 놨던 클로드에게
+        c: s18 m
+      - t: <em>반복 업무</em>를 맡기기 시작
+        c: s26 w5
+      - t: 「당연히 반복 업무는 클로드에게<br>맡겨야 되는 것 같습니다」
+        c: s16 q
+    - k: case
+      ln:
+      - t: '[직원 없이 혼자 일하던 1인 커머스 대표]'
+        c: s16 m
+      - t: 직원 없이 혼자였는데
+        c: s18 m
+      - t: <em>일 맡길 직원</em>이 생겼다
+        c: s26 w5
+      - t: 「진짜 능력 있는 경력자 직원<br>2~3명 데리고 있는 거 같아요」
+        c: s16 q
+      - t: 「1인임에도 사업 확장을 할 여유가 생겼습니다」
+        c: s16 q
+- pattern: t-fr
+  bg: warm
+  id: fr11
+  pad: lg
+  fields:
+    rows:
+    - emo: 🤔
+    - k: tight
+      ln:
+      - t: 하지만 대표님은요?
+        c: s18 m
+    - k: tight
+      ln:
+      - t: AI, 다들 쓴다는데
+        c: s26 w8
+    - ln:
+      - t: 나만 제대로 못 쓰는 것 같죠?
+        c: s18 m
+    - k: list
+      ln:
+      - t: 클로드도 깔았는데 이렇게 쓰는 게 맞는지 모르겠고
+        c: s16
+      - t: 강의도 몇 개 들었는데 내 일은 그대로고
+        c: s16
+      - t: 옆 회사는 「우리 싹 다 AI로 자동화했어」라는데
+        c: s16
+    - ln:
+      - t: 나만 <em>뒤처지는</em> 것 같아
+        c: s26 w5 g
+      - t: <em>불안</em>하시죠?
+        c: s26 w5 g
+- pattern: t-fr
+  bg: white
+  id: fr12
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 오늘은 이 툴, 다음 주엔 저 툴
+        c: s18 m
+    - ln:
+      - t: 또 새로 나왔다고?
+        c: s26 w8
+    - k: list
+      ln:
+      - t: 이것도 배워야 하나?
+        c: s16
+      - t: 지난달 배운 건 벌써 옛날 거라는데...
+        c: s16
+      - t: 다 따라가다간 정작 내 일은 언제 하지...
+        c: s16
+    - k: tight
+      ln:
+      - t: 그렇게 오늘도
+        c: s18 m
+    - ln:
+      - t: <em class="a">업무</em>에 치여서
+        c: s26 w5
+      - t: <em>하루</em>를 마감합니다
+        c: s26 w5
+- pattern: t-fr
+  bg: dark
+  id: fr12b
+  pad: lg
+  fields:
+    rows:
+    - k: fr-stack
+      stack:
+      - img: /assets/oneday/news/1-newsis.png?v=4
+        alt: 뉴시스 「"직원 뽑을 바엔 AI 쓴다"…매출 100만달러 넘는 'AI 1인 기업' 2년 만에 2배 급증」
+      - img: /assets/oneday/news/2-newspim.png?v=4
+        alt: 뉴스핌 「"AI직원 35명 고용 '무인 부서'…한달 '인건비' 단돈 300만원"」
+      - img: /assets/oneday/news/3-yonhap.png?v=4
+        alt: 연합뉴스 「[AI프리즘] 오픈AI "AI 잘 쓰는 기업 8.6배 앞서…업무를 재설계하라"」
+    - ln:
+      - t: 발 빠른 대표님들은 이미
+        c: s26 w8
+      - t: AI에게 일을
+        c: s26 w8
+      - t: 넘기고 있습니다
+        c: s26 w8
+    - ln:
+      - t: <em class="a">격차</em>는 벌어지는 중입니다
+        c: s20
+- pattern: t-fr
+  bg: warm
+  id: fr13a
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 그래서 더 배우는데도
+        c: s18 m
+    - ln:
+      - t: '''이렇게 많이 배우는데'
+        c: s20 g
+      - t: 왜 <em>내 일</em>은 그대로지?'
+        c: s26 w5 g
+    - k: tight
+      ln:
+      - t: 이유는
+        c: s18 m
+    - ln:
+      - t: <em>처음</em>부터 이렇게
+        c: s20 w5
+      - t: 믿었기 때문입니다
+        c: s20 w5
+- pattern: t-fr
+  bg: white
+  id: fr13
+  pad: lg
+  fields:
+    rows:
+    - emo: 💭
+    - k: list
+      ln:
+      - t: 새 툴이 나오면 그것부터 배워야 한다
+        c: s16
+      - t: 남들 하는 자동화는 나도 다 따라 해야 한다
+        c: s16
+      - t: 터미널 띄우고 코딩까지 알아야 제대로 쓴다
+        c: s16
+    - *id001
+    - emo: ☝️
+    - ln:
+      - t: 전부 틀렸습니다!
+        c: s26 w8 a
+    - ln:
+      - t: 넘기는 법을 모르면
+        c: s18 m
+      - t: 툴이 바뀔 때마다 처음부터
+        c: s18 m
+    - ln:
+      - t: 알면 <em>어떤 툴</em>이 와도
+        c: s26 w5
+      - t: 일은 넘어갑니다
+        c: s20
+    - *id001
+    - ln:
+      - t: AI에게 일을 맡길 때
+        c: s18 m
+      - t: 결과를 가르는 건
+        c: s18 m
+      - t: AI 기술이 아닌
+        c: s18 m
+    - ln:
+      - t: <em class="a">위임 역량</em>
+        c: s44 w9
+      - t: 입니다!
+        c: s26 w8
+    - cmp:
+        l: 새 툴
+        r: 일을 넘기는 법
+- pattern: t-fr
+  bg: warm
+  id: fr13b
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 업무 영역별 자동화 강의·컨설팅
+        c: s18 m
+    - ln:
+      - t: 마케팅팀 자동화 몇백만 원, 그 일만 됩니다
+        c: s16 m
+      - t: CS팀 자동화 또 몇백만 원, 그 일만 됩니다
+        c: s16 m
+      - t: 새 일이 생기면 처음부터 다시
+        c: s16 m
+    - k: vs
+      ln:
+      - t: VS
+        c: s44 w9 a
+    - k: tight
+      pill: 위임 공식 한 번
+    - ln:
+      - t: 넘기는 법 하나로 어떤 일이든
+        c: s20 w5
+      - t: 새 일이 생겨도 같은 순서로
+        c: s20 w5
+      - t: AI 직원에게 이것저것 맡깁니다
+        c: s20 w5
+    - ln:
+      - t: 영역마다 <em>수백만 원</em> 내는 대신
+        c: s26 w8
+      - t: 넘기는 법 한 번이면 됩니다
+        c: s26 w8
+- pattern: t-fr
+  bg: white
+  id: fr13c
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 1인 이커머스 포트린 대표님도,
+        c: s18 m
+      - t: 1인 커머스 비○○슨 대표님도
+        c: s18 m
+    - k: tight
+      ln:
+      - t: 마케팅팀 위임법을 배운 게 아닙니다
+        c: s18 m
+    - ln:
+      - t: AI 직원에게 일을 넘기는 법
+        c: s26 w8
+      - t: 하나만 배웠습니다
+        c: s26 w8
+    - ln:
+      - t: 그런데 스스로 이것도,<br>저것도 넘기기 시작했어요
+        c: s18 m
+    - k: tight
+      ln:
+      - t: 포트린 대표님
+        c: s16 m
+    - ln:
+      - t: 넘기는 법만 배우고 <em class="a">12일</em> 뒤,
+        c: s26 w5
+      - t: <em>재고·주문·CS·SNS</em>를
+        c: s26 w5
+      - t: 스스로 넘겼습니다
+        c: s26 w5
+    - img1:
+        src: /assets/oneday/review-portrin-quote.png
+        alt: 포트린 대표님 후기 영상 한 장면 (얼굴 가림)
+    - k: tight
+      ln:
+      - t: 비○○슨 대표님
+        c: s16 m
+    - ln:
+      - t: <em>경력자 직원 2명 채용</em>을
+        c: s26 w5
+      - t: 접을 만큼 일을 넘겼습니다
+        c: s26 w5
+    - phs: '[사진 제안] 비○○슨 대표님 카톡 후기 원본 캡처 (이름·프사 가림, 재료 창고 0-2 재료 목록 확인)'
+- pattern: t-fr
+  bg: dark
+  id: fr14
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: AI를 쓰는 건 출발점일 뿐입니다.
+        c: s18 m
+    - ln:
+      - t: 중요한 건, <em>내 일</em>이
+        c: s26 w5
+      - t: '''실제로 넘어가느냐''입니다.'
+        c: s26 w5
+    - *id001
+    - k: tight
+      ln:
+      - t: 직원에게도, AI에게도
+        c: s18 m
+      - t: 일을 넘기는 공식
+        c: s18 m
+    - ln:
+      - t: 상위 1% 대표들의
+        c: s26 w5
+      - t: <em class="a">위임 공식</em>
+        c: s44 w9
+    - k: tight
+      ln:
+      - t: 정말 넘어가냐고요?
+        c: s18 m
+      - t: 이 공식으로 일을 넘긴 대표님들의 이야기
+        c: s18 m
+    - ln:
+      - t: 그대로 보여 드립니다
+        c: s26 w8
+- pattern: t-fr
+  bg: white
+  id: fr6
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 심플키를 만난
+        c: s20
+    - k: tight
+      ln:
+      - t: 대표님들의 후기
+        c: s26 w8
+    - ln:
+      - t: 모두 카톡으로 직접 남겨 주신 말입니다
+        c: s16 m
+    - img1:
+        src: /assets/oneday/review-b-kakao.jpg
+        alt: 1인 커머스 대표님 카톡 후기 (핵심 줄 형광펜)
+    - phs: '[사진 제안] 카톡 후기 캡처 여러 장 (개인정보 가림, 광고 사용 ✅ 판정된 것: 재료 창고 3 고객 후기 이미지·영상). 지금은 1장만 있음'
+- pattern: t-fr
+  bg: warm
+  id: fr7
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 저 대표님들이 <em class="a">특별</em>해서
+        c: s26 w8
+      - t: 된 거 아니냐고요?
+        c: s26 w8
+    - ln:
+      - t: 아니요. 다들 이런 일에
+        c: s18
+      - t: 붙잡혀 있던 대표님들이었습니다
+        c: s18
