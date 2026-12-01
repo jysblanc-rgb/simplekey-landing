@@ -39,7 +39,9 @@
 .t-worry .wr-b:nth-child(even){align-self:flex-end;border-radius:18px 18px 4px 18px}
 .t-worry .wr-vl{display:block;width:1px;height:56px;background:var(--text-on-dark);opacity:.35;margin:34px auto}   /* crs7 세로선 길이 120~250 중 짧게(묶음 짧음) */
 .t-worry .wr-mid{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub)}
-.t-worry .wr-box{margin:16px auto 0;max-width:330px;border:2px solid var(--tp-orange);border-radius:14px;padding:22px 16px 20px}   /* fc5s6 상자 폭 약 85% */
+.t-worry .wr-vl{margin:30px auto}
+.t-worry .wr-box{margin:96px auto 0;max-width:330px;border:2px solid var(--tp-orange);border-radius:14px;padding:84px 16px 22px;position:relative}   /* fc5s6 상자 폭 약 85% */
+.t-worry .wr-fig{position:absolute;left:50%;top:-80px;width:150px;height:150px;transform:translateX(-50%);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}   /* ccs7 인물 높이 약 150(폭 38%) */   /* fc5s6 상자 폭 약 85% */
 .t-worry .wr-pill{display:inline-block;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-lead);font-weight:800;line-height:1.3;padding:6px 14px;border-radius:6px}
 .t-worry .wr-big{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:12px}
 
@@ -47,32 +49,35 @@
 .t-turn .tn-s{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark)}
 .t-turn .tn-m{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark);margin-top:28px}
 .t-turn .tn-h{font-size:var(--t-main);line-height:1.42;font-weight:800;color:var(--text-on-dark);margin-top:10px}
+.t-turn .tn-h b{font-weight:900}
 .t-turn .tn-h .big{display:block;font-size:var(--t-word);line-height:1.2;color:var(--tp-orange);margin:6px 0}   /* crs18 셋째 줄만 크게 강조색 */
 .t-turn .tn-t{font-size:var(--t-sub);line-height:1.55;color:var(--text-on-dark-sub);margin-top:28px}
 
 /* --- t-vsone : crs64 → crs65 + fc2s19 체크 줄 --- */
 .t-vsone .vo-lab{display:inline-block;font-size:var(--t-label);font-weight:700;color:var(--tp-body);padding:6px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--tp-line2)}
-.t-vsone .vo-them{display:flex;flex-direction:column;gap:44px;margin-top:40px}            /* crs64 상대 문단 사이(142 실측, 문단 3개라 줄임) */
+.t-vsone .vo-them{display:flex;flex-direction:column;gap:28px;margin-top:32px}            /* crs64 상대 문단 사이(142 실측, 문단 3개라 줄임) */
 .t-vsone .vo-them p{font-size:var(--t-sub);line-height:1.55;color:var(--tp-body)}
 .t-vsone .vo-them b{font-weight:700;color:var(--tp-ink)}
-.t-vsone .vo-vs{font-size:var(--t-word);font-weight:900;line-height:1;color:var(--tp-orange);margin:62px 0 0;letter-spacing:0}   /* crs64 VS 아래 여백 62 */
-.t-vsone .vo-emo{display:block;font-size:var(--t-word);line-height:1;margin-top:66px}      /* crs65 묶음사이 66 */
+.t-vsone .vo-vs{font-size:var(--t-word);font-weight:900;line-height:1;color:var(--tp-orange);margin:44px 0 0;letter-spacing:0}   /* crs64 VS 아래 여백 62 */
+.t-vsone .vo-emo{display:block;font-size:var(--t-word);line-height:1;margin-top:44px}      /* crs65 묶음사이 66 */
 .t-vsone .vo-name{font-size:var(--t-word);line-height:1.2;font-weight:900;color:var(--tp-orange);margin-top:12px}
 .t-vsone .vo-us{list-style:none;margin:28px auto 0;padding:0;max-width:340px;background:var(--tp-white);border-radius:14px;box-shadow:0 8px 24px rgba(35,24,21,.08);text-align:left}
 .t-vsone .vo-us li{position:relative;font-size:var(--t-sub);line-height:1.5;color:var(--tp-ink);padding:16px 18px 16px 46px;word-break:keep-all}
 .t-vsone .vo-us li+li{border-top:1px solid var(--tp-line)}
-.t-vsone .vo-us li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:8px;border-left:3px solid var(--tp-orange);border-bottom:3px solid var(--tp-orange);transform:rotate(-45deg)}   /* fc2s19 체크 표시 */
+.t-vsone .vo-us li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:8px;border-left:3px solid var(--tp-ink);border-bottom:3px solid var(--tp-ink);transform:rotate(-45deg)}   /* fc2s19 체크 표시 */
 .t-vsone .vo-us b{font-weight:800}
 
 /* --- t-case2 : crs9 사례 + crs65 캡처 + crs18 결론 --- */
-.t-case2 .c2+.c2{margin-top:96px}                     /* crs9→crs10 조각 사이 빈칸(아래 114+위 127) 범위 아래쪽 */
-.t-case2 .c2-lab{display:inline-block;font-size:var(--t-body);font-weight:700;color:var(--text-on-dark);padding:2px 14px;border-left:2px solid var(--tp-orange);border-right:2px solid var(--tp-orange)}   /* crs9 대괄호 이름표 */
-.t-case2 .c2-pre{font-size:var(--t-lead);line-height:1.5;color:var(--text-on-dark);margin-top:30px}
+.t-case2 .c2+.c2{margin-top:64px}                     /* crs9→crs10 조각 사이 빈칸(아래 114+위 127) 범위 아래쪽 */
+.t-case2 .c2-lab{display:inline-block;font-size:var(--t-body);font-weight:700;color:var(--text-on-dark);padding:2px 14px;border-left:2px solid var(--text-on-dark-sub);border-right:2px solid var(--text-on-dark-sub)}   /* crs9 대괄호 이름표 */
+.t-case2 .c2-pre{font-size:var(--t-sub);line-height:1.5;color:var(--text-on-dark-sub);margin-top:20px}
 .t-case2 .c2-big{font-size:var(--t-word);line-height:1.2;font-weight:900;color:var(--tp-orange);margin-top:4px}
-.t-case2 .c2-main{font-size:var(--t-main);line-height:1.38;font-weight:800;color:var(--text-on-dark);margin-top:8px}
-.t-case2 .c2-shot{margin:32px auto 0;max-width:340px;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.t-case2 .c2-main{font-size:var(--t-main);line-height:1.38;font-weight:700;color:var(--text-on-dark);margin-top:8px}
+.t-case2 .c2-main b{font-weight:900}
+.t-case2 .c2-lab+.c2-main{margin-top:20px}
+.t-case2 .c2-shot{margin:20px auto 0;max-width:340px;border-radius:12px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
 .t-case2 .c2-shot img{display:block;width:100%;height:auto}
-.t-case2 .c2-vl{display:block;width:1px;height:80px;background:var(--text-on-dark);opacity:.35;margin:64px auto 40px}
+.t-case2 .c2-vl{display:block;width:1px;height:48px;background:var(--text-on-dark);opacity:.35;margin:48px auto 32px}
 .t-case2 .c2-endpre{font-size:var(--t-main);line-height:1.38;color:var(--text-on-dark)}
 .t-case2 .c2-end{font-size:var(--t-main);line-height:1.38;font-weight:400;color:var(--text-on-dark);margin-top:8px}
 .t-case2 .c2-end b{font-weight:900}
