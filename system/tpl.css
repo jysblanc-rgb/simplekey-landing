@@ -9,7 +9,11 @@
 :root{--tp-ink:#231815;--tp-body:#6E5D48;--tp-line:#EBE3D8;--tp-line2:#DCD1C1;--tp-soft:#FAF8F5;--tp-cream:#F5F0EA;--tp-cream2:#EBE3D8;--tp-tint:#FBE4CE;--tp-orange:#E87200;--tp-dark:#231815;--tp-white:#FFFFFF;--tp-kakao:#FEE500}
 .tp{--text-strong:var(--tp-ink);--text-body:var(--tp-body);--text-muted:var(--tp-body);--accent:var(--tp-orange);--accent-tint:var(--tp-tint);--cream-100:var(--tp-cream);--cream-200:var(--tp-cream2);--warm-050:var(--tp-soft);--warm-300:var(--tp-line2);--warm-500:var(--tp-body);--border-soft:var(--tp-line);--ink-900:var(--tp-ink);--brown-900:var(--tp-dark);--white:var(--tp-white)}
 .tp b,.tp strong,.tp h1,.tp h2,.tp h3{font-weight:700}
-.tp{--t-main:31px;--t-hero:36px;--t-word:58px;--t-sub:17px;--t-label:13px;--t-gap:20px;--t-r:20px}
+/* 글자 단계 = 지영님 12/01 01:32 확정 C안(대분류 54·강조 44·중간 헤드 26·앞줄 20·서브 18·본문 16·캡션 13). 강조 규칙 = ~/simplekey-work/parts/강조규칙.md */
+.tp{--t-main:26px;--t-hero:54px;--t-word:44px;--t-lead:20px;--t-sub:18px;--t-body:16px;--t-label:13px;--t-gap:20px;--t-r:20px}
+.tp-em{font-weight:900;color:inherit} /* 명사구만 굵게, 색 없음 */
+.tp-acc{color:var(--accent)} /* 강조색은 구획당 2개까지(기억할 하나 + 반전어·이야기 머리) */
+.tp-lead{font-size:var(--t-lead);font-weight:var(--fw-body)} .tp-body{font-size:var(--t-body)}
 .tp .tw{max-width:560px;margin:0 auto;padding:0 20px}
 .tp-c{text-align:center}
 .tp img{display:block;max-width:100%}
