@@ -554,10 +554,10 @@ sections:
       - t: <em class="a">발리 여행 중</em>에도
         c: s44 w9
     - clg:
-        c1: /assets/oneday/m/bali-c.jpg
-        a1: 발리 바닷가
-        c2: /assets/oneday/m/bali-pool.jpg
-        c3: /assets/oneday/m/bali-villa.jpg
+        c1: /assets/oneday/m/bali-villa.jpg
+        a1: 발리 풀빌라 선베드 무릎 위 노트북
+        c2: /assets/oneday/m/bali-c.jpg
+        c3: /assets/oneday/m/bali-pool.jpg
         cb:
         - me: 1
           say: 진행해, 이제 업로드해
