@@ -703,111 +703,41 @@ sections:
         c: s20 w8
 - pattern: t-fx
   bg: dark
-  id: m19
+  id: svc
   pad: lg
   fields:
     rows:
-    - k: vsonly
-      vs:
-        vsl: 기능·기술만 던져주는<br>AI 강의
-        vsr: ''
-    - k: tight
-      pill: 심플키
-    - ln:
-      - t: 내 일을 하는 AI 직원을<br><em class="a">하루 만에 직접</em> 만드는<br>원데이 클래스
-        c: s26 w8
-    - vl: 1
     - k: tight
       ln:
-      - t: AI 기능은 어디서나 배웁니다.
+      - t: 그래서 준비했습니다
         c: s18 m
+    - k: tight pl-d
+      pill: 내 일을 하는 AI 직원을 하루 만에
     - ln:
-      - t: 내 AI 직원은<br>위임 전문가와 여기서 만듭니다.
-        c: s26 w8
-    - img1:
-        src: /assets/oneday/m/site-coach.jpg
-        alt: 워크숍 현장에서 위임 전문가가 대표님 화면을 함께 보는 모습
-        cap: 위임 전문가가 옆에서 직접 봅니다
-- pattern: t-fx
-  bg: white
-  id: m18
-  pad: lg
-  fields:
-    rows:
-    - emoimg: /assets/oneday/emo-shrug-3d.png
-    - k: tight
-      ln:
-      - t: 원데이가 끝나면
-        c: s18 m
+      - t: 대표를 위한<br><em class="a">AI 위임 클래스</em>
+        c: s44 w9
     - ln:
-      - t: 그다음은<br>혼자 해야 하나요?
-        c: s26 w8
-    - ln:
-      - t: 아니요!
-        c: s44 w9 a
-    - k: tight
-      ln:
-      - t: 하루 배우고 혼자 남겨지면
-        c: s18 m
-    - ln:
-      - t: 예쁜 쓰레기만 남습니다.
-        c: s26 w8
+      - t: 10:00~17:00 하루 6시간 · 잠실 · 회차당 5명
+        c: s16 m
     - vl: 1
     - ln:
-      - t: 그래서 만들었습니다.
+      - t: 기능·기술만 던져주는 AI 강의와<br><b>무엇이 다를까요?</b>
         c: s20 w8
-    - vl: 1
-    - k: tight
+    - rsn:
+      - rn: '01'
+        rt: 예제가 아니라<br><b>내 회사 일로</b> 직접 세팅합니다
+        rd: 오늘 만든 AI 직원이 다음 날부터 내 일을 합니다
+      - rn: '02'
+        rt: 위임 전문가가<br><b>옆에서 직접</b> 봅니다
+        rd: 회차당 5명이라 한 분 한 분의 일을 같이 봅니다
+        rimg: /assets/oneday/m/site-coach.jpg
+      - rn: '03'
+        rt: 끝난 뒤 2주,<br><b>막힌 곳까지</b> 챙깁니다
+        rd: 하루 배우고 혼자 남겨지면 예쁜 쓰레기만 남습니다.<br>원데이 참여자만 들어오는 오픈채팅방에서 바로 물어보세요
+    - k: mt48
       ln:
-      - t: 하루로 끝나지 않게<br>막힌 것까지 챙겨 드리는
-        c: s18 m
-    - ln:
-      - t: 사전 과제 + 원데이<br>+ 2주 케어
-        c: s26 w8
-    - stp:
-      - sn: ① 오기 전에 해 오는
-        st: 사전 과제
-        sd: 클로드 설치, 회사 일 목록, 넘길 일 후보를<br>안내문대로 준비
-      - sn: ② 내 AI 직원을 직접 만드는
-        st: 원데이 6시간
-        sd: 내 일 하나를 골라<br>내 AI 직원에게 직접 넘기기
-      - sn: ③ 끝난 뒤 2주
-        st: 오픈채팅방
-        sd: 막힌 곳을 바로 물어보기
-    - ln:
-      - t: 점심·커피와 함께<br>정해진 날 하루만 비우시면 됩니다.
-        c: s18 w8
-- pattern: t-fx
-  bg: warm
-  id: m20
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      pill: ③ 끝난 뒤 2주 동안
-    - ln:
-      - t: 막힌 곳을 바로 물어보는<br><em class="a">오픈채팅방</em>
-        c: s26 w8
-    - ln:
-      - t: 집에 가서 내 일을 넘기다 막히면<br>바로 올려서 물어보세요.
-        c: s18
-    - chk:
-        ci:
-        - 원데이에 참여한 대표님만 들어오는 방이에요
-        - 원데이에서 배운 내용 안에서<br>막힌 곳을 챙겨 드려요
-    - k: mt48 tight
-      ln:
-      - t: 원고를 혼자 붙들고 있던 대표님
-        c: s16 w8 a
-    - ln:
-      - t: 50%에서 멈춰 있던 책 원고를<br>AI 직원과 함께<br>100% 1차안까지 끝냈습니다
-        c: s20 w8
-    - shots:
-      - img: /assets/oneday/m/k8-wongo.jpg
-        alt: 원데이 참가자 카톡 후기 캡처(책 원고 1차안)
-    - ln:
-      - t: 이렇게 2주까지 챙겨 주는<br>곳이 있나요?
-        c: s26 w8
+      - t: 50%에서 멈춰 있던 책 원고를<br><b>2주 안에 100% 1차안까지</b> 끝낸 대표님도 있습니다
+        c: s16
 - pattern: t-fx
   bg: warm
   id: cur
@@ -927,9 +857,6 @@ sections:
       - sn: 틀
         st: 지도·지시서·일 쪼개기 틀
         sd: 지도와 레벨 한 장, 스킬·루틴 나누는 규칙 한 장까지
-      - sn: 끝난 뒤 2주
-        st: 막힌 곳을 바로 물어보는 오픈채팅방
-        sd: 원데이에서 배운 내용 안에서
 - pattern: t-fx
   bg: dark
   id: l29
