@@ -375,7 +375,7 @@ sections:
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
     tag: 서지영<br><small>심플키 대표</small>
-    story: 스타트업 퍼포먼스 마케터로 시작해<br>대표가 직접 하던 일을 넘기는<br>시스템을 만드는 사람이 됐습니다.
+    story: 평범한 스타트업 마케터로 시작해<br>대표님들의 일을 넘기는<br>시스템을 만드는 사람이 됐습니다.
     stats:
     - v: 5년+
       k: 2022년부터
@@ -391,7 +391,7 @@ sections:
   id: s10-2
   pad: lg
   fields:
-    head: 업종을 가리지<br>않았습니다
+    head: 그동안<br>업종을 가리지<br>않았습니다
     cards:
     - nm: 채석장
       ds: 채석장
@@ -1076,6 +1076,8 @@ sections:
     - ph2:
       - pimg: /assets/oneday/m/lecture-me.jpg
         pt: 제가 하던 워크숍
+      - pimg: /assets/oneday/m/staff-ws.jpg
+        pt: 직원이 진행한 워크숍
     - k: tight
       ln:
       - t: 그날 제 입에서 나온 말
