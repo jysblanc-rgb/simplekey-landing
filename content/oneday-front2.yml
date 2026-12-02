@@ -381,7 +381,7 @@ sections:
       k: 2022년부터
     - v: 150+
       k: 기업 컨설팅
-    - v: 1,000<i>억+</i>
+    - v: 1,500<i>억+</i>
       k: 고객사 매출 합계
     cards:
     - <b>패스트캠퍼스</b> AI 비서 강의 강사
@@ -1074,8 +1074,6 @@ sections:
   fields:
     rows:
     - ph2:
-      - pimg: /assets/oneday/m/lecture-me.jpg
-        pt: 제가 하던 워크숍
       - pimg: /assets/oneday/m/staff-ws.jpg
         pt: 직원이 진행한 워크숍
     - k: tight
