@@ -313,37 +313,32 @@ sections:
     - <b>패스트캠퍼스</b> AI 비서 강의 강사
     - 유튜브 심플키 | 대표님의 AI 비서실<br>구독자 <b>3,880명</b>
 - pattern: t-fx
-  bg: white
+  bg: warm
   id: l32
   pad: lg
   fields:
     rows:
     - k: tight
       ln:
-      - t: 제가 이 클래스를 만든 이유가 있습니다
+      - t: 제 이야기를 잠깐 해 볼게요
         c: s18 m
     - ln:
-      - t: 5년 동안<br>시스템만 연구했습니다.
+      - t: <em class="a">처음엔 저도<br>혼자 다 했습니다.</em>
         c: s26 w8
-    - k: story
-      ln:
-      - t: 창업 3~4개월 차, 1:1 컨설팅으로<br>직장인 때 못 벌던 돈을 <b>한 달에</b> 벌었습니다.
-        c: s18
-      - t: 그런데 혼자 관리하느라<br>확장은 안 되고 점점 지쳐 갔어요.
-        c: s18 m
-    - emoimg: /assets/oneday/emo-facepalm-3d.png
+    - ln:
+      - t: 창업 3~4개월 차,<br>1:1 컨설팅으로<br>직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌었습니다.
+        c: s16 sl
+    - ln:
+      - t: 그런데 혼자 관리하느라<br>확장은 안 되고<br>점점 지쳐 갔어요.
+        c: s16 sl
     - ln:
       - t: 결국 일에<br><em class="a">파묻혀 갔습니다.</em>
-        c: s44 w9
-    - vl: 1
+        c: s26 w8
     - ln:
-      - t: 그래서 직원을 뽑고<br><b>운영 일부터, 컨설팅까지</b> 하나씩 넘겼어요.
-        c: s18
-    - ln:
-      - t: 넘기는 일에도 순서가 있었어요.
-        c: s20 w8
+      - t: 그래서 직원을 뽑고<br><b>운영 일부터, 컨설팅까지</b><br>하나씩 넘겼어요.
+        c: s16 sl
 - pattern: t-fx
-  bg: dark
+  bg: warm
   id: l34
   pad: lg
   fields:
@@ -357,33 +352,35 @@ sections:
     - k: tight
       ln:
       - t: 그날 제 입에서 나온 말
-        c: s18 m
+        c: s16 sl m
     - ln:
-      - t: '''우와, 내가 안 해도…'''
-        c: s44 tp-hand
+      - t: ‘우와, 내가 안 해도…’
+        c: s26 w8
     - ln:
-      - t: 컨설팅을 누가 할 수 있다고?<br>진짜로 넘어간다는 걸 처음 봤어요.
-        c: s18
+      - t: 내가 아니면 컨설팅을 누가 하나 싶었는데,<br>진짜로 넘어간다는 걸<br>처음 봤어요.
+        c: s16 sl
+    - ln:
+      - t: <em class="a">넘기는 일에도 순서가 있었어요.</em>
+        c: s20 w8
 - pattern: t-fx
-  bg: white
+  bg: warm
   id: l35
   pad: lg
   fields:
     rows:
     - k: tight
       ln:
-      - t: 저는 궁금했습니다.
-        c: s18 m
+      - t: 그때부터 궁금했습니다.
+        c: s16 sl m
     - ln:
-      - t: 이게 과연<br>저에게만 통하는 방식일까?
+      - t: <em class="a">이게 과연<br>저에게만 통하는 방식일까?</em>
         c: s26 w8
     - ln:
       - t: 다른 대표님의 일도<br>넘어가게 할 수 있지 않을까?
-        c: s26 w8
-    - vl: 1
+        c: s20 w8
     - ln:
-      - t: 다른 회사에도 같은 방식을 적용했고,<br>이런 말이 돌아왔어요.
-        c: s18
+      - t: 다른 회사에도<br>같은 방식을 적용했고,<br>이런 말이 돌아왔어요.
+        c: s16 sl
     - k: mt48 tight
       ln:
       - t: 블리진 대표님
@@ -393,7 +390,7 @@ sections:
         alt: 블리진 대표님 카톡 후기 캡처
         q: 컨설팅 전엔 직원들이 뭘 하는지<br>1도 파악이 안 됐는데,<br><b>지금은 딴 회사가 됐습니다</b>
 - pattern: t-demo
-  bg: dark
+  bg: warm
   id: s10-2
   pad: lg
   fields:
@@ -436,7 +433,7 @@ sections:
     tail_lead: 업종이 달라도
     tail: 일이 넘어가는 순서는<br>하나였습니다
 - pattern: t-firms
-  bg: white
+  bg: warm
   id: s11
   pad: lg
   fields:
@@ -489,14 +486,14 @@ sections:
     - 에미뜨의원 · 다른 병원 4곳 소개로 이어짐
     - 에스티리테일 · 대표·직원 간 소통 시간 단축
 - pattern: t-case2
-  bg: dark
+  bg: warm
   id: s9-1
   pad: lg
   fields:
     items:
     - lab: 1인 이커머스 대표님
       pre: 직원 없이 혼자 쇼핑몰을 돌리던
-      main: 워크샵 12일 만에<br>재고·주문·CS·SNS를<br>스스로 넘겼습니다
+      main: 워크숍 12일 만에<br>재고·주문·CS·SNS를<br>스스로 넘겼습니다
       vid: /assets/oneday/m/review-portrin-720.mp4
       poster: /assets/oneday/m/review-portrin-720-poster.jpg
       ctl: 1
@@ -504,7 +501,7 @@ sections:
       z:
       - 이게 없었으면<br><b>사업을 하고 있을까</b>
 - pattern: t-case2
-  bg: dark
+  bg: warm
   id: s9-2
   pad: lg
   fields:
@@ -523,6 +520,10 @@ sections:
   pad: lg
   fields:
     rows:
+    - k: tight
+      ln:
+      - t: 심플키를 만난 대표님들이<br>직접 남겨 주신 말입니다
+        c: s18 m
     - shots:
       - img: /assets/oneday/m/k6-beauty.jpg
         alt: 뷰티 브랜드 대표님 카톡 후기 캡처
@@ -538,11 +539,15 @@ sections:
         rtag: 업무 시스템 컨설팅 후기
         rq: 주변에 소개 많이 하겠습니다
 - pattern: t-fx
-  bg: dark
+  bg: warm
   id: l36
   pad: lg
   fields:
     rows:
+    - k: tight
+      ln:
+      - t: 그리고 지금,
+        c: s18 m
     - vl: 1
     - ln:
       - t: 지금은 <em class="a">AI 직원 5명</em>이<br>제 사업을 대신 굴립니다.
@@ -572,7 +577,7 @@ sections:
       - t: 유튜브·광고 성과 정리까지<br>제가 자는 동안 <b>AI 직원들이 일을 끝냅니다</b>
         c: s18
 - pattern: t-fx
-  bg: white
+  bg: warm
   id: l36c
   pad: lg
   fields:
@@ -944,7 +949,7 @@ sections:
       - pk: 직원 1명 채용
         ps: 월 300만 원 × 12개월
         pv: 3,600만 원
-      - pk: 그룹 원데이
+      - pk: AI 위임 클래스
         ps: 어떤 일이든<br>직접 넘기게 됩니다
         pv: 99만 원
         ours: 1
