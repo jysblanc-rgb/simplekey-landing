@@ -298,8 +298,7 @@ sections:
   id: s10-1
   pad: lg
   fields:
-    pre: 안녕하세요,<br><br>5년 동안 150개가 넘는 회사에서<br>대표님의 일을 직원에게 넘기는 법을 설계한
-    head: 위임 시스템 전문가,<br><em>심플키 대표 서지영</em>입니다
+    head: 안녕하세요,<br><br>위임 시스템만 연구해 온<br><em>심플키 대표 서지영</em>입니다
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
     stats:
@@ -437,7 +436,7 @@ sections:
   id: s11
   pad: lg
   fields:
-    head: 수십억대부터<br>수백억 회사까지<br><em>대표님들이 찾아옵니다.</em>
+    head: 지금은 수십억대부터<br>수백억 회사 <em>대표님들이<br>직접 찾아옵니다.</em>
     rows:
     - dir: l
       logos:
@@ -544,10 +543,6 @@ sections:
   pad: lg
   fields:
     rows:
-    - k: tight
-      ln:
-      - t: 그리고 지금,
-        c: s18 m
     - vl: 1
     - ln:
       - t: 지금은 <em class="a">AI 직원 5명</em>이<br>제 사업을 대신 굴립니다.
