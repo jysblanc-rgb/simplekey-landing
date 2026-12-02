@@ -298,12 +298,10 @@ sections:
   id: s10-1
   pad: lg
   fields:
-    pre: 안녕하세요,<br>5년 동안 150개가 넘는 회사에서<br>대표님의 일을 직원에게 넘기는 법을 설계해 온
-    head: 위임 시스템 전문가,<br><em>심플키 서지영</em>입니다
+    pre: 안녕하세요,<br><br>5년 동안 150개가 넘는 회사에서<br>대표님의 일을 직원에게 넘기는 법을 설계한
+    head: 위임 시스템 전문가,<br><em>심플키 대표 서지영</em>입니다
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
-    tag: 서지영<br><small>심플키 대표</small>
-    story: 평범한 스타트업 마케터로 시작해<br>대표님들의 일을 넘기는<br>시스템을 만드는 사람이 됐습니다.
     stats:
     - v: 5년+
       k: 2022년부터
@@ -323,6 +321,15 @@ sections:
     - k: tight
       ln:
       - t: 제가 이 클래스를 만든 이유가 있습니다
+        c: s18 m
+    - ln:
+      - t: 5년 동안<br>시스템만 연구했습니다.
+        c: s26 w8
+    - k: story
+      ln:
+      - t: 창업 3~4개월 차, 1:1 컨설팅으로<br>직장인 때 못 벌던 돈을 <b>한 달에</b> 벌었습니다.
+        c: s18
+      - t: 그런데 혼자 관리하느라<br>확장은 안 되고 점점 지쳐 갔어요.
         c: s18 m
     - emoimg: /assets/oneday/emo-facepalm-3d.png
     - ln:

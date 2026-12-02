@@ -248,3 +248,11 @@
 .bg-dark .t-fx .sign .fx-host .hn{color:var(--tp-white)}
 .t-fx .vsonly .fx-vs .r:empty{display:none}
 .t-fx .fr-r.vsonly+.fr-r{margin-top:20px}
+/* 지영님 12/02 23:39 캔버스 댓글: 대표 소개 여백 · 1,500억+도 한 줄 숫자 띠 안에 3칸 */
+#s10-1 .hs-pre{margin-bottom:28px;line-height:1.7}
+#s10-1 .hs-st:has(li:nth-child(3)){grid-template-columns:.8fr .9fr 1.3fr;row-gap:0;column-gap:0}
+#s10-1 .hs-st li{padding:0 6px}
+#s10-1 .hs-st li:nth-child(3){grid-column:auto;padding-top:0;border-top:0;border-left:1px solid var(--tp-line)}
+#s10-1 .hs-st b{font-size:var(--t-main)}
+/* 지영님 12/02 23:36 댓글: 「나만 제대로 못 쓰는 것 같죠?」 손글씨가 뭉개져 안 읽힘 → 본문 글꼴 굵게 */
+.t-pain .pn-hand{font-family:inherit;font-weight:800;letter-spacing:-.02em;font-size:var(--t-main);line-height:1.3}
