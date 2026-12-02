@@ -4,7 +4,8 @@
 <div class="tp t-host tp-c"><div class="tw">
 {{#pre}}<p class="hs-pre">{{{pre}}}</p>{{/pre}}
 <h2 class="hs-h">{{{head}}}</h2>
-<div class="hs-stage">{{#photo}}<img class="hs-ph2" src="{{photo}}" alt="{{alt}}" loading="lazy">{{/photo}}{{#tag}}<p class="hs-tag">{{{tag}}}</p>{{/tag}}</div>
 {{#story}}<p class="hs-story">{{{story}}}</p>{{/story}}
+<div class="hs-stage">{{#photo}}<img class="hs-ph2" src="{{photo}}" alt="{{alt}}" loading="lazy">{{/photo}}{{#tag}}<p class="hs-tag">{{{tag}}}</p>{{/tag}}</div>
+<ul class="hs-st">{{#stats}}<li><b>{{{v}}}</b><span>{{k}}</span></li>{{/stats}}</ul>
 <ol class="hs-cards">{{#cards}}<li>{{{.}}}</li>{{/cards}}</ol>
 </div></div>

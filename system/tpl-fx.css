@@ -1,0 +1,229 @@
+/* t-fx 줄 종류 (그룹 원데이 가운데·마지막 1/3, 12/02 detail-page-design). 글자 크기는 확정 단계 토큰만(54·44·26·20·18·16·13). 색은 tpl.css 토큰만(#D9342B 경고 빨강은 tpl-dp.css warn 과 같은 값).
+   묶음 사이 48 이상(B8), 근거 이미지 = t-fx.html 머리말 */
+.t-fx .fr-r:has(.fx-rsn),.t-fx .fr-r:has(.fx-chat),.t-fx .fr-r:has(.fx-doc),.t-fx .fr-r:has(.fx-stp),.t-fx .fr-r:has(.fx-tbl),.t-fx .fr-r:has(.fx-acc),.t-fx .fr-r:has(.fx-qa),.t-fx .fr-r:has(.fx-pc),.t-fx .fr-r:has(.fx-mc),.t-fx .fr-r:has(.fx-ph),.t-fx .fr-r:has(.fx-rv),.t-fx .fr-r:has(.fx-host),.t-fx .fr-r:has(.fx-sum),.t-fx .fr-r:has(.fx-vs),.t-fx .fr-r:has(.fx-pt),.t-fx .fr-r:has(.fx-msg),.t-fx .fr-r:has(.fx-chk),.t-fx .fr-r:has(.fx-i),.t-fx .fr-r:has(.fr-shotw){margin-top:48px}
+.t-fx .fr-r:first-child{margin-top:0}
+.t-fx .fr-pill{font-size:var(--t-label);padding:5px 14px;letter-spacing:.04em}
+.t-fx .pl-d .fr-pill{background:var(--tp-ink);color:var(--tp-white)}
+.bg-dark .t-fx .pl-d .fr-pill{background:var(--tp-white);color:var(--tp-ink)}
+.t-fx .fx-i figcaption{margin-top:10px;font-size:var(--t-label);color:var(--text-body)}
+.bg-dark .t-fx .fx-i figcaption{color:var(--text-on-dark-sub)}
+
+/* rsn 번호 이유 카드 — crs22~24 번호 원 + 제목 + 캡처, rc2s9 같은 꼴 쌓기 */
+.t-fx .fx-rsn{max-width:360px;margin:0 auto 14px;padding:22px 18px;border-radius:18px;background:var(--tp-white);box-shadow:0 8px 22px rgba(35,24,21,.07);text-align:center}
+.bg-dark .t-fx .fx-rsn{background:rgba(255,255,255,.07);box-shadow:none}
+.t-fx .fx-no{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 10px;border-radius:999px;background:var(--accent);color:var(--tp-white);font-size:var(--t-label);font-weight:800}
+.t-fx .fx-rt{margin:12px 0 0;font-size:var(--t-lead);line-height:1.42;font-weight:800;color:var(--tp-ink);word-break:keep-all}
+.t-fx .fx-rd{margin:8px 0 0;font-size:var(--t-body);line-height:1.6;color:var(--text-body);word-break:keep-all}
+.bg-dark .t-fx .fx-rt{color:var(--text-on-dark)} .bg-dark .t-fx .fx-rd{color:var(--text-on-dark-sub)}
+.t-fx .fx-rimg{margin:14px auto 0;width:100%;border-radius:10px}
+
+/* chk 체크 줄 — rc2s9 · AWC s18 */
+.t-fx .fx-chk{list-style:none;margin:0 auto;padding:0;max-width:340px;text-align:left}
+.t-fx .fx-chk li{position:relative;padding:12px 0 12px 32px;font-size:var(--t-body);line-height:1.5;color:var(--tp-ink);border-bottom:1px solid var(--tp-line);word-break:keep-all}
+.t-fx .fx-chk li::before{content:"✓";position:absolute;left:4px;top:11px;font-weight:900;color:var(--accent)}
+.bg-dark .t-fx .fx-chk li{color:var(--text-on-dark);border-color:rgba(255,255,255,.12)}
+.t-fx .no .fx-chk li::before{content:"✕";color:#D9342B}
+
+/* chat 대화 말풍선 — crs89 */
+.t-fx .fx-chat{max-width:350px;margin:0 auto;padding:18px 14px;border-radius:18px;background:var(--tp-soft);text-align:left;display:flex;flex-direction:column;gap:10px}
+.bg-dark .t-fx .fx-chat{background:rgba(255,255,255,.06)}
+.t-fx .fx-b{margin:0;max-width:86%;padding:11px 14px;border-radius:16px 16px 16px 4px;background:var(--tp-white);color:var(--tp-ink);font-size:var(--t-body);line-height:1.5;box-shadow:0 2px 8px rgba(35,24,21,.06);word-break:keep-all}
+.t-fx .fx-b.me{align-self:flex-end;border-radius:16px 16px 4px 16px;background:var(--accent);color:var(--tp-white)}
+.t-fx .fx-b .w{display:block;font-size:var(--t-label);font-weight:800;color:var(--accent);margin-bottom:2px}
+.t-fx .fx-b.me .w{color:rgba(255,255,255,.85)}
+
+/* doc 문서 목업 — crs86 블러 문서 + 핏크닉 F19 전자책 3D */
+.t-fx .fx-doc{perspective:900px;display:flex;justify-content:center;padding:6px 0 10px}
+.t-fx .fx-cover{position:relative;width:210px;height:280px;padding:34px 20px 20px;border-radius:4px 12px 12px 4px;background:linear-gradient(135deg,#2b201c,var(--tp-ink));color:var(--tp-white);text-align:left;transform:rotateY(-14deg);box-shadow:16px 18px 34px rgba(0,0,0,.35),inset 8px 0 0 rgba(255,255,255,.06)}
+.t-fx .fx-stamp{position:absolute;top:16px;right:14px;transform:rotate(8deg);padding:3px 8px;border:2px solid #D9342B;border-radius:4px;color:#D9342B;font-size:var(--t-label);font-weight:900;letter-spacing:.08em}
+.t-fx .fx-dt{margin:28px 0 0;font-size:var(--t-lead);line-height:1.35;font-weight:800;color:var(--tp-white)}
+.t-fx .fx-ds{margin:8px 0 0;font-size:var(--t-label);color:rgba(255,255,255,.6)}
+.t-fx .fx-lines{position:absolute;left:20px;right:20px;bottom:24px;height:70px;background:repeating-linear-gradient(transparent 0 9px,rgba(255,255,255,.22) 9px 12px);filter:blur(1.5px)}
+
+/* stp 단계 카드 — crs79 STEP 알약 + 핏크닉 F10 번호 카드 */
+.t-fx .fx-stp{position:relative;max-width:350px;margin:0 auto 12px;padding:18px 18px 18px 18px;border-radius:16px;background:var(--tp-white);box-shadow:0 6px 18px rgba(35,24,21,.06);text-align:left}
+.bg-dark .t-fx .fx-stp{background:rgba(255,255,255,.07);box-shadow:none}
+.t-fx .fx-sn{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--tp-tint);color:var(--accent);font-size:var(--t-label);font-weight:800}
+.t-fx .fx-st{margin:10px 0 0;font-size:var(--t-lead);font-weight:800;line-height:1.4;color:var(--tp-ink)}
+.t-fx .fx-sd{margin:4px 0 0;font-size:var(--t-body);line-height:1.55;color:var(--text-body);word-break:keep-all}
+.bg-dark .t-fx .fx-st{color:var(--text-on-dark)} .bg-dark .t-fx .fx-sd{color:var(--text-on-dark-sub)}
+.t-fx .fx-stp+.fx-stp::before{content:"";position:absolute;left:34px;top:-13px;width:2px;height:14px;background:var(--tp-line2)}
+
+/* tbl 환불 표 — crs125 */
+.t-fx .fx-tbl{width:100%;max-width:350px;margin:0 auto;border-collapse:collapse;font-size:var(--t-body);background:var(--tp-white);border-radius:12px;overflow:hidden}
+.t-fx .fx-tbl th{background:var(--tp-cream);color:var(--tp-ink);font-weight:800;padding:12px;font-size:var(--t-label)}
+.t-fx .fx-tbl td{padding:14px 12px;border-top:1px solid var(--tp-line);color:var(--tp-ink)}
+.t-fx .fx-tbl tr.red td:last-child{color:#D9342B;font-weight:800}
+
+/* acc 펼침 목록 — crs127 */
+.t-fx .fx-acc{max-width:360px;margin:0 auto 10px;border:1px solid var(--tp-line2);border-radius:12px;background:var(--tp-white);text-align:left}
+.t-fx .fx-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:15px 40px 15px 14px;position:relative}
+.t-fx .fx-acc summary::-webkit-details-marker{display:none}
+.t-fx .fx-acc summary::after{content:"⌄";position:absolute;right:14px;top:10px;font-size:var(--t-lead);color:var(--text-body);transition:transform .2s}
+.t-fx .fx-acc[open] summary::after{transform:rotate(180deg)}
+.t-fx .fx-acc .tg{flex:none;padding:2px 8px;border-radius:999px;background:var(--tp-tint);color:var(--accent);font-size:var(--t-label);font-weight:800}
+.t-fx .fx-acc .ah{flex:1;font-size:var(--t-body);font-weight:800;color:var(--tp-ink);line-height:1.4;word-break:keep-all}
+.t-fx .fx-acc .am{flex:none;font-size:var(--t-label);color:var(--text-body)}
+.t-fx .fx-acc ul{margin:0;padding:0 16px 14px 30px}
+.t-fx .fx-acc li{font-size:var(--t-body);line-height:1.6;color:var(--text-body);padding:2px 0;word-break:keep-all}
+
+/* faq — crs119 Q. + ANSWER + 흰 카드 */
+.t-fx .fx-qa{max-width:360px;margin:0 auto 40px}
+.t-fx .fx-q{margin:0;font-size:var(--t-lead);line-height:1.42;color:var(--tp-ink);word-break:keep-all}
+.t-fx .fx-q .qq{display:block;font-size:var(--t-main);font-weight:900;color:var(--accent);margin-bottom:4px}
+.t-fx .fx-q b{font-weight:800}
+.t-fx .fx-ans{display:inline-block;margin-top:14px;padding:4px 14px;border-radius:999px;background:var(--tp-ink);color:var(--tp-white);font-size:var(--t-label);font-weight:800;letter-spacing:.08em}
+.t-fx .fx-a{margin:12px 0 0;padding:18px 16px;border-radius:16px;background:var(--tp-white);text-align:left;font-size:var(--t-body);line-height:1.65;color:var(--tp-ink);word-break:keep-all}
+
+/* pc 비교 카드 · mc 흰 숫자 카드 — crs113·crs114 */
+.t-fx .fr-r:has(.fx-pc){display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px;margin-left:auto;margin-right:auto}
+.t-fx .fx-pc{padding:18px 10px;border-radius:16px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14)}
+.t-fx .fx-pc.ours{border-color:var(--accent)}
+.t-fx .fx-pc .k{margin:0;font-size:var(--t-body);font-weight:800;color:var(--text-on-dark)}
+.t-fx .fx-pc .s{margin:6px 0 0;font-size:var(--t-label);line-height:1.45;color:var(--text-on-dark-sub);word-break:keep-all}
+.t-fx .fx-pc .v{margin:10px 0 0;font-size:var(--t-main);font-weight:900;color:var(--text-on-dark-sub);letter-spacing:-.02em}
+.t-fx .fx-pc.ours .v{color:var(--accent)}
+.t-fx .fx-mc{max-width:340px;margin:0 auto;padding:22px 18px;border-radius:20px;background:var(--tp-white);color:var(--tp-ink)}
+.t-fx .fx-mc .mp{display:inline-block;padding:3px 12px;border-radius:999px;background:#D9342B;color:var(--tp-white);font-size:var(--t-label);font-weight:800}
+.t-fx .fx-mc .mv{margin:10px 0 0;font-size:var(--t-word);font-weight:900;letter-spacing:-.03em;line-height:1.15;color:var(--tp-ink)}
+.t-fx .fx-mc .mv small{font-size:var(--t-sub);font-weight:700}
+.t-fx .fx-mc .mf{margin:8px 0 0;font-size:var(--t-label);color:var(--text-body)}
+.t-fx .fx-btn{margin-top:0}
+.t-fx .fx-btn.kakao{background:var(--tp-kakao,#FEE500);color:var(--tp-ink)}
+.t-fx .fx-bn{margin:10px 0 0;font-size:var(--t-label);color:var(--text-body)}
+.bg-dark .t-fx .fx-bn{color:var(--text-on-dark-sub)}
+
+/* ph2 전후 사진 — 핏크닉 fc1s10 */
+.t-fx .fx-ph{margin:0 auto 18px;max-width:360px}
+.t-fx .fx-ph img,.t-fx .fx-slot{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.t-fx .fx-slot{background:rgba(255,255,255,.08) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5'><rect x='3' y='6' width='18' height='14' rx='2'/><circle cx='12' cy='13' r='3.5'/><path d='M8 6l1.5-2h5L16 6'/></svg>") center/48px no-repeat}
+.t-fx .fx-ph figcaption{margin-top:10px;font-size:var(--t-sub);font-weight:700;color:var(--tp-ink)}
+.bg-dark .t-fx .fx-ph figcaption{color:var(--text-on-dark)}
+.t-fx .fx-ph:first-child figcaption{color:var(--text-body)}
+.bg-dark .t-fx .fx-ph:first-child figcaption{color:var(--text-on-dark-sub)}
+
+/* rv 후기 카드 — crs128 */
+.t-fx .fx-rv{max-width:360px;margin:0 auto 12px;padding:20px 18px;border-radius:16px;background:var(--tp-white);text-align:left;box-shadow:0 6px 18px rgba(35,24,21,.06)}
+.t-fx .fx-rv .rw{margin:0;font-size:var(--t-body);font-weight:800;color:var(--tp-ink)}
+.t-fx .fx-rv .rt{margin:2px 0 0;font-size:var(--t-label);color:var(--text-body)}
+.t-fx .fx-rv .rq{margin:10px 0 0;font-size:var(--t-lead);font-weight:800;line-height:1.42;color:var(--tp-ink);word-break:keep-all}
+
+/* host 강사 줄 — crs131 */
+.t-fx .fx-host{display:flex;gap:16px;align-items:center;max-width:360px;margin:0 auto;padding:18px;border-radius:16px;background:var(--tp-white);text-align:left;box-shadow:0 6px 18px rgba(35,24,21,.06)}
+.t-fx .fx-host img{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 15%;background:var(--accent)}
+.t-fx .fx-host .hn{margin:0;font-size:var(--t-body);font-weight:800;color:var(--tp-ink);line-height:1.4}
+.t-fx .fx-host ul{list-style:none;margin:6px 0 0;padding:0}
+.t-fx .fx-host li{font-size:var(--t-label);line-height:1.55;color:var(--text-body)}
+
+/* sum 상품 요약 카드 — AWC aws26 + crs2 */
+.t-fx .fx-sum{max-width:360px;margin:0 auto;padding:22px 18px;border-radius:20px;background:var(--tp-white);text-align:left;box-shadow:0 10px 26px rgba(35,24,21,.08)}
+.t-fx .fx-sum .sp{margin:0;font-size:var(--t-label);font-weight:800;color:var(--accent)}
+.t-fx .fx-sum .sn{margin:4px 0 0;font-size:var(--t-lead);font-weight:800;line-height:1.4;color:var(--tp-ink);word-break:keep-all}
+.t-fx .fx-sum .sr{margin-top:14px;border-top:1px solid var(--tp-line)}
+.t-fx .fx-sum .sr p{display:flex;justify-content:space-between;gap:12px;margin:0;padding:10px 0;border-bottom:1px solid var(--tp-line);font-size:var(--t-body);line-height:1.45}
+.t-fx .fx-sum .sr span{flex:none;color:var(--text-body)} .t-fx .fx-sum .sr b{text-align:right;color:var(--tp-ink);font-weight:700;word-break:keep-all}
+.t-fx .fx-sum .spr{margin-top:16px;text-align:right}
+.t-fx .fx-sum .was{margin:0;font-size:var(--t-label);color:var(--text-body);text-decoration:line-through}
+.t-fx .fx-sum .now{margin:2px 0 0;font-size:var(--t-word);font-weight:900;letter-spacing:-.03em;line-height:1.15;color:var(--tp-ink)}
+.t-fx .fx-sum .now small{font-size:var(--t-sub);font-weight:700}
+.t-fx .fx-sum .tot{margin:4px 0 0;font-size:var(--t-label);color:var(--text-body)}
+
+/* vs 두 칸 — crs64 VS 대비 + CCFM 13(남 무채 / 우리 색) */
+.t-fx .fx-vs{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:360px;margin:0 auto}
+.t-fx .fx-vs .l{width:100%;padding:16px;border-radius:14px;background:var(--tp-cream);color:var(--text-body);font-size:var(--t-body);line-height:1.55}
+.t-fx .fx-vs .x{font-size:var(--t-main);font-weight:900;color:var(--text-body)}
+.t-fx .fx-vs .r{width:100%;padding:20px 16px;border-radius:14px;background:var(--tp-white);border:2px solid var(--accent);color:var(--tp-ink);font-size:var(--t-sub);line-height:1.5;font-weight:700;word-break:keep-all}
+.t-fx .fx-vs .r small{display:block;margin-top:8px;font-size:var(--t-body);font-weight:400;color:var(--text-body)}
+
+/* pts POINT 카드 — crs77 */
+.t-fx .fx-pt{display:flex;align-items:center;gap:12px;max-width:350px;margin:0 auto 10px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);text-align:left}
+.t-fx .fx-pt .pn{flex:none;font-size:var(--t-label);font-weight:800;color:var(--accent);letter-spacing:.04em}
+.t-fx .fx-pt p{margin:0;font-size:var(--t-sub);font-weight:700;line-height:1.45;color:var(--text-on-dark);word-break:keep-all}
+.bg-white .t-fx .fx-pt,.bg-warm .t-fx .fx-pt{background:var(--tp-white)} .bg-white .t-fx .fx-pt p,.bg-warm .t-fx .fx-pt p{color:var(--tp-ink)}
+
+/* msg 사진 위 폰 말풍선 — crs46 + crs89 */
+.t-fx .fx-msg{position:relative;max-width:360px;margin:0 auto}
+.t-fx .fx-msg img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.t-fx .fx-phone{position:relative;margin:-36px 18px 0;padding:14px;border-radius:18px;background:var(--tp-white);box-shadow:0 12px 30px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:8px;text-align:left}
+.t-fx .fx-phone .fx-b{box-shadow:none;background:var(--tp-soft)}
+.t-fx .fx-phone .fx-b.me{background:var(--accent)}
+
+/* 줄 묶음 꼴(k) */
+.t-fx .mt48{margin-top:48px}
+/* circ 원 질문 — crs28 하늘색 원 질문 박스 */
+.t-fx .circ{display:flex;align-items:center;justify-content:center;width:250px;height:250px;margin:40px auto;border-radius:50%;background:rgba(232,114,0,.14);box-shadow:inset 0 0 0 2px rgba(232,114,0,.55)}
+.bg-white .t-fx .circ,.bg-warm .t-fx .circ{background:var(--tp-tint)}
+/* duo 대비 두 문단 — crs29·crs37 아는 사람/모르는 사람 */
+.t-fx .duo{display:grid;gap:14px;max-width:350px;margin-left:auto;margin-right:auto}
+.t-fx .duo .ln{padding:18px 14px;border-radius:14px;background:rgba(255,255,255,.08)}
+.t-fx .duo .ln+.ln{background:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.bg-white .t-fx .duo .ln,.bg-warm .t-fx .duo .ln{background:var(--tp-white)}
+.bg-white .t-fx .duo .ln+.ln,.bg-warm .t-fx .duo .ln+.ln{background:none;box-shadow:inset 0 0 0 1px var(--tp-line2)}
+/* steps4 4단계 칩 사이 화살표 — crs6 칩 */
+.t-fx .steps4 .fr-chip{position:relative;margin:0 10px 8px}
+.t-fx .steps4 .fr-chip+.fr-chip::before{content:"→";position:absolute;left:-16px;top:7px;color:var(--accent);font-weight:900}
+.t-fx .steps4 .fr-chip:last-child{background:var(--accent);color:var(--tp-white);box-shadow:none}
+/* zm2 두 번째 확대 칸(같은 캡처) */
+.t-fx .zm2{margin-top:-24px}
+.t-fx .zm2 .ln{max-width:318px;margin:0 auto;padding:14px;background:var(--tp-white);color:var(--tp-ink)!important;border:3px solid var(--tp-orange);border-radius:10px;box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.t-fx .zm2 .ln b{font-weight:900;background:linear-gradient(transparent 55%,rgba(232,114,0,.28) 55%)}
+/* qcard 둥근 흰 카드 질문 — crs43 */
+.t-fx .qcard{max-width:330px;margin:0 auto!important;padding:30px 18px;border-radius:22px;background:var(--tp-soft);box-shadow:0 10px 26px rgba(35,24,21,.08)}
+.t-fx .qcard .ln+.ln{margin-top:8px}
+/* story 한 줄씩 띄운 이야기 — crs100 */
+.t-fx .story .ln+.ln{margin-top:26px}
+.t-fx .story b{font-weight:800}
+.bg-dark .t-fx .fr-chip{background:rgba(255,255,255,.1);color:var(--text-on-dark);box-shadow:none}
+.t-fx .fr-emoimg+.ln{margin-top:0}
+.t-fx .fr-shotw:not(:has(.fr-zm)) .fr-shot{padding-bottom:6px}
+.t-fx .fx-pc .k{font-size:var(--t-lead)}
+.t-fx .fx-pc .v:empty{display:none}
+#m23 .fx-pc .k{font-size:var(--t-main);font-weight:900;color:var(--accent)}
+#m23 .fr-r:has(.fx-pc){margin-top:20px}
+.t-fx .fx-mc .mf{color:var(--tp-body)!important}
+.t-fx .fx-btn{font-size:var(--t-sub)}
+/* 앞 1/3 지영님 캔버스 댓글(12/02): 위임 역량 구획 — AI 기술이 아니라 = 굵게+회색 취소선, 위임 역량 = 이 근처 유일한 주황 54 + 형광펜 띠 */
+#s1-3c .strk{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.55);text-decoration-thickness:2px}
+#s1-3c .ln em.hlt{background:linear-gradient(transparent 58%,rgba(232,114,0,.32) 58%);padding:0 2px}
+/* 앞 1/3 지영님 캔버스 댓글(12/02): 위임 역량만 키우면 → 리드는 작게, 「대표님이 직접 넘길 수 있습니다」만 44 굵게 + 형광펜 밑줄 */
+#s1-bill .bl-usl{display:block;font-size:var(--t-sub);font-weight:400;line-height:1.5;color:var(--tp-body)}
+#s1-bill .bl-usb{display:inline;margin-top:14px;font-size:var(--t-word);font-weight:900;line-height:1.25;letter-spacing:-.02em;color:var(--tp-ink);background:linear-gradient(transparent 62%,rgba(232,114,0,.30) 62%)}
+#s1-bill .bl-usl+.bl-usb::before{content:"";display:block;height:14px}
+/* 대표 소개 s10-1: CCFM 09 대조(지영님 캔버스 댓글 12/02) — 허리 위 컷 폭 약 48%, 얼굴 사진 칸 위쪽, 아래 페이드가 첫 카드에 닿음, 이름은 사진 오른쪽 아래 첫 카드 바로 위, 이야기 3줄은 제목 바로 아래 */
+#s10-1 .hs-story{margin:16px auto 0;font-size:var(--t-body);font-weight:500;color:var(--tp-body);line-height:1.6}
+#s10-1 .hs-stage{position:relative;height:auto;margin:28px auto 0;max-width:342px;text-align:left}
+#s10-1 .hs-ph2{position:relative;left:auto;bottom:auto;display:block;width:48%;height:auto;margin-left:14%;-webkit-mask-image:linear-gradient(#000 70%,transparent 98%);mask-image:linear-gradient(#000 70%,transparent 98%)}
+#s10-1 .hs-tag{right:4px;bottom:22px}
+#s10-1 .hs-cards{margin-top:-14px}
+/* 대표 소개 빅넘버 띠 3칸 — 에센셜 s07 하단 스탯 열 + AWC s06 빅넘버 (지영님 캔버스 댓글 7, 12/02) */
+#s10-1 .hs-st{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:342px;margin:-10px auto 0;padding:16px 0;border-top:1px solid var(--tp-line2);border-bottom:1px solid var(--tp-line2);position:relative;background:var(--bg-page)}
+#s10-1 .hs-st li{display:flex;flex-direction:column;align-items:center;gap:4px}
+#s10-1 .hs-st li+li{border-left:1px solid var(--tp-line)}
+#s10-1 .hs-st b{font-size:var(--t-word);font-weight:900;line-height:1.1;letter-spacing:-.03em;color:var(--accent)}
+#s10-1 .hs-st span{font-size:var(--t-label);color:var(--tp-body)}
+#s10-1 .hs-st:empty{display:none}
+#s10-1 .hs-cards{margin-top:28px}
+#s10-1 .hs-st b small{display:block;font-size:var(--t-label);font-weight:800;letter-spacing:0;color:var(--accent);margin-bottom:2px}
+#s10-1 .hs-st li:last-child b{padding-top:0}
+#s10-1 .hs-st span{text-align:center;word-break:keep-all;line-height:1.35}
+#s10-1 .hs-st{padding-top:26px}
+#s10-1 .hs-st b{position:relative}
+#s10-1 .hs-st b small{position:absolute;left:50%;top:-16px;transform:translateX(-50%);white-space:nowrap;margin:0}
+#s10-1 .hs-st li{justify-content:flex-start}
+#s10-1 .hs-st b i{font-style:normal;font-size:var(--t-sub);font-weight:900;margin-left:1px}
+#s10-1 .hs-st{grid-template-columns:1fr 1fr 1.35fr}
+#s10-1 .hs-st{grid-template-columns:.9fr .9fr 1.45fr}
+#s10-1 .hs-st b{white-space:nowrap;letter-spacing:-.05em}
+#s10-1 .hs-st li+li{border-left:0}
+#s10-1 .hs-st{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:1fr}
+#s10-1 .hs-st:has(li:nth-child(3)){grid-auto-flow:row;grid-template-columns:.9fr .9fr 1.45fr}
+#s10-1 .hs-st:has(li:nth-child(3)){column-gap:8px}
+/* 숫자 띠 두 줄(세스 12/02): 윗줄 5년+ · 150+ 같은 폭, 아랫줄 1,000억+ 가운데 한 칸. 칸 좌우 여백 16 이상, 줄 사이 = 띠 위아래 간격(16) */
+#s10-1 .hs-st:has(li:nth-child(3)){grid-auto-flow:row;grid-template-columns:1fr 1fr;column-gap:0;row-gap:16px}
+#s10-1 .hs-st li{padding:0 16px}
+#s10-1 .hs-st li:nth-child(3){grid-column:1 / -1;padding-top:16px;border-top:1px solid var(--tp-line)}
+#s10-1 .hs-st li:nth-child(2){border-left:1px solid var(--tp-line)}
+/* l44 마감 서명 — 사진 + 이름 한 줄 */
+.t-fx .sign .fx-host{justify-content:center;box-shadow:none;background:none;padding:0}
+.t-fx .sign .fx-host ul:empty{display:none}
+.t-fx .sign .fx-host .hn{font-size:var(--t-sub)}
