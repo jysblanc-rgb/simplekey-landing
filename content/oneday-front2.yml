@@ -112,9 +112,34 @@ sections:
     - k: 알아서 일하는
       v: <em>AI 팀</em><span class="j">을</span>
       s: 만들고
-    - k: 인건비
-      v: <em>수천만 원</em><span class="j">을</span>
-      s: 절약하고 있습니다
+    - k: ''
+      v: <em>인건비</em><span class="j">를</span>
+      s: 아끼고 있습니다
+- pattern: t-fx
+  bg: white
+  id: pcard
+  pad: lg
+  fields:
+    rows:
+    - k: tight pl-d
+      pill: 1기 · 회차당 5명
+    - sum:
+        sp: 내 일을 하는 AI 직원을 하루 만에
+        sn: 대표를 위한<br>AI 위임 클래스
+        sl:
+        - sk: 날짜
+          sv: 12/12(토) · 12/19(토)
+        - sk: 시간
+          sv: 10:00~17:00
+        - sk: 장소
+          sv: 잠실
+        was: ''
+        now: 99만 원
+        tot: 월 82,500원 · 12개월
+    - btn:
+        bt: 날짜 고르고 결제하기 →
+        bh: '#apply'
+        bid: pcard
 - pattern: t-case2
   bg: dark
   id: s5-1
@@ -319,22 +344,25 @@ sections:
     rows:
     - k: tight
       ln:
-      - t: 제 이야기를 잠깐 해 볼게요
+      - t: 제 이야기를 잠깐 해 볼게요.
         c: s18 m
     - ln:
-      - t: <em class="a">처음엔 저도<br>혼자 다 했습니다.</em>
-        c: s26 w8
-    - ln:
-      - t: 창업 3~4개월 차,<br>1:1 컨설팅으로<br>직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌었습니다.
+      - t: 창업 3~4개월 차,<br>운좋게 당시 하던<br>컨설팅 사업이 잘되면서<br>직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌게 되었어요.
         c: s16 sl
     - ln:
-      - t: 그런데 혼자 관리하느라<br>확장은 안 되고<br>점점 지쳐 갔어요.
+      - t: 그런데 모든 걸 혼자 하다 보니<br>확장은커녕<br>점점 지쳐 갔어요.
         c: s16 sl
     - ln:
-      - t: 결국 일에<br><em class="a">파묻혀 갔습니다.</em>
+      - t: 수십 명의 대기자가 있었지만,<br>더 이상 받을 수가 없었어요.
+        c: s20 w8
+    - img1:
+        src: /assets/oneday/m/er-iv.jpg
+        alt: 응급실에서 수액을 맞던 날
+    - ln:
+      - t: <em class="a">결국 번아웃이<br>오기 직전,</em>
         c: s26 w8
     - ln:
-      - t: 그래서 직원을 뽑고<br><b>운영 일부터, 컨설팅까지</b><br>하나씩 넘겼어요.
+      - t: 일을 도와줄 직원을 채용하고<br>업무를 하나씩 넘기기 시작했어요.
         c: s16 sl
 - pattern: t-fx
   bg: warm
@@ -343,24 +371,17 @@ sections:
   fields:
     rows:
     - ln:
-      - t: 직접 하던 워크숍이<br>직원에게 넘어간 날
+      - t: 그리고 드디어,<br>직접 하던 워크숍이<br>직원에게 넘어간 날
         c: s26 w8
     - ph2:
       - pimg: /assets/oneday/m/staff-ws.jpg
         pt: 직원이 진행한 워크숍
-    - k: tight
-      ln:
-      - t: 그날 제 입에서 나온 말
-        c: s16 sl m
     - ln:
-      - t: ‘우와, 내가 안 해도…’
+      - t: <em class="a">‘어, 내가 없어도<br>돌아가네?!’</em>
         c: s26 w8
     - ln:
-      - t: 내가 아니면 컨설팅을 누가 하나 싶었는데,<br>진짜로 넘어간다는 걸<br>처음 봤어요.
+      - t: 제가 아니면 안 되는 일이라고 생각했는데,<br><b>시스템을 만드니</b> 잘만 돌아가더라고요.
         c: s16 sl
-    - ln:
-      - t: <em class="a">넘기는 일에도 순서가 있었어요.</em>
-        c: s20 w8
 - pattern: t-fx
   bg: warm
   id: l35
@@ -369,31 +390,26 @@ sections:
     rows:
     - k: tight
       ln:
-      - t: 그때부터 궁금했습니다.
+      - t: 그때부터 궁금했어요.
         c: s16 sl m
     - ln:
-      - t: <em class="a">이게 과연<br>저에게만 통하는 방식일까?</em>
+      - t: <em class="a">이게 과연<br>나한테만 통하는 걸까?</em>
         c: s26 w8
     - ln:
-      - t: 다른 대표님의 일도<br>넘어가게 할 수 있지 않을까?
+      - t: 다른 대표님의 일도<br>넘어가지 않을까?
         c: s20 w8
     - ln:
-      - t: 다른 회사에도<br>같은 방식을 적용했고,<br>이런 말이 돌아왔어요.
+      - t: 검증해보고 싶었어요.
         c: s16 sl
-    - k: mt48 tight
-      ln:
-      - t: 블리진 대표님
-        c: s16 w8 a
-    - shots:
-      - img: /assets/oneday/m/k6-bleezin.jpg
-        alt: 블리진 대표님 카톡 후기 캡처
-        q: 컨설팅 전엔 직원들이 뭘 하는지<br>1도 파악이 안 됐는데,<br><b>지금은 딴 회사가 됐습니다</b>
+    - ln:
+      - t: 그래서 5년 간<br>150곳이 넘는 회사를 다니며<br>컨설팅한 결과,
+        c: s16 sl
 - pattern: t-demo
   bg: warm
   id: s10-2
   pad: lg
   fields:
-    head: 그동안<br>업종을 가리지<br>않았습니다
+    head: 채석장부터<br>뷰티 브랜드까지
     cards:
     - nm: 채석장
       ds: 채석장
@@ -429,14 +445,33 @@ sections:
       - 병원·치과
       - 학원·헬스장
       - 마케팅 에이전시·광고 대행사
-    tail_lead: 업종이 달라도
-    tail: 일이 넘어가는 순서는<br>하나였습니다
+    tail_lead: ''
+    tail: '&lt;<em>위임 시스템 공식</em>&gt;을<br>알게 되었습니다.'
+- pattern: t-fx
+  bg: warm
+  id: res
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 이걸 적용했더니,<br><b>실제로 성과도 엄청났어요.</b>
+        c: s20 w8
+    - mc:
+      - mp: 구강용품 브랜드
+        mv: 10억대 → <em>80억대</em>
+        mf: ''
+      - mp: 뷰티 브랜드
+        mv: 월 매출 7억 → <em>21억</em>
+        mf: 1.5개월 만에
+      - mp: 뷰티 커머스
+        mv: 단 3명으로<br>월 매출 <em>6억</em>
+        mf: ''
 - pattern: t-firms
   bg: warm
   id: s11
   pad: lg
   fields:
-    head: 지금은 수십억대부터<br>수백억 회사 <em>대표님들이<br>직접 찾아옵니다.</em>
+    head: 그리고 수십 억대부터<br>수백 억 회사 <em>대표님들이<br>직접 찾아오는 회사</em>가<br>되었습니다.
     rows:
     - dir: l
       logos:
@@ -484,6 +519,46 @@ sections:
     - 샐러디아 · 신규 3개 직무 채용
     - 에미뜨의원 · 다른 병원 4곳 소개로 이어짐
     - 에스티리테일 · 대표·직원 간 소통 시간 단축
+- pattern: t-fx
+  bg: warm
+  id: l36
+  pad: lg
+  fields:
+    rows:
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 지금 제 사업은
+        c: s18 m
+    - ln:
+      - t: <em class="a">AI 직원 5명</em>이<br>대신 굴립니다.
+        c: s26 w8
+    - k: mt48
+      ln:
+      - t: <em class="a">발리 여행 중</em>에도
+        c: s44 w9
+    - ln:
+      - t: 말 한마디로 홈페이지를 수정했어요.
+        c: s18
+    - img1:
+        src: /assets/oneday/m/bali-photo.jpg
+        alt: 발리 비치클럽 수영장과 바다
+    - img1:
+        src: /assets/oneday/m/bali-chat.jpg
+        alt: 텔레그램으로 비서 봇에게 홈페이지 후기 업로드를 맡긴 실제 대화
+        cap: 발리에서 보낸 실제 대화
+    - k: mt48
+      ln:
+      - t: 제가 자는 동안에도<br><b>AI 직원들은 24시간 일을 합니다.</b>
+        c: s18
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 저만 된 게 아니에요.
+        c: s18 m
+    - ln:
+      - t: 같은 공식으로 AI 직원에게 일을 넘긴<br><em class="a">1인 대표님들도 그랬어요.</em>
+        c: s20 w8
 - pattern: t-case2
   bg: warm
   id: s9-1
@@ -515,88 +590,62 @@ sections:
       - 1인임에도 사업 확장을<br>할 여유가 생겼습니다
 - pattern: t-fx
   bg: warm
-  id: m26
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 심플키를 만난 대표님들이<br>직접 남겨 주신 말입니다
-        c: s18 m
-    - shots:
-      - img: /assets/oneday/m/k6-beauty.jpg
-        alt: 뷰티 브랜드 대표님 카톡 후기 캡처
-        q: 지금처럼 <b>월 6억</b>이라는 매출을<br>단 3명으로 만들지는 못했을 겁니다
-      - img: /assets/oneday/m/k6-latrope.jpg
-        alt: 라트로프 대표님 카톡 후기 캡처
-        q: 이전에 걸리던 기간보다<br><b>2배 이상 속도</b>가 나오게 됐습니다
-      - img: /assets/oneday/m/k6-wellness.jpg
-        alt: 웰니스엠에스 대표님 카톡 후기 캡처
-        q: 신입 교육이 기존 2~3달 걸리던 게<br><b>2주로 줄었습니다</b>
-    - rv:
-      - rw: 대구365치과 대표원장님
-        rtag: 업무 시스템 컨설팅 후기
-        rq: 주변에 소개 많이 하겠습니다
-- pattern: t-fx
-  bg: warm
-  id: l36
-  pad: lg
-  fields:
-    rows:
-    - vl: 1
-    - ln:
-      - t: 지금은 <em class="a">AI 직원 5명</em>이<br>제 사업을 대신 굴립니다.
-        c: s20 w8
-    - chips:
-      - 재무
-      - 일정
-      - 마케팅
-      - 컨설팅
-      - 총괄
-    - k: mt48 tight
-      ln:
-      - t: 그래서
-        c: s18 m
-    - ln:
-      - t: <em class="a">발리 여행 중</em>에도
-        c: s44 w9
-    - img1:
-        src: /assets/oneday/m/bali-photo.jpg
-        alt: 발리 비치클럽 수영장과 바다
-    - img1:
-        src: /assets/oneday/m/bali-chat.jpg
-        alt: 텔레그램으로 진행해 이제 업로드해를 보내자 비서 봇이 홈페이지 후기를 올렸다고 답한 실제 대화
-        cap: 발리에서 보낸 실제 대화
-    - k: mt48
-      ln:
-      - t: 유튜브·광고 성과 정리까지<br>제가 자는 동안 <b>AI 직원들이 일을 끝냅니다</b>
-        c: s18
-- pattern: t-fx
-  bg: warm
   id: l36c
   pad: lg
   fields:
     rows:
-    - ln:
-      - t: 이게 되는 <em class="a">진짜 이유</em>요?
-        c: s20 w8
-    - ln:
-      - t: 직원에게 일을 넘기던 그 순서 그대로<br>AI 직원에게 일을 넘겼기 때문입니다
-        c: s18 w8
-    - vl: 1
     - k: tight
       ln:
-      - t: 저는 이 순서를 찾고 다듬는 데<br>5년이 걸렸지만,
+      - t: 저는 이 공식을 찾고 다듬는 데<br>5년을 헤맸지만,
         c: s18 m
     - ln:
       - t: 대표님은 그렇게<br>오래 걸릴 필요 없습니다.
         c: s20 w8
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 제가 찾은 <b>위임 시스템 공식</b>,
+        c: s20 w8
     - ln:
-      - t: 그 AI 팀의 첫 직원을<br>대표님 사업에 <em class="a">하루 만에</em><br>직접 만들도록 돕습니다.
+      - t: <em class="a">그대로<br>가져가세요</em>
+        c: s44 tp-hand
+- pattern: t-fx
+  bg: dark
+  id: svc
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 이 공식을 대표님 회사에<br>그대로 세팅하는
+        c: s18 m
+    - ln:
+      - t: 대표를 위한<br><em class="a">AI 위임 클래스</em>
+        c: s44 w9
+    - k: tight pl-d
+      pill: 내 일을 하는 AI 직원을 하루 만에
+    - ln:
+      - t: 시행착오는 제가 다 겪었어요.<br>대표님은 <b>딱 하루만</b> 비우시면 됩니다.
+        c: s16 m
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 하루 뒤, 대표님 회사에 생기는 것
+        c: s18 m
+    - img1:
+        src: /assets/oneday/demo-report-c.jpg
+        alt: AI 직원이 자동으로 써서 보낸 브리핑 화면
+    - ln:
+      - t: 내 일을 대신하는<br><em class="a">AI 직원 1명</em>
         c: s26 w8
     - ln:
-      - t: 툴이 바뀌어도 그대로인<br>상위 1% 대표들의 위임 공식,<br>이것 하나만 배워 가시면 됩니다
-        c: s18
+      - t: 매일 아침 브리핑을 보내고<br>대표님이 넘긴 일을 알아서 합니다
+        c: s16
+    - chips:
+      - 코딩 몰라도
+      - 내 회사 일로
+      - 위임 전문가가 옆에서
+      - 끝난 뒤 2주 카톡 채널 Q&A
 - pattern: t-fx
   bg: dark
   id: m13
@@ -605,10 +654,10 @@ sections:
     rows:
     - k: tight
       ln:
-      - t: AI 시대에 일을 넘기기 위해<br>반드시 알아야 하는
+      - t: 클래스에서 세팅하는<br>위임 시스템 공식
         c: s18 m
     - ln:
-      - t: <em class="a">3가지</em> 핵심
+      - t: <em class="a">3가지</em>
         c: s44 w9
     - vl: 1
     - k: tight
@@ -632,7 +681,7 @@ sections:
         c: s20 w8
     - k: duo
       ln:
-      - t: 이 사고를 가진 대표님은<br>어떤 사업이든<br><b>성공시킬 수 있습니다.</b>
+      - t: 이 사고를 가진 대표님은<br>어떤 일이 생겨도<br><b>넘길 수 있습니다.</b>
         c: s18
       - t: 모르는 대표님은<br>AI 교육을 아무리 들어도<br>사업이 제자리일 수밖에 없습니다.
         c: s16 m
@@ -649,14 +698,14 @@ sections:
       - t: AI를 직원처럼 부리는
         c: s18 m
     - ln:
-      - t: 위임 공식
+      - t: 위임 4단계
         c: s26 w8
     - emoimg: /assets/oneday/emo-thinking-3d.png
     - ln:
       - t: 내 머릿속에 있는<br>노하우를 꺼내고
         c: s20 w8
     - ln:
-      - t: 그 노하우를 실제로 쓰는 순서가<br>효과적으로 일을 넘기는 4단계
+      - t: AI에게 넘기는 데는<br>정해진 4단계가 있습니다
         c: s18
     - k: steps4
       chips:
@@ -666,7 +715,7 @@ sections:
       - 고도화
     - k: mt48
       ln:
-      - t: 이 공식 하나만 이해해도<br>AI가 <em>경력직 직원처럼</em><br>일하기 시작합니다.
+      - t: 이 4단계 하나만 이해해도<br>AI가 <em>경력직 직원처럼</em><br>일하기 시작합니다.
         c: s26 w8
 - pattern: t-fx
   bg: dark
@@ -709,60 +758,16 @@ sections:
       - t: 클래스에서 모든 방법을<br>알려드릴게요
         c: s20 w8
 - pattern: t-fx
-  bg: dark
-  id: svc
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 그래서 준비했습니다
-        c: s18 m
-    - k: tight pl-d
-      pill: 내 일을 하는 AI 직원을 하루 만에
-    - ln:
-      - t: 대표를 위한<br><em class="a">AI 위임 클래스</em>
-        c: s44 w9
-    - ln:
-      - t: 10:00~17:00 하루 6시간 · 잠실 · 회차당 5명
-        c: s16 m
-    - vl: 1
-    - ln:
-      - t: 기능·기술만 던져주는 AI 강의와<br><b>무엇이 다를까요?</b>
-        c: s20 w8
-    - rsn:
-      - rn: '01'
-        rt: 예제가 아니라<br><b>내 회사 일로</b> 직접 세팅합니다
-        rd: 오늘 만든 AI 직원이 다음 날부터 내 일을 합니다
-      - rn: '02'
-        rt: 위임 전문가가<br><b>옆에서 직접</b> 봅니다
-        rd: 회차당 5명이라 한 분 한 분의 일을 같이 봅니다
-        rimg: /assets/oneday/m/site-coach.jpg
-      - rn: '03'
-        rt: 끝난 뒤 2주,<br><b>막힌 곳까지</b> 챙깁니다
-        rd: 하루 배우고 혼자 남겨지면 예쁜 쓰레기만 남습니다.<br>원데이 참여자만 들어오는 오픈채팅방에서 바로 물어보세요
-    - k: mt48
-      ln:
-      - t: 50%에서 멈춰 있던 책 원고를<br><b>2주 안에 100% 1차안까지</b> 끝낸 대표님도 있습니다
-        c: s16
-- pattern: t-fx
   bg: warm
   id: cur
   pad: lg
   fields:
     rows:
     - ln:
-      - t: 하루의 순서가 곧<br><b>위임 공식 4단계</b>입니다
-        c: s18 m
+      - t: 막힌 일 찾기부터<br>AI 직원 완성까지<br><em class="a">하루 커리큘럼</em>
+        c: s26 w8
     - k: tight pl-d
-      pill: 10:00~17:00 · 6시간
-    - k: tight
-      ln:
-      - t: 커리큘럼
-        c: s44 w9
-    - ln:
-      - t: 구간 7개 · 총 6시간(쉬는 시간 포함)
-        c: s16 m
+      pill: 10:00~17:00 · 점심·쉬는 시간 포함
     - acc:
       - ah: 사전 준비
         am: 안내문대로
@@ -770,22 +775,23 @@ sections:
         - 클로드 계정, 데스크톱 앱 설치와 Code 탭 확인
         - 회사 일 목록 틀 채우기
         - 넘기고 싶은 일 후보와 실제 자료 3건
-      - ah: Part 1. 들어가는 이야기
+      - atag: '01'
+        ah: AI 교육을 들어도<br><b>내 일이 안 줄던 진짜 이유</b>
         am: 45분
         ait:
         - 지금 AI를 어떻게 쓰는지 나누기
         - 왜 일이 안 넘어가나
         - AI 직원은 누구인가 (뇌·지침·손발, 스킬은 버튼·루틴은 시간)
         - 어디까지 가나, 어떤 길로 가나
-      - atag: STEP 1
-        ah: Part 2. 진단
+      - atag: '02'
+        ah: 대표님만 붙잡고 있던 일 중<br><b>가장 먼저 넘길 일 찾는 법</b>
         am: 30분
         ait:
         - 회사 일 목록에서 막힌 곳 찍기
         - 넘길 일 하나 고르기
         - 그 일의 난이도와 지금 레벨 재기
-      - atag: STEP 2
-        ah: Part 3. AI 직원 들이기
+      - atag: '03'
+        ah: 코딩 없이 하루 만에<br><b>나만의 AI 직원 세팅 A to Z</b>
         am: 75분
         ait:
         - 클로드 코드 켜지는지 확인과 설정 (권한, 음성 입력)
@@ -794,8 +800,8 @@ sections:
         - 직원 폴더와 지침 파일 (말로 인터뷰해서 만들기)
         - 메모리 (기억 폴더, '저장해')
         - 손발 붙이기 (메일, 브라우저)
-      - atag: STEP 2
-        ah: 'Part 4. 공통 실습: 이메일 브리핑'
+      - atag: '04'
+        ah: 출근 전에 이미 끝나 있는<br><b>첫 번째 자동 업무 완성</b>
         am: 55분
         ait:
         - 업무 지시서 다섯 칸 쓰기
@@ -803,35 +809,33 @@ sections:
         - 검수('구멍 0건이야?')와 번호 붙여 피드백
         - 다시 돌려 확인하고 스킬로 저장
         - 루틴에 잇고 루틴 메뉴에서 확인
-      - atag: STEP 3
-        ah: 'Part 5. 내 일: 방식 잡기'
+      - atag: '05'
+        ah: 머릿속 노하우를<br><b>AI가 따라 하는 매뉴얼로 바꾸는 법</b>
         am: 35분
         ait:
         - 머릿속 내 방식을 말로 다 털고 버튼 단위로 펼치기
         - AI·사람·나로 나누기
         - 사람이 끼는 곳에서 스킬 끊고, 시간에 도는 일은 루틴
         - 결과가 모일 한 곳 정하기
-      - atag: STEP 4
-        ah: 'Part 6. 내 일: 맡겨 돌리며 고치기'
+      - atag: '06'
+        ah: AI 직원 여러 명을 동시에 부리는<br><b>내 업무 자동화 시스템</b>
         am: 65분
         ait:
         - 내 일에 필요한 손발 더 붙이기
         - 직원 하나가 작업자 여러 명을 동시에 부리게
         - 지시서 → 보고 → 검수 → 피드백
         - 새 자료로 다시 돌려 확인하고 스킬로 저장
-      - ah: Part 7. 마무리
+      - atag: '07'
+        ah: 클래스가 끝나도 혼자 넘기는<br><b>다음 업무 위임 로드맵</b>
         am: 30분
         ait:
         - 새 자료 1건으로 혼자 한 바퀴
         - 다음에 넘길 일과 날짜 정하기
         - 오늘 온 곳과 남은 곳 확인
         - 컨설팅 설명과 안내, 후기
-    - ln:
-      - t: 쉬는 시간 2번(10분·15분)과<br>점심 1시간이 사이에 있습니다
-        c: s13 m
     - k: mt48
       ln:
-      - t: 4단계를 외우는 하루가 아니라<br><b>그 방식으로 일하는 내 AI 직원을<br>만드는 하루</b>입니다
+      - t: 강의를 듣는 하루가 아니라<br><b>내 AI 직원을 만들어 가는 하루</b>입니다
         c: s18
 - pattern: t-fx
   bg: white
@@ -843,27 +847,30 @@ sections:
       pill: 참가비에 모두 포함
     - k: tight
       ln:
-      - t: 원데이가 끝나면
+      - t: 클래스가 끝나면
         c: s18 m
     - ln:
       - t: 손에 들려 가는 것
         c: s44 w9
     - stp:
       - sn: 내 AI 직원
-        st: 직원 폴더와 스킬 2개
-        sd: 매일 아침 브리핑이 오는 상태(루틴)까지
-      - sn: 첫 번째
+        st: 나만의 AI 직원 1명
+        sd: 매일 아침 브리핑을 보내는
+      - sn: '01'
         st: 위임 마스터 스킬팩 3종
-        sd: 지시서 · 검수 · 일 쪼개기 스킬
-      - sn: 두 번째
+        sd: 지시·검수·일 쪼개기를 대신하는
+      - sn: '02'
         st: 수석 비서 지침서 원본
-        sd: 강사의 AI 직원이 실제로 쓰는 파일 그대로
-      - sn: 세 번째
+        sd: 강사의 AI 직원이 지금도 쓰는
+      - sn: '03'
         st: AI 직원 세팅 스타터팩
-        sd: 설정값 · 요금 표 · 연결 순서
-      - sn: 틀
-        st: 지도·지시서·일 쪼개기 틀
-        sd: 지도와 레벨 한 장, 스킬·루틴 나누는 규칙 한 장까지
+        sd: 설정값·요금·연결 순서를 담은
+      - sn: '04'
+        st: 위임 지도·지시서 틀
+        sd: 어떤 일이든 바로 쪼개 넘기는
+      - sn: 끝난 뒤 2주
+        st: 카카오톡 채널 Q&A
+        sd: 막히면 바로 물어보는
 - pattern: t-fx
   bg: dark
   id: l29
@@ -920,7 +927,7 @@ sections:
         c: s20 w8
     - k: mt48
       ln:
-      - t: 원데이에 참여한 대표님들과<br>오프라인에서 하루를 함께합니다.
+      - t: 클래스에 참여한 대표님들과<br>오프라인에서 하루를 함께합니다.
         c: s18
     - ln:
       - t: 믿고 와주세요
