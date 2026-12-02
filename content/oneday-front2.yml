@@ -553,17 +553,13 @@ sections:
     - ln:
       - t: <em class="a">발리 여행 중</em>에도
         c: s44 w9
-    - clg:
-        c1: /assets/oneday/m/bali-villa.jpg
-        a1: 발리 풀빌라 선베드 무릎 위 노트북
-        c2: /assets/oneday/m/bali-c.jpg
-        c3: /assets/oneday/m/bali-pool.jpg
-        cb:
-        - me: 1
-          say: 진행해, 이제 업로드해
-        cn:
-        - 홈페이지 후기 칸이 채워집니다
-        - 아침 브리핑이 먼저 와 있습니다
+    - img1:
+        src: /assets/oneday/m/bali-photo.jpg
+        alt: 발리 비치클럽 수영장과 바다
+    - img1:
+        src: /assets/oneday/m/bali-chat.jpg
+        alt: 텔레그램으로 진행해 이제 업로드해를 보내자 비서 봇이 홈페이지 후기를 올렸다고 답한 실제 대화
+        cap: 발리에서 보낸 실제 대화
     - k: mt48
       ln:
       - t: 유튜브·광고 성과 정리까지<br>제가 자는 동안 <b>AI 직원들이 일을 끝냅니다</b>
