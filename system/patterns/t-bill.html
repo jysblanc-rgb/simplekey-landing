@@ -1,0 +1,11 @@
+<!-- meta: bg=warm pad=lg id=bill -->
+<!-- tags: 역할 = 09 비교 · 재료 꼴 = 청구 내역 + VS · 그룹 원데이 「이걸 모르면」(12/01 23:03 지영님 최종 카피, 영수증 꼴) -->
+<!-- 구획 템플릿 t-bill · 빌린 패턴: ① 청구 줄 = 크리투스 crs20(refs/slices/cr/crs20.jpg: 흰 카드, 왼쪽 이름 · 오른쪽 값, 줄 사이 가는 선) + crs113(refs/slices/cr/crs113.jpg: 같은 단위 값 비교 카드, 값만 강조색) → 줄마다 「일 ···· 수백만 원」, 맨 아래 합계 줄 굵게 ② 대비 = 크리투스 crs64→crs65(refs/slices/cr/crs64.jpg: 상대 문단 → 큰 VS 강조색 → 우리 쪽 큰 줄). 장식은 1px 선·점선만(00 공통 원칙 싼티 안 나는 원리). 비우면 칸이 안 보임 -->
+<div class="tp t-bill tp-c"><div class="tw">
+{{#lead}}<p class="bl-lead">{{{lead}}}</p>{{/lead}}
+<div class="bl-paper"><ul class="bl-rows">{{#rows}}<li><span class="k">{{{k}}}</span><i aria-hidden="true"></i><span class="v">{{{v}}}</span></li>{{/rows}}</ul>{{#total}}<p class="bl-total"><span class="k">{{{tk}}}</span><i aria-hidden="true"></i><span class="v">{{{total}}}</span></p>{{/total}}</div>
+{{#after}}<p class="bl-after">{{{after}}}</p>{{/after}}
+<p class="bl-vs">VS</p>
+{{#us_head}}<p class="bl-ush">{{{us_head}}}</p>{{/us_head}}
+<h2 class="bl-us">{{{us}}}</h2>
+</div></div>

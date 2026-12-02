@@ -1,9 +1,10 @@
 <!-- meta: bg=white pad=lg id=host -->
-<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 사진·이력 · 그룹 원데이 10-1 우리 소개(12/01 detail-page-design) -->
-<!-- 구획 템플릿 t-host · 빌린 패턴: ① 크리투스 crs20(refs/slices/cr/crs20.jpg: 작은 줄 → 큰 이름 줄 강조색 → 동그란 인물 사진(폭 약 56%) → 흰 카드에 이력·숫자 줄, 07 증거 재료표 「대한민국 릴스 교육 독보적 1위」) ② 이름 한 줄 = 크리투스 crs131(강사 이름 한 줄 크게). 바탕은 crs20처럼 밝게(앞 구획 어두움과 대비). 비우면 칸이 안 보임 -->
+<!-- tags: 역할 = 05 신뢰·대표 서사(신뢰) · 재료 꼴 = 인물 사진 + 경력 카드 · 그룹 원데이 10-1 우리 소개(12/01, 21:47 「내 소개 섹션이 너무 약한데 레퍼런스 따라한 게 맞아?」 뒤 다시 지음) -->
+<!-- 구획 템플릿 t-host · 빌린 패턴(라이브러리 05 신뢰·대표 서사): ① CCFM 09(/Users/blanca/obsidian vault/02. Wiki/사업/마케팅/경쟁사/CCFM에듀 상세페이지 이미지/09.png: 인물 실사 폭 39% 아래로 흐려짐 + 옆에 이름·직함 → 아웃라인 카드 6장 세로 쌓기, 카드마다 핵심 숫자만 강조색, 카드 사이 가는 세로 연결선) ② 크리투스 crs20(refs/slices/cr/crs20.jpg: 작은 줄 → 큰 이름 줄 강조색 → 큰 인물 사진) → 경력은 숫자로 세게(지적 기준표 A30). 숫자·경력은 「서지영 대표 이력 정본」 44행 「현재 소개 값」에서만. 비우면 칸이 안 보임 -->
 <div class="tp t-host tp-c"><div class="tw">
 {{#pre}}<p class="hs-pre">{{{pre}}}</p>{{/pre}}
 <h2 class="hs-h">{{{head}}}</h2>
-{{#photo}}<div class="hs-ph"><img src="{{photo}}" alt="{{alt}}" loading="lazy"></div>{{/photo}}
-<ul class="hs-card">{{#lines}}<li>{{{.}}}</li>{{/lines}}</ul>
+<div class="hs-stage">{{#photo}}<img class="hs-ph2" src="{{photo}}" alt="{{alt}}" loading="lazy">{{/photo}}{{#tag}}<p class="hs-tag">{{{tag}}}</p>{{/tag}}</div>
+{{#story}}<p class="hs-story">{{{story}}}</p>{{/story}}
+<ol class="hs-cards">{{#cards}}<li>{{{.}}}</li>{{/cards}}</ol>
 </div></div>

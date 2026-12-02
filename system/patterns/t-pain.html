@@ -1,6 +1,6 @@
 <!-- meta: bg=dark pad=lg id=pain -->
 <!-- tags: 역할 = 02 문제 공감 · 재료 꼴 = 속마음 줄 · 그룹 원데이 1-1 페인(12/01 detail-page-design) -->
-<!-- 구획 템플릿 t-pain · 빌린 패턴: ① 순서·흐려지는 걱정 줄 = 핏크닉 fc5s3(refs/slices/fc5/fc5s3.jpg: 감정 그림 → 흰 앞줄 → 강조 질문 → 점 3개 → 걱정 줄 3개 글자색 흰→회→진회 → 큰 한 줄, 02 문제 공감 「걱정 나열 줄마다 글자색을 점점 흐리게」 줄) ② 감정 그림 = fc5s3 경고등 자리 그대로 물건 3D(경고등). 바로 다음 1-2가 머리 짚은 사람이라 같은 꼴 두 번을 피함(지영님 12/01 17:49 「이모지도 비슷한 게 두 개」, 다섯 질문 ⑤) ③ 속마음 질문 줄 = 손글씨(parts/강조규칙.md 손글씨 절, 한 구획 1덩어리). ④ 남의 말 한 줄은 말풍선 한 개(1-2 t-worry 말풍선 부품 재사용 = CCFM 07 말풍선, 지영님 21:07 「텍스트 여전히 잘 안 보여」). 비우면 칸이 안 보임 -->
+<!-- 구획 템플릿 t-pain · 빌린 패턴: ① 순서·흐려지는 걱정 줄 = 핏크닉 fc5s3(refs/slices/fc5/fc5s3.jpg: 감정 그림 → 흰 앞줄 → 강조 질문 → 점 3개 → 걱정 줄 3개 글자색 흰→회→진회 → 큰 한 줄, 02 문제 공감 「걱정 나열 줄마다 글자색을 점점 흐리게」 줄) ② 감정 그림 = fc5s3 경고등 자리 그대로 물건 3D(경고등). 바로 다음 1-2가 머리 짚은 사람이라 같은 꼴 두 번을 피함(지영님 12/01 17:49 「이모지도 비슷한 게 두 개」, 다섯 질문 ⑤) ③ 속마음 질문 줄 = 손글씨(parts/강조규칙.md 손글씨 절, 한 구획 1덩어리). ⑤ 옆 회사 vs 나 두 칸 맞대기(pair) = 크리투스 crs113 값 비교 카드 두 장 나란히 + crs37 대비(지영님 12/01 23:03 「말풍선 아닌 두 줄 맞대기」) ④ 남의 말 한 줄은 말풍선 한 개(1-2 t-worry 말풍선 부품 재사용 = CCFM 07 말풍선, 지영님 21:07 「텍스트 여전히 잘 안 보여」). 비우면 칸이 안 보임 -->
 <div class="tp t-pain tp-c"><div class="tw">
 {{#fig}}<img class="pn-fig" src="{{fig}}" alt="" loading="lazy">{{/fig}}
 {{#lead}}<p class="pn-lead">{{{lead}}}</p>{{/lead}}
@@ -9,5 +9,6 @@
 <i class="pn-dots" aria-hidden="true"></i>
 <div class="pn-worries">{{#worries}}<p>{{{.}}}</p>{{/worries}}</div>
 {{#bubble}}<p class="pn-bb">{{{bubble}}}</p>{{/bubble}}
+<div class="pn-pair">{{#pair}}<div class="pn-pc"><span class="w">{{{who}}}</span><p>{{{say}}}</p></div>{{/pair}}</div>
 <p class="pn-end">{{{end}}}</p>
 </div></div>

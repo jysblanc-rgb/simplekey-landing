@@ -205,3 +205,48 @@
 .t-firms .fm-st{margin-top:32px}.t-firms .fm-st li{padding:11px 0}
 .t-firms .fm-chipq{margin-top:20px}.t-firms .fm-chipq .fm-trk{gap:8px;animation-duration:36s}.t-firms .fm-chip{flex:none;font-size:var(--t-label);font-weight:700;padding:8px 12px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);white-space:nowrap}
 .t-firms .fm-lg{height:32px;width:auto}.t-firms .fm-lg img{height:auto;width:auto;max-height:28px;max-width:104px}   /* 이상한 s02: 로고 높이 28~45, 넓은 로고는 폭으로 맞춤 */
+/* 21:47 반영 */
+.t-vsone .vo-name{color:var(--tp-ink)}.t-vsone .vo-name em{font-style:normal;color:var(--tp-orange)}   /* 「위임 공식 한 번」 전부 주황 → 「넘기는 법」만 */
+.t-vsone .vo-them b{color:var(--tp-ink);font-weight:900}
+#s1-3c .ln em{font-style:normal;font-weight:900}
+/* t-host 10-1 다시: CCFM 09 + crs20 */
+.t-host .hs-stage{position:relative;margin:32px auto 0;max-width:342px;height:300px}
+.t-host .hs-ph2{position:absolute;left:0;bottom:0;height:300px;width:auto;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}   /* CCFM 09 인물 아래로 흐려짐 */
+.t-host .hs-tag{position:absolute;right:6px;bottom:40px;margin:0;text-align:left;font-size:var(--t-main);font-weight:900;line-height:1.25;color:var(--tp-ink)}.t-host .hs-tag small{font-size:var(--t-body);font-weight:700;color:var(--tp-body)}
+.t-host .hs-cards{list-style:none;margin:-6px auto 0;padding:0;max-width:342px;position:relative}
+.t-host .hs-cards li{position:relative;padding:14px 12px;border:1.5px solid var(--tp-orange);border-radius:10px;background:var(--tp-white);font-size:var(--t-body);line-height:1.45;color:var(--tp-ink);word-break:keep-all}
+.t-host .hs-cards li+li{margin-top:18px}.t-host .hs-cards li+li::before{content:"";position:absolute;left:50%;top:-19px;width:1.5px;height:18px;background:var(--tp-orange);opacity:.6}   /* CCFM 09 카드 사이 연결선 */
+.t-host .hs-cards b{color:var(--tp-orange);font-weight:800}
+/* 10-2 업종 사진 넘김 = 히어로 시연 카드 부품 재사용(21:52 지영님 「업종별로 딱 하나씩 … 빠르게 지나가게끔」) */
+#s10-2 .dm-h{font-size:var(--t-word)}#s10-2 .dm-v{aspect-ratio:4/3}#s10-2 .dm-v img{object-position:center}#s10-2 .dm-sw{margin-top:48px}
+/* 12/01 23:03 최종 카피 반영 */
+/* 1-1 옆 회사 vs 나: crs113 두 카드 나란히 */
+.t-pain .pn-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:36px auto 0;max-width:342px}
+.t-pain .pn-pc{border-radius:14px;padding:16px 12px 18px;text-align:center;background:var(--tp-white);color:var(--tp-ink)}
+.t-pain .pn-pc+.pn-pc{background:rgba(255,255,255,.08);color:var(--text-on-dark);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.t-pain .pn-pc .w{display:inline-block;font-size:var(--t-label);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);margin-bottom:10px}
+.t-pain .pn-pc+.pn-pc .w{background:var(--tp-orange);color:var(--tp-white)}
+.t-pain .pn-pc p{margin:0;font-size:var(--t-body);font-weight:700;line-height:1.5;word-break:keep-all}
+.t-pain .pn-end{margin-top:48px}
+/* 1-2b 위기감: fc5s3 빨간 칸 */
+.t-fr .warn .ln{display:inline-block;background:#D9342B;color:#fff!important;padding:8px 16px;border-radius:6px;line-height:1.22}
+/* t-bill 청구 내역 */
+.t-bill .bl-lead{font-size:var(--t-main);font-weight:800;color:var(--tp-ink);margin:0}
+.t-bill .bl-paper{margin:28px auto 0;max-width:330px;background:var(--tp-white);border-radius:6px;padding:18px 18px 16px;box-shadow:0 10px 26px rgba(35,24,21,.1);text-align:left;position:relative}
+.t-bill .bl-paper::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:radial-gradient(circle at 6px 0,var(--tp-white) 6px,transparent 6.5px) 0 0/12px 8px repeat-x}   /* 영수증 아래 톱니(점 장식) */
+.t-bill .bl-rows{list-style:none;margin:0;padding:0}
+.t-bill li,.t-bill .bl-total{display:flex;align-items:baseline;gap:8px;padding:10px 0;font-size:var(--t-body);color:var(--tp-ink)}
+.t-bill li i,.t-bill .bl-total i{flex:1;border-bottom:2px dotted var(--tp-line2);transform:translateY(-4px)}
+.t-bill li .v{font-weight:700;color:var(--tp-body)}
+.t-bill .bl-total{margin:6px 0 0;padding-top:14px;border-top:1.5px solid var(--tp-ink);font-weight:900;font-size:var(--t-sub)}
+.t-bill .bl-total .v{color:#D9342B;font-size:var(--t-main)}
+.t-bill .bl-after{margin:40px 0 0;font-size:var(--t-sub);line-height:1.5;color:var(--tp-body);word-break:keep-all}
+.t-bill .bl-vs{font-size:var(--t-word);font-weight:900;line-height:1;color:var(--tp-orange);margin:40px 0 0}   /* crs64 VS */
+.t-bill .bl-ush{margin:36px 0 0;font-size:var(--t-main);font-weight:800;color:var(--tp-ink)}.t-bill .bl-ush em{font-style:normal;color:var(--tp-orange)}
+.t-bill .bl-us{margin:12px 0 0;font-size:var(--t-sub);font-weight:500;line-height:1.55;color:var(--tp-ink);word-break:keep-all}.t-bill .bl-us b{font-weight:900}
+/* 10-1 한 줄 이야기 */
+.t-host .hs-story{margin:24px auto 0;max-width:342px;font-size:var(--t-sub);line-height:1.55;color:var(--tp-ink);font-weight:600;word-break:keep-all}
+.t-host .hs-stage{margin-top:24px}
+.t-host .hs-cards{margin-top:36px}
+.t-case2 .c2-shot:has(video)+.c2-zm{margin-top:14px}   /* 확대 칸이 영상 재생 막대를 덮지 않게 */
+.t-fr .fr-r:has(.fr-x){margin-top:48px}
