@@ -198,7 +198,7 @@
 .t-firms .fm-num{flex:none;margin:0;text-align:right;line-height:1}.t-firms .fm-num small{display:block;font-size:var(--t-label);color:var(--tp-body);margin-bottom:4px}.t-firms .fm-num strong{font-size:var(--t-word);font-weight:900;color:var(--accent);letter-spacing:-.03em}   /* crs20 숫자 크게 강조색 · AWC 빅넘버 약 44 */
 .t-firms .fm-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:24px}.t-firms .fm-chips span{font-size:var(--t-label);font-weight:700;padding:8px 12px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);word-break:keep-all}
 /* 21:07 지영님: 숫자 카드는 「AI 팀」「수천만 원」만 주황 / 1-1 아래 줄 잘 보이게 */
-.t-demo .dm-st b{color:var(--text-on-dark)}.t-demo .dm-st b em{font-style:normal;color:var(--accent)}
+.t-demo .dm-st b{color:var(--text-on-dark)}.t-demo .dm-st b em{font-style:normal;color:var(--accent)}.t-demo .dm-st b .j{font-size:var(--t-sub);font-weight:700;letter-spacing:0;margin-left:2px}   /* 지영님 12/02 23:36 댓글: 조사 「을」은 뒤 말과 같은 글씨 */
 .t-pain .pn-worries p{font-size:var(--t-sub);color:#fff!important;font-weight:700;margin:0}
 .t-pain .pn-bb{position:relative;display:inline-block;margin:28px auto 0;max-width:330px;background:var(--tp-white);color:var(--tp-ink);font-size:var(--t-sub);font-weight:700;line-height:1.5;padding:14px 18px;border-radius:18px 18px 18px 4px;word-break:keep-all}   /* 1-2 말풍선(.t-worry .wr-b) 부품 그대로 */
 .t-firms .fm-lg,.t-firms .fm-lg img{height:34px}.t-firms .fm-trk{gap:34px}.t-firms .fm-mqs{margin-top:32px;gap:16px}

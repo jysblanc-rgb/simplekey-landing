@@ -110,10 +110,10 @@ sections:
     stat_on: 1
     stats:
     - k: 알아서 일하는
-      v: <em>AI 팀</em>을
+      v: <em>AI 팀</em><span class="j">을</span>
       s: 만들고
     - k: 인건비
-      v: <em>수천만 원</em>을
+      v: <em>수천만 원</em><span class="j">을</span>
       s: 절약하고 있습니다
 - pattern: t-case2
   bg: dark
@@ -137,13 +137,13 @@ sections:
   fields:
     items:
     - lab: 모든 일을 직접 더블체크하던<br>스튜디오 대표
-      pre: 일을 넘긴 뒤
-      big: “운영팀 0.5인분”
+      pre: 매뉴얼로 일을 넘긴 뒤
+      big: “더블체크 안 해도 돼요”
       img: /assets/oneday/m/k8-dooz.png
       alt: 스튜디오 대표님 카톡 후기
       dash: 1
       z:
-      - 제가 <b>더블체크 안 해도</b> 돼서 좋고
+      - 직원들도 <b>자기가 해낼 업무가 딱 있어서</b><br>좋습니다
 - pattern: t-case2
   bg: dark
   id: s5-3
