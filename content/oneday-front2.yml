@@ -654,7 +654,7 @@ sections:
       - t: 하루로 끝나지 않게<br>막힌 것까지 챙겨 드리는
         c: s18 m
     - ln:
-      - t: 사전 과제 + 원데이<br>+ <em class="a">2주 케어</em>
+      - t: 사전 과제 + 원데이<br>+ 2주 케어
         c: s26 w8
     - stp:
       - sn: ① 오기 전에 해 오는
@@ -773,19 +773,14 @@ sections:
   pad: lg
   fields:
     rows:
-    - vs:
+    - k: vsonly
+      vs:
         vsl: 기능·기술만 던져주는<br>AI 강의
-        vsr: 심플키<br>내 일을 하는 AI 직원을<br>하루 만에 직접 만드는 원데이 클래스<small>위임 전문가가 옆에서 보며<br>위임 공식대로 함께 만듭니다</small>
-    - k: mt48
-      ln:
-      - t: 아직 매출부터 만들어야 하는 곳,<br>직접 해 볼 마음이 없는 대표님께는<br>저희 클래스가 맞지 않습니다
-        c: s16 m
+        vsr: ''
     - k: tight
-      ln:
-      - t: 진짜 내 일을 해 줄<br>AI 직원이 필요한 대표님만
-        c: s20 w8
+      pill: 심플키
     - ln:
-      - t: 저희 클래스를<br><em class="a">선택해주세요</em>
+      - t: 내 일을 하는 AI 직원을<br><em class="a">하루 만에 직접</em> 만드는<br>원데이 클래스
         c: s26 w8
 - pattern: t-fx
   bg: warm
@@ -817,38 +812,9 @@ sections:
       ln:
       - t: 원데이에 참여한 대표님들과<br>오프라인에서 하루를 함께합니다.
         c: s18
-    - k: tight
-      ln:
-      - t: 대표님 일을<br>옆에서 같이 보겠습니다
-        c: s26 w8
     - ln:
       - t: 믿고 와주세요
         c: s44 tp-hand
-- pattern: t-fx
-  bg: dark
-  id: m27
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      pill: 12/12(토) · 12/19(토) 1기 모집
-    - ln:
-      - t: 심플키 클래스가<br><em class="a">마지막 AI 교육</em>이 될 수 있게
-        c: s26 w8
-    - pts:
-      - pn: POINT 1
-        ptx: 시스템 사고로 일을 보는 법
-      - pn: POINT 2
-        ptx: 위임 공식으로 일을 넘기는 법
-      - pn: POINT 3
-        ptx: 밖에서도 말로 일 시키는 법
-    - k: mt48
-      ln:
-      - t: 선별부터 고도화까지, 위임 공식 4단계
-        c: s18 m
-    - ln:
-      - t: 4단계를 외우는 하루가 아니라<br>그 방식으로 일하는<br>내 AI 직원을 만드는 하루입니다
-        c: s18
 - pattern: t-fx
   bg: white
   id: m28
@@ -871,499 +837,25 @@ sections:
       - sn: STEP 4
         st: 고도화
         sd: 맡겨 돌리며 고쳐 봅시다
-- pattern: t-fx
-  bg: dark
-  id: l29
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 원데이 참가자에게만 드리는
-        c: s18 m
-    - ln:
-      - t: 참가 혜택
-        c: s44 w9
-    - k: pl-o
-      pill: 참가비에 모두 포함
-    - vl: 1
-    - k: tight
-      pill: 첫 번째
-    - k: tight
-      ln:
-      - t: 막힌 일도 다시 쪼개 주는
-        c: s18 m
-    - ln:
-      - t: 위임 마스터 스킬팩
-        c: s26 w8 a
-    - rsn:
-      - rn: 스킬 1
-        rt: 지시서 스킬
-        rd: 말로 털면 업무 지시서로 써 줍니다
-      - rn: 스킬 2
-        rt: 검수 스킬
-        rd: 결과에서 구멍을 찾아 줍니다
-      - rn: 스킬 3
-        rt: 일 쪼개기 스킬
-        rd: 큰 일을 넘길 수 있는 크기로 나눠 줍니다
-    - ln:
-      - t: 제공 심플키 · 원데이 현장에서 클로드에 세팅
-        c: s13 m
-- pattern: t-fx
-  bg: warm
-  id: l29b
-  pad: lg
-  fields:
-    rows:
-    - k: tight pl-d
-      pill: 실습
-    - ln:
-      - t: 스킬로 내 일 하나 넘기기
-        c: s26 w8
-    - chat:
-        cm:
-        - me: 1
-          say: 난 무슨 일을 넘겨야 할지 모르겠어..
-        - me: 1
-          say: 내가 넘기려는 이 일이 과연 맞는 걸까?
-    - ln:
-      - t: 넘길 일을 아직 못 정하셨다면,<br>이 시간엔 심플키가 쓰는 지시서 스킬로<br><b>대표님의 일 하나를 구체화</b>해 봅니다
-        c: s18
-    - chat:
-        cm:
-        - who: 지시서 스킬
-          say: Q1. 이 일을 넘겨서 가장 이루고 싶은 목표는 무엇인가요?
-        - me: 1
-          say: 매일 아침 재고를 확인해서 부족한 것만 보고하게 하고 싶어요
-        - who: 지시서 스킬
-          say: 대표님 손을 떠나도 돌아가는 '넘길 일'을 만들고 싶으신 거죠? 좋은 방향이에요. 위임은 결국 기준을 말로 꺼내서 시스템으로 만드는 거니까요.
-        - who: 지시서 스킬
-          say: Q2. 이 일을 지금 누가 하고 있나요? 사람 직원, 외주, AI 중 어디에 맡겨 보셨나요?
-    - k: mt48 tight
-      ln:
-      - t: 이렇게 스킬이 묻고 대표님이 답하면
-        c: s18 m
-    - ln:
-      - t: 내 일 하나가<br><em class="a">지시서 한 장</em>이 됩니다
-        c: s26 w8
-- pattern: t-fx
-  bg: dark
-  id: l30
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      pill: 두 번째
-    - k: tight
-      ln:
-      - t: 시키는 법의 기준이 잡히는
-        c: s18 m
-    - ln:
-      - t: 수석 비서 지침서 원본
-        c: s26 w8 a
-    - doc:
-        stamp: 원본
-        dt: 수석 비서<br>지침서
-        ds: 심플키 AI 직원이 쓰는 파일
-    - k: tight
-      ln:
-      - t: 강사의 AI 직원이 실제로 쓰는
-        c: s18 m
-    - ln:
-      - t: 파일 그대로
-        c: s26 w8
-    - ln:
-      - t: 처음부터 쓰면 막막한 지침서도<br>잘 쓰는 사람의 실물이 있으면<br>기준이 잡힙니다.
-        c: s16 m
-    - chk:
-        ci:
-        - 클래스에서 함께 열어 보는 실제 파일
-        - 내 방식을 말로 꺼내 내 지침서로 씁니다
-        - 설치가 끝난 뒤에도 쓰는 기준 문서
-- pattern: t-fx
-  bg: warm
-  id: l31
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      pill: 세 번째
-    - k: tight
-      ln:
-      - t: 설치에서 헤매지 않게 해 주는
-        c: s18 m
-    - ln:
-      - t: AI 직원 세팅 스타터팩
-        c: s26 w8 a
-    - chips:
-      - 설정값
-      - 요금 표
-      - 연결 순서
-    - ln:
-      - t: 설치와 요금이 막막한 분께 드립니다.
-        c: s16 m
-    - stp:
-      - sn: 설정값
-        st: 현장에서 순서대로 넣으면
-        sd: AI 직원이 일 받을 준비 끝
-      - sn: 요금 표
-        st: 맞는 요금도 미리
-        sd: 요금 표로 미리 골라요
-    - ln:
-      - t: 사 놓고 못 쓰던 AI 직원,<br>클래스에서 설정까지 끝냅니다
-        c: s20 w8
-- pattern: t-fx
-  bg: white
-  id: l32
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 제가 이 클래스를 만든 이유가 있습니다
-        c: s18 m
-    - ln:
-      - t: 5년 동안<br>시스템만 연구했습니다.
-        c: s26 w8
-    - k: story
-      ln:
-      - t: 창업 3~4개월 차에 운 좋게도<br>많은 분들이 찾아 주셨습니다.
-        c: s18
-      - t: 인플루언서, 1인 기업가 대상<br>시간 관리 1:1 컨설팅으로
-        c: s18
-      - t: 직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌었습니다.
-        c: s18
-      - t: 그런데 하루에도 여러 건을 제가 직접 하고,<br>나머지도 혼자 관리하느라
-        c: s18 m
-      - t: 확장은 안 되고<br>점점 지쳐 갔어요.
-        c: s18 m
-    - emoimg: /assets/oneday/emo-facepalm-3d.png
-    - ln:
-      - t: 결국 일에<br><em class="a">파묻혀 갔습니다.</em>
-        c: s26 w8
-- pattern: t-fx
-  bg: warm
-  id: l33
-  pad: lg
-  fields:
-    rows:
-    - ln:
-      - t: 그래서 직원을 뽑았습니다
-        c: s26 w8
-    - k: story
-      ln:
-      - t: <b>운영 일부터</b> 넘겼어요.
-        c: s18
-      - t: <b>컨설팅도</b> 하나씩<br>넘기기 시작했습니다.
-        c: s18
-      - t: 일을 쥐던 손을 조금씩 폈어요.
-        c: s18
-      - t: <b>넘기는 일에도 순서</b>가 있었어요.
-        c: s20 w8
-    - vl: 1
-    - ln:
-      - t: 지금 돌아보면 그게 시작이었습니다.<br>그리고 더 큰 장면을 만났습니다.
-        c: s16 m
-    - ln:
-      - t: 직접 하던 워크숍이<br>직원에게 넘어간 날이에요.
-        c: s26 w8
-- pattern: t-fx
-  bg: dark
-  id: l34
-  pad: lg
-  fields:
-    rows:
-    - ph2:
-      - pimg: /assets/oneday/m/staff-ws.jpg
-        pt: 직원이 진행한 워크숍
-    - k: tight
-      ln:
-      - t: 그날 제 입에서 나온 말
-        c: s18 m
-    - ln:
-      - t: '''우와, 내가 안 해도…'''
-        c: s44 tp-hand
-    - ln:
-      - t: 컨설팅을 누가 할 수 있다고?<br>진짜로 넘어간다는 걸 처음 봤어요.
-        c: s18
-- pattern: t-fx
-  bg: white
-  id: l35
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 저는 궁금했습니다.
-        c: s18 m
-    - ln:
-      - t: 이게 과연<br>저에게만 통하는 방식일까?
-        c: s26 w8
-    - ln:
-      - t: 다른 대표님의 일도<br>넘어가게 할 수 있지 않을까?
-        c: s26 w8
-    - vl: 1
-    - ln:
-      - t: 다른 회사에도 같은 방식을 적용했고,<br>이런 말이 돌아왔어요.
-        c: s18
-    - k: mt48 tight
-      ln:
-      - t: 블리진 대표님
-        c: s16 w8 a
-    - shots:
-      - img: /assets/oneday/m/k6-bleezin.jpg
-        alt: 블리진 대표님 카톡 후기 캡처
-        q: 컨설팅 전엔 직원들이 뭘 하는지<br>1도 파악이 안 됐는데,<br><b>지금은 딴 회사가 됐습니다</b>
-- pattern: t-fx
-  bg: warm
-  id: l36
-  pad: lg
-  fields:
-    rows:
-    - k: story
-      ln:
-      - t: 처음엔 <b>일당백으로 직접 붙잡던 일.</b>
-        c: s18
-      - t: 그다음엔 <b>직원에게 하나씩 넘긴 일.</b>
-        c: s18
-      - t: 그 뒤 고객사에서도<br><b>같은 방식이 통했어요.</b>
-        c: s18
-    - vl: 1
-    - k: tight
-      ln:
-      - t: 그 방식을 이어 간 끝에
-        c: s16 m
-    - ln:
-      - t: 지금은 <em class="a">AI 직원 5명</em>이<br>제 사업을 대신 굴립니다.
-        c: s26 w8
-    - chips:
-      - 재무
-      - 일정
-      - 마케팅
-      - 컨설팅
-      - 총괄
-    - ln:
-      - t: 다섯 가지 일을 AI 직원이 나눠 맡고 있어요.
-        c: s16 m
-- pattern: t-fx
-  bg: dark
-  id: l36b
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 그 결과, 혼자 다 붙잡던 때는<br>상상도 못 하던
-        c: s18 m
-    - ln:
-      - t: 발리 여행 중에도
-        c: s26 w8
-    - msg:
-        mimg: /assets/oneday/m/bali-c.jpg
-        malt: 발리 바닷가 풍경
-        mb:
-        - me: 1
-          say: 진행해, 이제 업로드해
-    - ln:
-      - t: 폰으로 한마디면<br><b>홈페이지 후기 칸이 채워집니다</b>
-        c: s20
-    - vl: 1
-    - k: tight
-      ln:
-      - t: 자고 일어나 폰을 열면
-        c: s16 m
-    - ln:
-      - t: <b>아침 브리핑이 먼저 와 있습니다</b>
-        c: s20
-    - k: tight
-      ln:
-      - t: 유튜브·광고 성과 정리까지 제가 자는 동안
-        c: s16 m
-    - ln:
-      - t: <b>AI 직원들이 일을 끝냅니다</b>
-        c: s20
-- pattern: t-fx
-  bg: white
-  id: l36c
-  pad: lg
-  fields:
-    rows:
-    - ln:
-      - t: 이게 되는<br><em class="a">진짜 이유</em>요?
-        c: s26 w8
-    - ln:
-      - t: 직원에게 일을 넘기던 그 순서 그대로<br>AI 직원에게 일을 넘겼기 때문입니다
-        c: s18 w8
-    - vl: 1
-    - k: tight
-      ln:
-      - t: 저는 이 순서를 찾고 다듬는 데<br>5년이 걸렸지만,
-        c: s18 m
-    - ln:
-      - t: 대표님은 그렇게<br>오래 걸릴 필요 없습니다.
-        c: s20 w8
-    - ln:
-      - t: 그 AI 팀의 첫 직원을<br>대표님 사업에 <em class="a">하루 만에</em><br>직접 만들도록 돕습니다.
-        c: s26 w8
-    - ln:
-      - t: 툴이 바뀌어도 그대로인<br>상위 1% 대표들의 위임 공식,<br>이것 하나만 배워 가시면 됩니다
-        c: s18
-- pattern: t-fx
-  bg: dark
-  id: l38
-  pad: lg
-  fields:
-    rows:
-    - k: tight pl-o
-      pill: PRICE
-    - k: tight
-      ln:
-      - t: 99만 원,
-        c: s44 w9
-    - ln:
-      - t: 얼마를 아낄까요?
-        c: s26 w8
-    - pc:
-      - pk: 직원 1명 채용
-        ps: 월 300만 원 × 12개월
-        pv: 3,600만 원
-      - pk: 그룹 원데이
-        ps: 어떤 일이든<br>직접 넘기게 됩니다
-        pv: 99만 원
-        ours: 1
-    - k: mt48 tight
-      ln:
-      - t: 대표님 하루 4시간 × 시급 5만 원<br>= 하루 20만 원
-        c: s16 m
-    - ln:
-      - t: <em class="a">일주일</em>이면<br>돌아옵니다
-        c: s44 w9
-    - mc:
-        mp: 12개월 할부 가능
-        mv: 월 82,500<small>원</small>
-        mf: 정가 120만 원 → 1기 99만 원 · 클로드 Max 요금제(월 $100부터) 별도
-    - btn:
-        bt: 날짜 고르고 결제하기 →
-        bh: '#apply'
-        bid: price
-- pattern: t-fx
-  bg: warm
-  id: l39
-  pad: lg
-  fields:
-    rows:
-    - k: tight pl-d
-      pill: FAQ
-    - ln:
-      - t: 자주 묻는 질문
-        c: s26 w8
-    - faq:
-      - fq: 코딩을 <b>전혀 모르는데</b><br>괜찮을까요?
-        fa: 클로드 앱에서 말로 시키는 것부터 시작해요.
-      - fq: <b>윈도우 노트북</b>으로도<br>할 수 있나요?
-        fa: 네, 윈도우 노트북도 됩니다. 필요한 사양은 신청 뒤 안내문으로 미리 알려 드려요.
-      - fq: 클래스 전에<br><b>무엇을 준비</b>해야 하나요?
-        fa: 신청하시면 안내문과 틀을 미리 보내 드려요. 클로드 계정(Max 이상 요금제, 월 $100부터)과 데스크톱 앱을 설치하고, 회사 일 목록 틀을 채워 오시면 됩니다. 넘기고 싶은 일 후보와 실제 자료 3건도 챙겨 주세요.
-      - fq: 우리 회사 일은 특별해서<br><b>안 맞을 것 같아요...</b>
-        fa: 업종이 달라도 일이 넘어가는 순서는 같았어요. 인쇄·굿즈 제작 공장부터 혼자 운영하는 이커머스까지, 회사 일을 하나씩 골라 직접 넘겨 본 방식이에요.
-      - fq: 끝나고 <b>막히면</b><br>어떡하죠?
-        fa: 끝난 뒤 2주 동안 오픈채팅방에서 바로 물어보세요. 원데이에서 배운 내용 안에서 막힌 곳을 챙겨 드려요.
-      - fq: 그룹 말고<br><b>1:1로도</b> 되나요?
-        fa: 됩니다. 심플키 대표가 직접 1:1로 진행하고(220만 원~), 카카오톡 상담으로 일정과 범위를 정해요.
-    - k: tight
-      ln:
-      - t: 아직 망설여지시나요?
-        c: s26 w8
-    - ln:
-      - t: 카카오톡 채널로 먼저 물어보세요
-        c: s16 m
-    - btn:
-        bt: 카카오톡 채널로 상담하기 →
-        bh: https://pf.kakao.com/_NxjnPxj/chat
-        bid: faq-kakao
-        kakao: 1
-- pattern: t-fx
-  bg: white
-  id: l40
-  pad: lg
-  fields:
-    rows:
-    - ln:
-      - t: 환불 안내
-        c: s26 w8
-    - tbl:
-        tr:
-        - tk: 수업 7일 전까지
-          tv: 100% 환불
-        - tk: 수업 3일 전까지
-          tv: 50% 환불
-        - tk: 그 뒤
-          tv: 환불 불가
-          red: 1
-    - ln:
-      - t: 날짜(회차) 옮기기는 운영하지 않습니다
-        c: s13 m
-- pattern: t-fx
-  bg: warm
-  id: apply
-  pad: lg
-  fields:
-    rows:
-    - k: tight pl-d
-      pill: 미리보기
-    - sum:
-        sp: 1기 · 회차당 5명
-        sn: '[내 일을 하는 AI 직원을 하루 만에]<br>대표를 위한 AI 위임 클래스'
-        sl:
-        - sk: 날짜
-          sv: 12/12(토) · 12/19(토)
-        - sk: 시간
-          sv: 10:00~17:00<br>수업 6시간 · 점심 1시간
-        - sk: 장소
-          sv: 잠실 심플키 사무실
-        - sk: 결제 마감
-          sv: 12/10 · 12/17
-        was: 정가 120만 원
-        now: 월 82,500<small>원</small>
-        tot: 12개월 할부 시 · 총 990,000원
-    - ln:
-      - t: 클로드 Max 이상 요금제<br>(월 $100부터)는 별도
-        c: s13 m
-    - btn:
-        bt: 날짜 고르고 결제하기 →
-        bh: /p/oneday/#apply
-        bid: apply
     - k: mt48
       ln:
-      - t: 심플키 대표가 직접 1:1로 · 220만 원~
-        c: s16 w8
-    - btn:
-        bt: 카톡으로 1:1 상담하기
-        bh: https://pf.kakao.com/_NxjnPxj/chat
-        bid: one-kakao
-        kakao: 1
+      - t: 4단계를 외우는 하루가 아니라<br><b>그 방식으로 일하는 내 AI 직원을<br>만드는 하루</b>입니다
+        c: s18
 - pattern: t-fx
-  bg: white
-  id: l42
+  bg: warm
+  id: cur
   pad: lg
   fields:
     rows:
-    - ln:
-      - t: 원데이 구성
-        c: s26 w8
+    - k: tight pl-d
+      pill: 10:00~17:00 · 6시간
     - k: tight
       ln:
-      - t: 받는 것 5개
-        c: s16 w8
-    - chips:
-      - 원데이
-      - 스킬팩 3종
-      - 지침서
-      - 스타터팩
-      - 2주 케어
+      - t: 커리큘럼
+        c: s44 w9
     - ln:
       - t: 구간 7개 · 총 6시간(쉬는 시간 포함)
-        c: s13 m
+        c: s16 m
     - acc:
       - ah: 사전 준비
         am: 안내문대로
@@ -1430,25 +922,376 @@ sections:
     - ln:
       - t: 쉬는 시간 2번(10분·15분)과<br>점심 1시간이 사이에 있습니다
         c: s13 m
-    - k: mt48 tight
-      ln:
-      - t: 손에 들려 가는 것
-        c: s18 w8
-    - chk:
-        ci:
-        - 지도와 레벨 한 장, 업무 지시서 틀, 일 쪼개기 틀
-        - 스킬·루틴 나누는 규칙 한 장
-        - 오늘 만든 직원 폴더와 스킬 2개
 - pattern: t-fx
   bg: white
-  id: l44
+  id: get
   pad: lg
   fields:
     rows:
-    - k: sign
-      host:
-        himg: /assets/founder-cutout.png
-        hn: 심플키 대표 서지영
+    - k: tight pl-d
+      pill: 참가비에 모두 포함
+    - k: tight
+      ln:
+      - t: 원데이가 끝나면
+        c: s18 m
+    - ln:
+      - t: 손에 들려 가는 것
+        c: s44 w9
+    - stp:
+      - sn: 내 AI 직원
+        st: 직원 폴더와 스킬 2개
+        sd: 매일 아침 브리핑이 오는 상태(루틴)까지
+      - sn: 첫 번째
+        st: 위임 마스터 스킬팩 3종
+        sd: 지시서 · 검수 · 일 쪼개기 스킬
+      - sn: 두 번째
+        st: 수석 비서 지침서 원본
+        sd: 강사의 AI 직원이 실제로 쓰는 파일 그대로
+      - sn: 세 번째
+        st: AI 직원 세팅 스타터팩
+        sd: 설정값 · 요금 표 · 연결 순서
+      - sn: 틀
+        st: 지도·지시서·일 쪼개기 틀
+        sd: 지도와 레벨 한 장, 스킬·루틴 나누는 규칙 한 장까지
+      - sn: 끝난 뒤 2주
+        st: 막힌 곳을 바로 물어보는 오픈채팅방
+        sd: 원데이에서 배운 내용 안에서
+- pattern: t-fx
+  bg: dark
+  id: l29
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      pill: 실습
+    - ln:
+      - t: 스킬로 내 일 하나 넘기기
+        c: s26 w8
+    - ln:
+      - t: 넘길 일을 아직 못 정하셨다면,<br>지시서 스킬로 일 하나를 구체화해 봅니다
+        c: s18 m
+    - chat:
+        cm:
+        - who: 지시서 스킬
+          say: 이 일을 넘겨서 가장 이루고 싶은 목표는 무엇인가요?
+        - me: 1
+          say: 매일 아침 재고를 확인해서 부족한 것만 보고하게 하고 싶어요
+    - ln:
+      - t: 내 일 하나가<br><em class="a">지시서 한 장</em>이 됩니다
+        c: s44 w9
+- pattern: t-fx
+  bg: warm
+  id: fit
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 회차당 5명뿐이라,<br>맞는 대표님만 모십니다
+        c: s20 w8
+    - k: fitbox
+      ln:
+      - t: 이런 대표님께 맞아요
+        c: s18 w8 a
+      chk:
+        ci:
+        - 사무실 직원 1~10명, 매출은 나는데<br>내가 빠지면 멈추는 대표님
+        - AI를 써 봤지만<br>내 일은 줄지 않았던 대표님
+        - 직원에게 맡겼다가<br>결국 다시 하게 되는 대표님
+    - k: fitbox no
+      ln:
+      - t: 이런 분은 오지 마세요
+        c: s18 w8
+      chk:
+        ci:
+        - 아직 매출부터 만들어야 하는 곳
+        - 내 일을 대신 만들어 주길 바라는 대표님<br><small>대표님이 직접 AI 직원을 만드는 하루입니다</small>
+        - 배운 내용 밖의 것까지 봐 주길 바라는 대표님<br><small>회사 전체 설계는 컨설팅에서 다룹니다</small>
+    - k: mt48
+      ln:
+      - t: 진짜 내 일을 해 줄 AI 직원이<br>필요한 대표님만 <em class="a">선택해주세요</em>
+        c: s20 w8
+- pattern: t-fx
+  bg: white
+  id: l32
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 제가 이 클래스를 만든 이유가 있습니다
+        c: s18 m
+    - ln:
+      - t: 5년 동안<br>시스템만 연구했습니다.
+        c: s26 w8
+    - k: story
+      ln:
+      - t: 창업 3~4개월 차, 1:1 컨설팅으로<br>직장인 때 못 벌던 돈을 <b>한 달에</b> 벌었습니다.
+        c: s18
+      - t: 그런데 혼자 관리하느라<br>확장은 안 되고 점점 지쳐 갔어요.
+        c: s18 m
+    - emoimg: /assets/oneday/emo-facepalm-3d.png
+    - ln:
+      - t: 결국 일에<br><em class="a">파묻혀 갔습니다.</em>
+        c: s44 w9
+    - vl: 1
+    - ln:
+      - t: 그래서 직원을 뽑고<br><b>운영 일부터, 컨설팅까지</b> 하나씩 넘겼어요.
+        c: s18
+    - ln:
+      - t: 넘기는 일에도 순서가 있었어요.
+        c: s20 w8
+- pattern: t-fx
+  bg: dark
+  id: l34
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 직접 하던 워크숍이<br>직원에게 넘어간 날
+        c: s26 w8
+    - ph2:
+      - pimg: /assets/oneday/m/staff-ws.jpg
+        pt: 직원이 진행한 워크숍
+    - k: tight
+      ln:
+      - t: 그날 제 입에서 나온 말
+        c: s18 m
+    - ln:
+      - t: '''우와, 내가 안 해도…'''
+        c: s44 tp-hand
+    - ln:
+      - t: 컨설팅을 누가 할 수 있다고?<br>진짜로 넘어간다는 걸 처음 봤어요.
+        c: s18
+- pattern: t-fx
+  bg: white
+  id: l35
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 저는 궁금했습니다.
+        c: s18 m
+    - ln:
+      - t: 이게 과연<br>저에게만 통하는 방식일까?
+        c: s26 w8
+    - ln:
+      - t: 다른 대표님의 일도<br>넘어가게 할 수 있지 않을까?
+        c: s26 w8
+    - vl: 1
+    - ln:
+      - t: 다른 회사에도 같은 방식을 적용했고,<br>이런 말이 돌아왔어요.
+        c: s18
+    - k: mt48 tight
+      ln:
+      - t: 블리진 대표님
+        c: s16 w8 a
+    - shots:
+      - img: /assets/oneday/m/k6-bleezin.jpg
+        alt: 블리진 대표님 카톡 후기 캡처
+        q: 컨설팅 전엔 직원들이 뭘 하는지<br>1도 파악이 안 됐는데,<br><b>지금은 딴 회사가 됐습니다</b>
+- pattern: t-fx
+  bg: dark
+  id: l36
+  pad: lg
+  fields:
+    rows:
+    - k: story
+      ln:
+      - t: 처음엔 <b>일당백으로 직접 붙잡던 일.</b>
+        c: s18 m
+      - t: 그다음엔 <b>직원에게 하나씩 넘긴 일.</b>
+        c: s18 m
+      - t: 그 뒤 고객사에서도 <b>같은 방식이 통했어요.</b>
+        c: s18 m
+    - vl: 1
+    - ln:
+      - t: 지금은 <em class="a">AI 직원 5명</em>이<br>제 사업을 대신 굴립니다.
+        c: s20 w8
+    - chips:
+      - 재무
+      - 일정
+      - 마케팅
+      - 컨설팅
+      - 총괄
+    - k: mt48 tight
+      ln:
+      - t: 그래서
+        c: s18 m
+    - ln:
+      - t: <em class="a">발리 여행 중</em>에도
+        c: s44 w9
+    - clg:
+        c1: /assets/oneday/m/bali-c.jpg
+        a1: 발리 바닷가
+        c2: /assets/oneday/m/bali-pool.jpg
+        c3: /assets/oneday/m/bali-villa.jpg
+        cb:
+        - me: 1
+          say: 진행해, 이제 업로드해
+        cn:
+        - 홈페이지 후기 칸이 채워집니다
+        - 아침 브리핑이 먼저 와 있습니다
+    - k: mt48
+      ln:
+      - t: 유튜브·광고 성과 정리까지<br>제가 자는 동안 <b>AI 직원들이 일을 끝냅니다</b>
+        c: s18
+- pattern: t-fx
+  bg: white
+  id: l36c
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 이게 되는 <em class="a">진짜 이유</em>요?
+        c: s20 w8
+    - ln:
+      - t: 직원에게 일을 넘기던 그 순서 그대로<br>AI 직원에게 일을 넘겼기 때문입니다
+        c: s18 w8
+    - vl: 1
+    - k: tight
+      ln:
+      - t: 저는 이 순서를 찾고 다듬는 데<br>5년이 걸렸지만,
+        c: s18 m
+    - ln:
+      - t: 대표님은 그렇게<br>오래 걸릴 필요 없습니다.
+        c: s20 w8
+    - ln:
+      - t: 그 AI 팀의 첫 직원을<br>대표님 사업에 <em class="a">하루 만에</em><br>직접 만들도록 돕습니다.
+        c: s26 w8
+    - ln:
+      - t: 툴이 바뀌어도 그대로인<br>상위 1% 대표들의 위임 공식,<br>이것 하나만 배워 가시면 됩니다
+        c: s18
+- pattern: t-fx
+  bg: dark
+  id: l38
+  pad: lg
+  fields:
+    rows:
+    - k: tight pl-o
+      pill: PRICE
+    - k: tight
+      ln:
+      - t: 99만 원,
+        c: s44 w9
+    - ln:
+      - t: 얼마를 아낄까요?
+        c: s26 w8
+    - pc:
+      - pk: 직원 1명 채용
+        ps: 월 300만 원 × 12개월
+        pv: 3,600만 원
+      - pk: 그룹 원데이
+        ps: 어떤 일이든<br>직접 넘기게 됩니다
+        pv: 99만 원
+        ours: 1
+    - k: mt48 tight
+      ln:
+      - t: 대표님 하루 4시간 × 시급 5만 원<br>= 하루 20만 원
+        c: s16 m
+    - ln:
+      - t: <em class="a">일주일</em>이면<br>돌아옵니다
+        c: s44 w9
+    - btn:
+        bt: 날짜 고르고 결제하기 →
+        bh: '#apply'
+        bid: price
+- pattern: t-fx
+  bg: warm
+  id: apply
+  pad: lg
+  fields:
+    rows:
+    - k: tight pl-d
+      pill: 미리보기
+    - sum:
+        sp: 1기 · 회차당 5명
+        sn: '[내 일을 하는 AI 직원을 하루 만에]<br>대표를 위한 AI 위임 클래스'
+        sl:
+        - sk: 날짜
+          sv: 12/12(토) · 12/19(토)
+        - sk: 시간
+          sv: 10:00~17:00<br>수업 6시간 · 점심 1시간
+        - sk: 장소
+          sv: 잠실 심플키 사무실
+        - sk: 결제 마감
+          sv: 12/10 · 12/17
+        was: 정가 120만 원
+        now: 월 82,500<small>원</small>
+        tot: 12개월 할부 시 · 총 990,000원
+    - ln:
+      - t: 클로드 Max 이상 요금제<br>(월 $100부터)는 별도
+        c: s13 m
+    - btn:
+        bt: 날짜 고르고 결제하기 →
+        bh: /p/oneday/#apply
+        bid: apply
+    - k: mt48
+      ln:
+      - t: 심플키 대표가 직접 1:1로 · 220만 원~
+        c: s16 w8
+    - btn:
+        bt: 카톡으로 1:1 상담하기
+        bh: https://pf.kakao.com/_NxjnPxj/chat
+        bid: one-kakao
+        kakao: 1
+- pattern: t-fx
+  bg: white
+  id: l39
+  pad: lg
+  fields:
+    rows:
+    - k: tight pl-d
+      pill: FAQ
+    - ln:
+      - t: 자주 묻는 질문
+        c: s26 w8
+    - faq:
+      - fq: 코딩을 <b>전혀 모르는데</b><br>괜찮을까요?
+        fa: 클로드 앱에서 말로 시키는 것부터 시작해요.
+      - fq: <b>윈도우 노트북</b>으로도<br>할 수 있나요?
+        fa: 네, 윈도우 노트북도 됩니다. 필요한 사양은 신청 뒤 안내문으로 미리 알려 드려요.
+      - fq: 클래스 전에<br><b>무엇을 준비</b>해야 하나요?
+        fa: 신청하시면 안내문과 틀을 미리 보내 드려요. 클로드 계정(Max 이상 요금제, 월 $100부터)과 데스크톱 앱을 설치하고, 회사 일 목록 틀을 채워 오시면 됩니다. 넘기고 싶은 일 후보와 실제 자료 3건도 챙겨 주세요.
+      - fq: 우리 회사 일은 특별해서<br><b>안 맞을 것 같아요...</b>
+        fa: 업종이 달라도 일이 넘어가는 순서는 같았어요. 인쇄·굿즈 제작 공장부터 혼자 운영하는 이커머스까지, 회사 일을 하나씩 골라 직접 넘겨 본 방식이에요.
+      - fq: 끝나고 <b>막히면</b><br>어떡하죠?
+        fa: 끝난 뒤 2주 동안 오픈채팅방에서 바로 물어보세요. 원데이에서 배운 내용 안에서 막힌 곳을 챙겨 드려요.
+      - fq: 그룹 말고<br><b>1:1로도</b> 되나요?
+        fa: 됩니다. 심플키 대표가 직접 1:1로 진행하고(220만 원~), 카카오톡 상담으로 일정과 범위를 정해요.
+    - k: tight
+      ln:
+      - t: 아직 망설여지시나요?
+        c: s26 w8
+    - ln:
+      - t: 카카오톡 채널로 먼저 물어보세요
+        c: s16 m
+    - btn:
+        bt: 카카오톡 채널로 상담하기 →
+        bh: https://pf.kakao.com/_NxjnPxj/chat
+        bid: faq-kakao
+        kakao: 1
+- pattern: t-fx
+  bg: warm
+  id: l40
+  pad: lg
+  fields:
+    rows:
+    - ln:
+      - t: 환불 안내
+        c: s26 w8
+    - tbl:
+        tr:
+        - tk: 수업 7일 전까지
+          tv: 100% 환불
+        - tk: 수업 3일 전까지
+          tv: 50% 환불
+        - tk: 그 뒤
+          tv: 환불 불가
+          red: 1
+    - ln:
+      - t: 날짜(회차) 옮기기는 운영하지 않습니다
+        c: s13 m
 - pattern: t-fx
   bg: dark
   id: l45
@@ -1467,3 +1310,7 @@ sections:
         bh: '#apply'
         bid: final
         bn: 회차당 5명 · 결제 마감 12/10(목) · 12/17(목)
+    - k: mt48 sign
+      host:
+        himg: /assets/founder-cutout.png
+        hn: 심플키 대표 서지영

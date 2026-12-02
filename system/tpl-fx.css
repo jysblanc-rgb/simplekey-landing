@@ -227,3 +227,24 @@
 .t-fx .sign .fx-host{justify-content:center;box-shadow:none;background:none;padding:0}
 .t-fx .sign .fx-host ul:empty{display:none}
 .t-fx .sign .fx-host .hn{font-size:var(--t-sub)}
+/* clg 사진 겹치기 콜라주 — crs9~11 계단식 겹쳐 쌓기 + crs44 화면 겹침 (지영님 12/02 20:22 「2장을 넣던가 겹치게」) */
+.t-fx .fx-clg{position:relative;max-width:360px;height:440px;margin:0 auto}
+.t-fx .fx-clg img{position:absolute;object-fit:cover;border-radius:14px;border:4px solid var(--tp-white);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.t-fx .fx-clg .c1{left:8%;top:0;width:84%;height:230px;z-index:1}
+.t-fx .fx-clg .c2{left:-2%;top:150px;width:52%;height:190px;transform:rotate(-6deg);z-index:2}
+.t-fx .fx-clg .c3{right:-2%;top:130px;width:44%;height:220px;transform:rotate(5deg);z-index:2}
+.t-fx .fx-phone2{position:absolute;left:12%;right:12%;bottom:0;z-index:3;padding:14px;border-radius:20px;background:var(--tp-white);box-shadow:0 16px 34px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:8px;text-align:left}
+.t-fx .fx-phone2 .fx-b{box-shadow:none;background:var(--tp-soft)} .t-fx .fx-phone2 .fx-b.me{align-self:flex-end;background:var(--accent)}
+.t-fx .fx-nt{margin:0;padding:9px 12px;border-radius:12px;background:var(--tp-cream);font-size:var(--t-label);font-weight:700;color:var(--tp-ink);line-height:1.4}
+.t-fx .fx-nt::before{content:"✓ ";color:var(--accent)}
+/* fit 맞는 분 / 오지 마세요 두 칸 — AWC s18 정직 필터 2열 + 리얼코치 rc1s14 어두운 카드 */
+.t-fx .fitbox{max-width:360px;margin-left:auto!important;margin-right:auto!important;padding:20px 16px 8px;border-radius:18px;background:var(--tp-white);box-shadow:0 8px 22px rgba(35,24,21,.07)}
+.t-fx .fitbox .ln{margin-bottom:6px}
+.t-fx .fitbox.no{background:var(--tp-ink)} .t-fx .fitbox.no .ln{color:var(--tp-white)} .t-fx .fitbox.no .fx-chk li{color:var(--text-on-dark);border-color:rgba(255,255,255,.12)}
+.t-fx .fitbox .fx-chk li:last-child{border-bottom:0}
+.t-fx .fitbox+.fitbox{margin-top:14px}
+.t-fx .fr-r.fitbox:has(.fx-chk){margin-top:48px}
+.t-fx .fr-r.fitbox.no:has(.fx-chk){margin-top:14px}
+.bg-dark .t-fx .sign .fx-host .hn{color:var(--tp-white)}
+.t-fx .vsonly .fx-vs .r:empty{display:none}
+.t-fx .fr-r.vsonly+.fr-r{margin-top:20px}
