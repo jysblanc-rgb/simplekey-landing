@@ -483,28 +483,6 @@ sections:
     - 에미뜨의원 · 다른 병원 4곳 소개로 이어짐
     - 에스티리테일 · 대표·직원 간 소통 시간 단축
 - pattern: t-fx
-  bg: warm
-  id: m12
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      ln:
-      - t: 심플키가
-        c: s20 m
-    - ln:
-      - t: <em class="a">독보적</em>일 수밖에 없는 이유
-        c: s26 w8
-    - rsn:
-      - rn: 이유 1
-        rt: 대표님 회사 일로<br>직접 세팅하며 배웁니다
-        rd: 예제가 아니라 내 일이 넘어갑니다
-      - rn: 이유 2
-        rt: 끝난 뒤 2주,<br>막힌 곳까지 챙깁니다
-      - rn: 이유 3
-        rt: 위임 공식대로 갑니다
-        rd: 기능을 늘어놓지 않고,<br>일을 맡기는 순서를 가르칩니다.
-- pattern: t-fx
   bg: dark
   id: m13
   pad: lg
