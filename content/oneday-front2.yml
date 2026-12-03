@@ -286,7 +286,7 @@ sections:
       - t: 결과를 가르는 건
         c: s18 m
       - t: <s class="strk">AI 기술이 아니라</s>
-        c: s18 w8 m
+        c: s20 w8
     - ln:
       - t: <em class="a hlt">위임 역량</em><br>입니다!
         c: s54 w9
@@ -335,7 +335,8 @@ sections:
       k: 고객사 매출 합계
     cards:
     - <b>패스트캠퍼스</b> AI 비서 강의 강사
-    - 유튜브 심플키 | 대표님의 AI 비서실<br>구독자 <b>3,880명</b>
+    - 유튜브 구독자 <b>3,880명</b>
+    - <b>AI 직원 5명</b>과 일하는 회사
     tag: 심플키 대표 서지영
 - pattern: t-fx
   bg: warm
@@ -633,6 +634,20 @@ sections:
     - ln:
       - t: 시행착오는 제가 다 겪었어요.<br>대표님은 <b>딱 하루만</b> 비우시면 됩니다.
         c: s16 m
+    - k: mt48 tight
+      ln:
+      - t: 하루는 이렇게 진행돼요
+        c: s18 m
+    - stp:
+      - sn: 오전
+        st: 넘길 일 고르기
+        sd: 대표님만 붙잡고 있던 일 중에서
+      - sn: 오후
+        st: 내 AI 직원 세팅
+        sd: 코딩 없이 내 회사 일로
+      - sn: 끝
+        st: 첫 자동 업무 완성
+        sd: 다음 날 아침부터 돌아가게
     - vl: 1
     - k: tight
       ln:
@@ -752,9 +767,13 @@ sections:
         - 어려운 터미널 화면 없이
         - 앱 하나면 충분
         - 언제 어디서나 말로 지시
+    - k: mt48 tight shotlab
+      ln:
+      - t: 교육회사 운영 대표님 · 원데이 참가
+        c: s13 m
     - shots:
-      - img: /assets/oneday/m/k8-voice.jpg
-        alt: 원데이 참가자 카톡 후기 캡처
+      - img: /assets/oneday/m/k8-voice-cut.png
+        alt: 교육회사 운영 대표님 카톡 후기
         q: 이동하면서도 오디오로<br><b>언제든 편하게 일을 시킬 수 있다니</b>
     - ln:
       - t: 클래스에서 모든 방법을<br>알려드릴게요
@@ -874,29 +893,6 @@ sections:
         st: 카카오톡 채널 Q&A
         sd: 막히면 바로 물어보는
 - pattern: t-fx
-  bg: dark
-  id: l29
-  pad: lg
-  fields:
-    rows:
-    - k: tight
-      pill: 실습
-    - ln:
-      - t: 스킬로 내 일 하나 넘기기
-        c: s26 w8
-    - ln:
-      - t: 넘길 일을 아직 못 정하셨다면,<br>지시서 스킬로 일 하나를 구체화해 봅니다
-        c: s18 m
-    - chat:
-        cm:
-        - who: 지시서 스킬
-          say: 이 일을 넘겨서 가장 이루고 싶은 목표는 무엇인가요?
-        - me: 1
-          say: 매일 아침 재고를 확인해서 부족한 것만 보고하게 하고 싶어요
-    - ln:
-      - t: 내 일 하나가<br><em class="a">지시서 한 장</em>이 됩니다
-        c: s44 w9
-- pattern: t-fx
   bg: warm
   id: fit
   pad: lg
@@ -904,25 +900,25 @@ sections:
     rows:
     - ln:
       - t: 회차당 5명뿐이라,<br>맞는 대표님만 모십니다
-        c: s20 w8
+        c: s26 w8
     - k: fitbox
       ln:
       - t: 이런 대표님께 맞아요
         c: s18 w8 a
       chk:
         ci:
-        - 사무실 직원 1~10명, 매출은 나는데<br>내가 빠지면 멈추는 대표님
+        - 1인 기업부터 직원 10명 회사까지,<br>내가 빠지면 멈추는 대표님
         - AI를 써 봤지만<br>내 일은 줄지 않았던 대표님
         - 직원에게 맡겼다가<br>결국 다시 하게 되는 대표님
     - k: fitbox no
       ln:
-      - t: 이런 분은 오지 마세요
+      - t: 이런 분은 맞지 않아요
         c: s18 w8
       chk:
         ci:
         - 아직 매출부터 만들어야 하는 곳
-        - 내 일을 대신 만들어 주길 바라는 대표님<br><small>대표님이 직접 AI 직원을 만드는 하루입니다</small>
-        - 배운 내용 밖의 것까지 봐 주길 바라는 대표님<br><small>회사 전체 설계는 컨설팅에서 다룹니다</small>
+        - 내 일을 대신 만들어 주길 바라는 대표님
+        - 회사 전체 설계까지 바라는 대표님
     - k: mt48
       ln:
       - t: 진짜 내 일을 해 줄 AI 직원이<br>필요한 대표님만 <em class="a">선택해주세요</em>
@@ -969,18 +965,6 @@ sections:
         bh: '#apply'
         bid: price
 - pattern: t-fx
-  bg: white
-  id: m21
-  pad: lg
-  fields:
-    rows:
-    - k: qcard
-      ln:
-      - t: 일을 넘기고 싶은데
-        c: s18 m
-      - t: 언제 시작해야 할지<br>모르겠어요...
-        c: s26 w8
-- pattern: t-fx
   bg: dark
   id: m23
   pad: lg
@@ -1020,8 +1004,6 @@ sections:
   pad: lg
   fields:
     rows:
-    - k: tight pl-d
-      pill: 미리보기
     - sum:
         sp: 1기 · 회차당 5명
         sn: 내 일을 하는 AI 직원을 하루 만에<br>대표를 위한 AI 위임 클래스
@@ -1044,10 +1026,12 @@ sections:
         bt: 날짜 고르고 결제하기 →
         bh: /p/oneday/#apply
         bid: apply
-    - k: mt48
+    - k: mt48 tight
       ln:
-      - t: 심플키 대표가 직접 1:1로 · 220만 원~
-        c: s16 w8
+      - t: 혼자 깊게 받고 싶다면
+        c: s16 m
+      - t: 심플키 대표가 직접<br><b>1:1 맞춤</b>으로 · 220만 원~
+        c: s20 w8
     - btn:
         bt: 카톡으로 1:1 상담하기
         bh: https://pf.kakao.com/_NxjnPxj/chat

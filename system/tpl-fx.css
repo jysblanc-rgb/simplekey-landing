@@ -285,3 +285,8 @@
 /* 성과 카드: 기간 줄을 브랜드 바로 밑으로 */
 #res .fx-mc{display:flex;flex-direction:column;align-items:flex-start}#res .fx-mc .mp{order:0}#res .fx-mc .mf{order:1;margin-top:8px;font-weight:700}#res .fx-mc .mv{order:2;margin-top:4px}
 #l36 .fx-i img[src*="bali-duo"],#l36 .fx-i img[src*="bali-chat"]{border-radius:0;box-shadow:none;background:none}
+#m15 .fr-r.shotlab + .fr-r:has(.fr-shotw){margin-top:10px}
+#svc .fx-stp{text-align:left}
+#s1-1 .pn-hand{font-family:"Nanum Pen Script","Pretendard",cursive!important;font-weight:400!important;font-size:var(--t-word)!important;line-height:1.3;letter-spacing:0;color:rgba(255,255,255,.9)}
+#s1-3c .strk{color:rgba(255,255,255,.6)}
+#s10-1 .hs-photo,#s10-1 figure{margin-top:28px}
