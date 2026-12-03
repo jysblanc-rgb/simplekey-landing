@@ -339,3 +339,5 @@
 .t-eb .eb-plus-t{margin:18px 0 0;font-size:var(--t-main);font-weight:900;color:var(--tp-ink)}
 .t-eb .eb-plus-t em{font-style:normal;color:var(--tp-orange)}
 .t-eb .eb-btn{margin-top:36px;display:block;width:100%;max-width:342px;background:var(--tp-orange);color:#fff;border-radius:14px;padding:18px 0;font-size:var(--t-lead);font-weight:900;text-decoration:none;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+.t-eb .eb-gift{display:block;margin-top:48px;font-size:56px;line-height:1;filter:drop-shadow(0 6px 10px rgba(0,0,0,.15))}
+.t-eb .eb-gift+.eb-plus-h{margin-top:10px}
