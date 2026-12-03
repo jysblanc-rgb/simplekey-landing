@@ -2,8 +2,8 @@ page:
   slug: oneday-front2
   base: base-product.html
   nav_cta: 날짜 고르고 결제하기
-  title: 그룹 원데이 상세페이지 전체 시험판 · 심플키
-  description: 'detail-page-design 앞 1/3(## 1 ~ ## 11) 시험 빌드 (비공개)'
+  title: 대표를 위한 AI 위임 클래스 · 심플키
+  description: 내 일을 하는 AI 직원을 하루 만에
   extra_css:
   - /system/tpl.css
   - /system/tpl-dp.css
@@ -323,7 +323,7 @@ sections:
   id: s10-1
   pad: lg
   fields:
-    head: 안녕하세요,<br><br>위임 시스템만 연구해 온<br><em>심플키 대표 서지영</em>입니다
+    head: 안녕하세요,<br><br>위임 시스템만 연구해 온<br><em>심플키 대표</em>입니다
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
     stats:
@@ -336,6 +336,7 @@ sections:
     cards:
     - <b>패스트캠퍼스</b> AI 비서 강의 강사
     - 유튜브 심플키 | 대표님의 AI 비서실<br>구독자 <b>3,880명</b>
+    tag: 심플키 대표 서지영
 - pattern: t-fx
   bg: warm
   id: l32
@@ -352,6 +353,9 @@ sections:
     - ln:
       - t: 그런데 모든 걸 혼자 하다 보니<br>확장은커녕<br>점점 지쳐 갔어요.
         c: s16 sl
+    - img1:
+        src: /assets/oneday/m/waitlist-mail.jpg
+        alt: 1월 디지털 정리 컨설팅 신청 메일이 쌓인 메일함(2022년 12월)
     - ln:
       - t: 수십 명의 대기자가 있었지만,<br>더 이상 받을 수가 없었어요.
         c: s20 w8
@@ -446,7 +450,7 @@ sections:
       - 학원·헬스장
       - 마케팅 에이전시·광고 대행사
     tail_lead: ''
-    tail: '&lt;<em>위임 시스템 공식</em>&gt;을<br>알게 되었습니다.'
+    tail: <em>위임 시스템 공식</em>을<br>알게 되었습니다.
 - pattern: t-fx
   bg: warm
   id: res
@@ -459,11 +463,11 @@ sections:
     - mc:
       - mp: 구강용품 브랜드
         mv: 10억대 → <em>80억대</em>
-        mf: ''
+        mf: 약 1년 반 만에 연 매출
       - mp: 뷰티 브랜드
         mv: 월 매출 7억 → <em>21억</em>
         mf: 1.5개월 만에
-      - mp: 뷰티 커머스
+      - mp: A뷰티 커머스
         mv: 단 3명으로<br>월 매출 <em>6억</em>
         mf: ''
 - pattern: t-firms
@@ -502,23 +506,6 @@ sections:
       - /assets/oneday/m/lg/l23.png
       - /assets/oneday/m/lg/l24.png
       - /assets/oneday/m/lg/l25.png
-    stats:
-    - who: 뷰티 브랜드, 5명이 일하는 회사
-      when: 1.5개월 만에 월 매출
-      from: 7억 →
-      num: 21억
-    - who: 구강용품 브랜드 P사
-      when: 약 1년 반 만에 연 매출
-      from: 10억대 →
-      num: 80억대
-    - who: 연 매출 200억대 뷰티 커머스 뷰앤디
-      when: 업무 시스템 구축 3개월 만에 업무 효율
-      num: 2배
-    chips:
-    - 포케올데이 · 1.5개월 만에 업무 효율 2배
-    - 샐러디아 · 신규 3개 직무 채용
-    - 에미뜨의원 · 다른 병원 4곳 소개로 이어짐
-    - 에스티리테일 · 대표·직원 간 소통 시간 단축
 - pattern: t-fx
   bg: warm
   id: l36
@@ -781,7 +768,7 @@ sections:
         ait:
         - 지금 AI를 어떻게 쓰는지 나누기
         - 왜 일이 안 넘어가나
-        - AI 직원은 누구인가 (뇌·지침·손발, 스킬은 버튼·루틴은 시간)
+        - AI 직원은 어떻게 일하나 (두뇌·지침·도구)
         - 어디까지 가나, 어떤 길로 가나
       - atag: '02'
         ah: 대표님만 붙잡고 있던 일 중<br><b>가장 먼저 넘길 일 찾는 법</b>
@@ -806,7 +793,7 @@ sections:
         ait:
         - 업무 지시서 다섯 칸 쓰기
         - 브리핑 받을 곳 정하고 맡기고 보고받기
-        - 검수('구멍 0건이야?')와 번호 붙여 피드백
+        - 결과 검수하고 고칠 점 짚어 주기
         - 다시 돌려 확인하고 스킬로 저장
         - 루틴에 잇고 루틴 메뉴에서 확인
       - atag: '05'
@@ -831,7 +818,7 @@ sections:
         ait:
         - 새 자료 1건으로 혼자 한 바퀴
         - 다음에 넘길 일과 날짜 정하기
-        - 오늘 온 곳과 남은 곳 확인
+        - 오늘 만든 것과 다음 할 일 정리
         - 컨설팅 설명과 안내, 후기
     - k: mt48
       ln:
@@ -855,13 +842,13 @@ sections:
     - stp:
       - sn: 내 AI 직원
         st: 나만의 AI 직원 1명
-        sd: 매일 아침 브리핑을 보내는
+        sd: 직원 폴더와 스킬 2개까지
       - sn: '01'
         st: 위임 마스터 스킬팩 3종
         sd: 지시·검수·일 쪼개기를 대신하는
       - sn: '02'
         st: 수석 비서 지침서 원본
-        sd: 강사의 AI 직원이 지금도 쓰는
+        sd: 제 AI 직원이 지금도 쓰는
       - sn: '03'
         st: AI 직원 세팅 스타터팩
         sd: 설정값·요금·연결 순서를 담은
@@ -927,7 +914,7 @@ sections:
         c: s20 w8
     - k: mt48
       ln:
-      - t: 클래스에 참여한 대표님들과<br>오프라인에서 하루를 함께합니다.
+      - t: 클래스에 참여하실 대표님들과<br>오프라인에서 하루를 함께합니다.
         c: s18
     - ln:
       - t: 믿고 와주세요
@@ -1022,7 +1009,7 @@ sections:
       pill: 미리보기
     - sum:
         sp: 1기 · 회차당 5명
-        sn: '[내 일을 하는 AI 직원을 하루 만에]<br>대표를 위한 AI 위임 클래스'
+        sn: 내 일을 하는 AI 직원을 하루 만에<br>대표를 위한 AI 위임 클래스
         sl:
         - sk: 날짜
           sv: 12/12(토) · 12/19(토)
