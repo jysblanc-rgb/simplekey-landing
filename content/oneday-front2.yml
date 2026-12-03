@@ -754,6 +754,17 @@ sections:
     - ln:
       - t: 자리를 비우면 멈추는 회사와<br>자리를 비워도 돌아가는 회사의 차이입니다.
         c: s16 m
+    - img1:
+        src: /assets/oneday/m/insta-story-beer.png
+        alt: 맥주 마시면서도 AI 비서실이 돌아간다는 서지영 대표 인스타 스토리
+        cap: 제 인스타 스토리에 올린 그날
+    - k: tight
+      ln:
+      - t: 맥주 마시면서도, 걸어 다니면서도
+        c: s18 m
+    - ln:
+      - t: 폰으로 <em class="a">“○○해줘”</em> 하면 끝!
+        c: s26 w9
     - chk:
         ci:
         - 어려운 터미널 화면 없이
