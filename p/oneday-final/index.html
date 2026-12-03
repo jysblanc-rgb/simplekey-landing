@@ -2780,6 +2780,7 @@ body{margin:0}
 .skp .dotm,.skp .dotm i{text-emphasis:none!important;-webkit-text-emphasis:none!important}
 #yt .ytw{max-width:358px;margin:0 auto;text-align:center}#yt .yt-pill{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;background:#FF0033;color:#fff;font-size:13px;font-weight:800;letter-spacing:.08em}#yt .yt-h{margin:0;font-size:26px;line-height:1.4;font-weight:500;color:#231815}#yt .yt-h b{font-weight:800}#yt .yt-sub{margin:12px 0 24px;font-size:16px;color:#6E5D48}#yt .yt-sub b{color:#E87200}#yt .yt-card{position:relative;display:block;width:100%;padding:0;border:0;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.18)}#yt .yt-card img,#yt .yt-card iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}#yt .yt-play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;}#yt .yt-cap{margin:14px 0 0;font-size:16px;font-weight:700;line-height:1.5;color:#231815}#yt .yt-ch{display:flex;align-items:center;gap:10px;margin:0 0 12px;text-align:left}#yt .yt-av{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;object-fit:cover}#yt .yt-cn{display:flex;flex-direction:column;line-height:1.35}#yt .yt-cn b{font-size:15px;color:#231815}#yt .yt-cn span{font-size:13px;color:#6E5D48}#yt .yt-cn em{font-style:normal;font-weight:800;color:#E87200}#apply .od-apply.card{padding:26px 20px 22px!important;border-radius:20px}#apply .od-apply-name{margin:0 0 18px;font-size:18px;font-weight:800;line-height:1.4}#apply .od-apply-label{margin:0 0 10px}#apply .od-dates-pick{display:grid;gap:10px;margin-bottom:18px}#apply .od-dates-pick>*{padding:14px 16px!important;border-radius:14px}#apply .od-apply-price{padding:14px 0;border-top:1px solid #EBE3D8;border-bottom:1px solid #EBE3D8}#apply .od-apply-facts{margin:14px 0}#apply .od-apply-deadline{margin:14px 0 12px;padding:10px;border-radius:10px;text-align:center}#apply .od-pay{display:block;width:100%;padding:18px 0!important;font-size:18px;border-radius:999px}#apply .od-apply-hint{margin:10px 0 14px;text-align:center}#apply .od-kakao{display:block;padding:14px 0!important;text-align:center;border-radius:999px}#apply .container-narrow{padding:0 16px}
 #svc .s2 .st.ov{padding-top:64px!important;background:linear-gradient(180deg,rgba(23,16,13,0) 0%,rgba(23,16,13,.9) 32%,rgba(23,16,13,.97) 60%)!important}
+#odSticky{position:fixed;left:0;right:0;bottom:0;z-index:90}#odSticky[hidden]{display:none!important}.mbar{display:flex;align-items:center;gap:12px;max-width:640px;margin:0 auto;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#231815;box-shadow:0 -6px 20px rgba(0,0,0,.25)}.mbar .l{flex:1;min-width:0}.mbar .t{margin:0;font-size:13px;color:#C9BBAE;font-weight:600}.mbar .p{margin:2px 0 0;font-size:20px;font-weight:900;color:#fff;letter-spacing:-.02em}.mbar .p s{font-size:13px;color:#8C7D72;font-weight:600;margin-right:6px}.mbar a{flex:none;padding:15px 22px;border-radius:999px;background:#E87200;color:#fff;font-size:17px;font-weight:900;text-decoration:none}body.od-has-sticky{padding-bottom:84px}
 </style>
 </head>
 <body>
@@ -2788,7 +2789,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav class="nav">
   <a class="logo" href="/">SIMPLE KEY<span class="dot">.</span></a>
-  <a class="nav-cta" href="#apply" data-od-cta="nav">날짜 고르고 결제하기</a>
+  
 </nav>
 
 <div class="skp"><div class="od-layout">
@@ -3665,16 +3666,12 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
   <div style="margin-top:4px">Copyright © 2026 심플키. All rights reserved.</div>
 </footer>
 
-<div class="od-sticky" id="odSticky" hidden>
-  <div class="od-sticky-in">
-    <div class="od-sticky-tx"><b data-od-sticky-price></b><span data-od-sticky-seats></span></div>
-    <a class="btn od-sticky-btn" href="#apply" data-od-cta="sticky">날짜 고르고 결제하기</a>
-  </div>
-</div>
+<div class="od-sticky" id="odSticky" hidden><div class="mbar"><div class="l"><p class="t">1기 오픈가 · 회차당 5명</p><p class="p"><s>120만</s>99만 원</p></div><a href="#apply" data-od-cta="sticky">1초 신청하기</a></div><span hidden data-od-sticky-price></span><span hidden data-od-sticky-seats></span></div>
 
 <script>window.SK_PRODUCT={"key": "oneday", "content": "group-oneday", "id": "oneday", "event_prefix": "Oneday", "config": "/assets/oneday/config.json"};</script>
 <script src="/assets/oneday/oneday.js" defer></script>
 <script>(function(){function t(){var c=document.querySelectorAll('[data-od-apply]');for(var i=0;i<c.length;i++){var p=c[i].querySelector('[data-od-pay]'),h=c[i].querySelector('[data-od-hint]');if(!p||!h)continue;if(p.disabled){h.textContent='날짜를 먼저 골라 주세요';h.style.display='block'}else{h.style.display='none'}}}setInterval(t,300);window.addEventListener('pageshow',t)})();</script>
 <script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('[data-yt]');if(!c)return;c.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+c.dataset.yt+'?autoplay=1&playsinline=1&rel=0&modestbranding=1&fs=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';if(window.fbq)fbq('trackCustom','OnedayYoutubePlay',{video:c.dataset.yt})});</script>
+<script>(function(){var bar=document.getElementById('odSticky'),first=document.querySelector('main section'),ap=document.getElementById('apply');if(!bar||!first||!ap||!('IntersectionObserver' in window))return;var past=false,at=false;function u(){bar.hidden=!(past&&!at);document.body.classList.toggle('od-has-sticky',!bar.hidden)}new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(first);new IntersectionObserver(function(e){at=e[0].isIntersecting;u()},{threshold:0.05}).observe(ap)})();</script>
 </body>
 </html>
