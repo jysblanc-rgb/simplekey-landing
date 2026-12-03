@@ -310,4 +310,4 @@
 #m15 .duo .ln.s20{background:#fff!important;color:var(--tp-ink)!important}#m15 .duo .ln.s20 b{color:var(--accent)}
 
 /* 12/03 로고 벽: 우리 웹사이트 로고만, 흰 칩에 같은 크기로 감싸 흐르게(레퍼런스 클래스101 cl1s6, 지영님 13:12) */
-#s11 .fm-trk{gap:10px}#s11 .fm-lg{flex:none;width:104px;height:48px;padding:9px 12px;box-sizing:border-box;border-radius:10px;background:#fff;display:grid;place-items:center}#s11 .fm-lg img{max-width:80px!important;max-height:28px!important;width:auto;height:auto;object-fit:contain}
+#s11 .fm-trk{gap:8px}#s11 .fm-lg{flex:none;width:76px;height:34px;padding:6px 9px;box-sizing:border-box;border-radius:8px;background:#fff;display:grid;place-items:center}#s11 .fm-lg img{max-width:58px!important;max-height:18px!important;width:auto;height:auto;object-fit:contain}

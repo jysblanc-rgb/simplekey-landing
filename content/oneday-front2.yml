@@ -161,10 +161,10 @@ sections:
   pad: lg
   fields:
     items:
-    - lab: 클로드 코워크로 보고서만<br>쓰던 대표
-      pre: 노션·슬랙에 손발을 달아 준 뒤
-      big: “제일 큰 변화”
-      img: /assets/oneday/m/k8-cowork.jpg
+    - lab: 클로드로 보고서만<br>쓰던 대표
+      pre: 텔레그램으로 일을 시키자
+      big: “진짜 혁명”
+      img: /assets/oneday/m/k8-voice2.jpg
       alt: AI 교육 참가 대표님 카톡 후기
       dash: 1
 - pattern: t-case2
@@ -476,7 +476,7 @@ sections:
   id: s11
   pad: lg
   fields:
-    head: 그리고 수십 억대부터<br>수백 억 회사 대표님들이<br>직접 찾아오고, 소개해 주는<br><em>입소문 나는 회사</em>가<br>되었습니다.
+    head: 그리고 수백 억 회사 대표님들이<br><em>먼저 찾아오는 회사</em>가<br>되었습니다.
     rows:
     - dir: l
       logos:
@@ -486,14 +486,12 @@ sections:
       - /assets/oneday/m/lg-site/logo13.png
       - /assets/oneday/m/lg-site/logo17.png
       - /assets/oneday/m/lg-site/logo21.png
-      - /assets/oneday/m/lg-site/logo25.png
       - /assets/oneday/m/lg-site/logo01.png
       - /assets/oneday/m/lg-site/logo05.png
       - /assets/oneday/m/lg-site/logo09.png
       - /assets/oneday/m/lg-site/logo13.png
       - /assets/oneday/m/lg-site/logo17.png
       - /assets/oneday/m/lg-site/logo21.png
-      - /assets/oneday/m/lg-site/logo25.png
     - dir: r
       logos:
       - /assets/oneday/m/lg-site/logo02.png
@@ -501,13 +499,13 @@ sections:
       - /assets/oneday/m/lg-site/logo10.png
       - /assets/oneday/m/lg-site/logo14.png
       - /assets/oneday/m/lg-site/logo18.png
-      - /assets/oneday/m/lg-site/logo22.png
+      - /assets/oneday/m/lg-site/logo23.png
       - /assets/oneday/m/lg-site/logo02.png
       - /assets/oneday/m/lg-site/logo06.png
       - /assets/oneday/m/lg-site/logo10.png
       - /assets/oneday/m/lg-site/logo14.png
       - /assets/oneday/m/lg-site/logo18.png
-      - /assets/oneday/m/lg-site/logo22.png
+      - /assets/oneday/m/lg-site/logo23.png
     - dir: l
       logos:
       - /assets/oneday/m/lg-site/logo03.png
@@ -515,13 +513,13 @@ sections:
       - /assets/oneday/m/lg-site/logo11.png
       - /assets/oneday/m/lg-site/logo15.png
       - /assets/oneday/m/lg-site/logo19.png
-      - /assets/oneday/m/lg-site/logo23.png
+      - /assets/oneday/m/lg-site/logo24.png
       - /assets/oneday/m/lg-site/logo03.png
       - /assets/oneday/m/lg-site/logo07.png
       - /assets/oneday/m/lg-site/logo11.png
       - /assets/oneday/m/lg-site/logo15.png
       - /assets/oneday/m/lg-site/logo19.png
-      - /assets/oneday/m/lg-site/logo23.png
+      - /assets/oneday/m/lg-site/logo24.png
     - dir: r
       logos:
       - /assets/oneday/m/lg-site/logo04.png
@@ -529,13 +527,13 @@ sections:
       - /assets/oneday/m/lg-site/logo12.png
       - /assets/oneday/m/lg-site/logo16.png
       - /assets/oneday/m/lg-site/logo20.png
-      - /assets/oneday/m/lg-site/logo24.png
+      - /assets/oneday/m/lg-site/logo25.png
       - /assets/oneday/m/lg-site/logo04.png
       - /assets/oneday/m/lg-site/logo08.png
       - /assets/oneday/m/lg-site/logo12.png
       - /assets/oneday/m/lg-site/logo16.png
       - /assets/oneday/m/lg-site/logo20.png
-      - /assets/oneday/m/lg-site/logo24.png
+      - /assets/oneday/m/lg-site/logo25.png
 - pattern: t-fx
   bg: warm
   id: bnd
