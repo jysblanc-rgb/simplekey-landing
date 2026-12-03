@@ -757,7 +757,7 @@ sections:
       - 고도화
     - k: mt48
       ln:
-      - t: 이 4단계 하나만 이해해도<br>AI가 <em>경력직 직원처럼</em><br>일하기 시작합니다.
+      - t: 이 4단계 하나만 이해해도<br>AI가 <em class="hlu">경력직 직원처럼</em><br>일하기 시작합니다.
         c: s26 w8
 - pattern: t-fx
   bg: dark

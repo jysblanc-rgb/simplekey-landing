@@ -314,3 +314,6 @@
 
 /* 12/03 대표 소개 제목과 사진 사이 여백(지영님 13:16) */
 #s10-1 .hs-h{margin-bottom:44px}
+
+/* 12/03 「경력직 직원처럼」 형광펜 밑줄(지영님 13:34) */
+.hlu{background:linear-gradient(transparent 58%,rgba(255,226,50,.85) 58%);padding:0 2px}
