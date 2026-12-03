@@ -349,7 +349,7 @@ sections:
   id: s10-1
   pad: lg
   fields:
-    head: 안녕하세요,<br><br>작은 회사 대표님들을 위한<br>[ 위임 시스템 ] 만 연구한<br><br><em>심플키 대표</em> 입니다
+    head: 안녕하세요,<br><br>작은 회사 대표님들을 위해<br>[위임 시스템] 만 연구해 온<br><br><em>심플키 대표</em> 입니다
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
     stats:
@@ -842,7 +842,7 @@ sections:
   fields:
     rows:
     - ln:
-      - t: 막힌 일 찾기부터<br>AI 직원 완성까지<br><em class="a">하루 커리큘럼</em>
+      - t: 나만의 AI 직원,<br><em class="a">딱 하루면 됩니다</em>
         c: s26 w8
     - k: tight pl-d
       pill: 10:00~17:00 · 점심·쉬는 시간 포함
@@ -911,10 +911,6 @@ sections:
         - 다음에 넘길 일과 날짜 정하기
         - 오늘 만든 것과 다음 할 일 정리
         - 컨설팅 설명과 안내, 후기
-    - k: mt48
-      ln:
-      - t: 수동적인 강의는 X<br><b>나만의 AI 직원을 만드는 날</b>입니다
-        c: s18
 - pattern: t-fx
   bg: white
   id: get
