@@ -366,7 +366,7 @@ sections:
     - img1:
         src: /assets/oneday/m/er-iv.jpg
         alt: 응급실에서 수액을 맞던 날
-        cap: 그 무렵, 응급실에서
+        cap: 끝이 없는 미팅으로 지쳤던 날들
     - ln:
       - t: 일을 도와줄 직원을 채용하고<br>업무를 하나씩 넘기기 시작했어요.
         c: s16 sl
@@ -377,13 +377,13 @@ sections:
   fields:
     rows:
     - ln:
-      - t: 그리고 드디어,<br>직접 하던 워크숍이<br>직원에게 넘어간 날
+      - t: 그리고 드디어,<br>직접 하던 워크숍이<br>직원에게 넘어간 날!
         c: s26 w8
     - ph2:
       - pimg: /assets/oneday/m/staff-ws.jpg
         pt: 직원이 진행한 워크숍
     - ln:
-      - t: <em class="a">‘어, 내가 없어도<br>돌아가네?!’</em>
+      - t: <em class="a">‘어, 내가 없어도<br>돌아간다고?!’</em>
         c: s26 w8
     - ln:
       - t: 제가 아니면 안 되는 일이라고 생각했는데,<br><b>시스템을 만드니</b> 잘만 돌아가더라고요.
@@ -415,7 +415,7 @@ sections:
   id: s10-2
   pad: lg
   fields:
-    head: 채석장부터<br>뷰티 브랜드까지
+    head: 채석장부터 식품 공장,<br>뷰티 브랜드까지
     cards:
     - nm: 채석장
       ds: 채석장
@@ -461,7 +461,7 @@ sections:
   fields:
     rows:
     - ln:
-      - t: 이걸 적용했더니,<br><b>실제로 성과도 엄청났어요.</b>
+      - t: 이 공식을 적용했더니,<br><b>엄청난 성과들이 쏟아졌습니다.</b>
         c: s20 w8
     - mc:
       - mp: 구강용품 브랜드
@@ -543,7 +543,7 @@ sections:
     - vl: 1
     - k: tight
       ln:
-      - t: 지금 제 사업은
+      - t: 그리고 지금 제 사업은
         c: s18 m
     - ln:
       - t: <em class="a">AI 직원 5명</em>이<br>대신 굴립니다.
