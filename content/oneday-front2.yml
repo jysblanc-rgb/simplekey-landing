@@ -1029,12 +1029,10 @@ sections:
         bt: 날짜 고르고 결제하기 →
         bh: /p/oneday/#apply
         bid: apply
-    - k: mt48 tight
+    - k: mt48
       ln:
-      - t: 혼자 깊게 받고 싶다면
-        c: s16 m
-      - t: 심플키 대표가 직접<br><b>1:1 맞춤</b>으로 · 220만 원~
-        c: s20 w8
+      - t: 심플키 대표가 직접 1:1로 · 220만 원~
+        c: s16 w8
     - btn:
         bt: 카톡으로 1:1 상담하기
         bh: https://pf.kakao.com/_NxjnPxj/chat
