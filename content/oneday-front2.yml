@@ -43,7 +43,7 @@ sections:
       - 1인 커머스
     pills:
     - 코딩 1도 몰랐던 대표님들이
-    head: AI 직원으로<br><b>하루 4시간</b><span class="dotm">삭제</span>한 방법!
+    head: AI 직원으로<br><b>하루 4시간</b><span class="dotm"><i>삭</i><i>제</i></span>한 방법!
     tail_lead: 수많은 대표님들이 지금도
     cards:
     - nm: 문의 관리 대시보드

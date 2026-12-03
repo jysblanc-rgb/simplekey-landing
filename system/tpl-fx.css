@@ -300,7 +300,7 @@
 /* 12/03 「격차는 지금도 벌어지는 중입니다」 띠: 사다리꼴(지영님 12:14 「살짝 사다리꼴 느낌」) */
 
 /* 12/03 히어로 「삭제」 위 흰 방점(지영님 12:22) */
-.dotm{text-emphasis:filled circle #fff;-webkit-text-emphasis:filled circle #fff;text-emphasis-position:over right;-webkit-text-emphasis-position:over right}
+.dotm{text-emphasis:none;-webkit-text-emphasis:none;background:none;padding:0}.dotm i{position:relative;font-style:normal}.dotm i::before{content:"";position:absolute;left:50%;top:-7px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff}
 /* 12/03 큰 제목 따옴표: 굵은 고딕 따옴표가 쉼표처럼 보여 가는 명조 따옴표로(지영님 12:24) */
 .qm{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:var(--tp-orange)}
 /* 12/03 상품 소개·핵심 3 여백: 덩어리 사이 48px(기준표 B8) */
