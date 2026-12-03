@@ -453,6 +453,7 @@ sections:
       - 마케팅 에이전시·광고 대행사
     tail_lead: ''
     tail: <em>위임 시스템 공식</em>을<br>알게 되었습니다.
+    auto: 1000
 - pattern: t-fx
   bg: warm
   id: res
