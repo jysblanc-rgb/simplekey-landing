@@ -321,7 +321,7 @@ sections:
   id: s10-1
   pad: lg
   fields:
-    head: 안녕하세요,<br><br>위임 시스템만 연구해 온<br><em>심플키 대표</em>입니다
+    head: 안녕하세요,<br><br>작은 회사 대표님들을 위한<br>[ 위임 시스템 ] 만 연구한<br><br><em>심플키 대표</em> 입니다
     photo: /assets/oneday/m/founder-waist.png
     alt: 서지영 대표
     stats:
