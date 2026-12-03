@@ -316,10 +316,26 @@ sections:
     - ln:
       - t: <em class="a hlt">위임 역량</em><br>입니다!
         c: s54 w9
+    - k: mt48
+      dots: 1
+    - k: ''
+      ln:
+      - c: s20
+        t: <span class="ddk-q">아닌데요,<span class="ddk-w">딸깍<em>!</em><svg class="ddk-cur" viewBox="0 0 40 48" aria-hidden="true"><g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 9 1 5"/><path d="M12 6V1"/><path d="M4 16H-1"/></g><path d="M12 12 L12 42 L19.5 34.5 L25 46 L30.5 43.5 L25 32.5 L35.5 32.5 Z" fill="#fff" stroke="#231815" stroke-width="2.6" stroke-linejoin="round"/></svg></span>한 번에 된다던데요?</span>
+    - ln:
+      - c: s20
+        t: <span class="ddk-ad"><span class="ddk-tag">AD</span><span class="ddk-btn">AI 자동화, 딸깍 한 번이면 끝!</span><i class="ddk-x" aria-hidden="true"></i></span>
     - vl: 1
     - k: tight
       ln:
-      - t: 직원에게 잘 맡길 줄 아는 대표가,
+      - c: s26 w8
+        t: 더 이상 마케팅에 속지 마세요.
+    - ln:
+      - c: s44 w9
+        t: 그런 환상은<br><em class="a">없습니다.</em>
+    - k: tight mt48
+      ln:
+      - t: 직원한테 잘 맡길 줄 아는 대표가,
         c: s18
     - ln:
       - t: AI한테도 잘 맡깁니다.
@@ -480,25 +496,53 @@ sections:
     tail_lead: 회사 성장의 치트키,
     tail: <em>위임 시스템 공식</em>을<br>알게 되었습니다.
     auto: 1000
-- pattern: t-fx
+- pattern: t-res2
   bg: warm
   id: res
   pad: lg
   fields:
-    rows:
-    - ln:
-      - t: 이 공식을 적용했더니,<br><b>엄청난 성과들이 쏟아졌습니다.</b>
-        c: s20 w8
-    - mc:
-      - mp: 구강용품 브랜드
-        mv: 10억대 → <em>80억대</em>
-        mf: 약 1년 반 만에 연 매출
-      - mp: 뷰티 브랜드
-        mv: 월 매출 7억 → <em>21억</em>
-        mf: 1.5개월 만에
-      - mp: A뷰티 커머스
-        mv: 단 3명으로<br>월 매출 <em>6억</em>
-        mf: ''
+    pre: 이 공식을 적용했더니,
+    h: <em>엄청난 성과들이 쏟아졌습니다.</em>
+    cases:
+    - 'no': 1
+      unit: 연 매출
+      bars:
+      - v: 10억대
+        hp: 12
+        x: 시작
+      - v: 80억대
+        hp: 100
+        x: 약 1년 반 뒤
+        'on': 1
+      t: 구강용품 브랜드
+      r: 연 매출 10억대 → 80억대
+      q: “심플키 잡고 들어간 게 신의 한 수”
+    - 'no': 2
+      unit: 월 매출
+      bars:
+      - v: 7억
+        hp: 33
+        x: 시작
+      - v: 21억
+        hp: 100
+        x: 1.5개월 뒤
+        'on': 1
+      t: 뷰티 브랜드
+      r: 1.5개월 만에 월 매출 3배
+      q: “직원들 업무 역량 고속 성장”
+    - 'no': 3
+      unit: 월 매출
+      bars:
+      - v: 2~3억
+        hp: 42
+        x: 시작
+      - v: 6억
+        hp: 100
+        x: 직원 3명으로
+        'on': 1
+      t: A뷰티 커머스
+      r: 단 3명으로 월 매출 6억
+      q: “월 6억이라는 매출을 단 3명으로”
 - pattern: t-firms
   bg: warm
   id: s11

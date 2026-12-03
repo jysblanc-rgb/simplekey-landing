@@ -1,0 +1,11 @@
+<!-- meta: bg=white pad=lg id=res -->
+<!-- tags: 역할 = 04 증거 · 그룹 원데이 성과 카드(12/03 지영님 14:00 레퍼런스 「CASE 카드」) -->
+<!-- 구획 템플릿 t-res2 · 빌린 패턴: 지영님이 직접 보낸 펀딩 상세 「이건, 실제로 성과를 본 사람이」(위 증거 화면 흰 칸 + 아래 어두운 띠 ✦ CASE N ✦ + 결과 두 줄, 숫자 형광) · 증거 화면 대신 실제 숫자 전후 막대(카톡 말고, 14:00 「카톡 후기로 풀지말고」) + 고객 말 한 줄 -->
+<div class="tp t-res2 tp-c"><div class="tw">
+<p class="r2-pre">{{{pre}}}</p>
+<h2 class="r2-h">{{{h}}}</h2>
+{{#cases}}<div class="r2-card">
+<div class="r2-chart"><span class="r2-unit">{{unit}}</span><div class="r2-bars">{{#bars}}<div class="r2-b{{#on}} on{{/on}}"><span class="r2-v">{{v}}</span><i style="height:{{hp}}%"></i><span class="r2-x">{{x}}</span></div>{{/bars}}</div></div>
+<div class="r2-band"><span class="r2-no">✦ CASE {{no}} ✦</span><p class="r2-t">{{{t}}}</p><p class="r2-r">{{{r}}}</p>{{#q}}<p class="r2-q">{{{q}}}</p>{{/q}}</div>
+</div>{{/cases}}
+</div></div>
