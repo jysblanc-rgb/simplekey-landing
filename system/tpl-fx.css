@@ -10,7 +10,7 @@
 
 /* rsn 번호 이유 카드 — crs22~24 번호 원 + 제목 + 캡처, rc2s9 같은 꼴 쌓기 */
 .t-fx .fx-rsn{max-width:360px;margin:0 auto 14px;padding:22px 18px;border-radius:18px;background:var(--tp-white);box-shadow:0 8px 22px rgba(35,24,21,.07);text-align:center}
-.bg-dark .t-fx .fx-rsn{background:rgba(255,255,255,.07);box-shadow:none}
+.bg-dark .t-fx .fx-rsn{background:var(--tp-box-dark);box-shadow:none}
 .t-fx .fx-no{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 10px;border-radius:999px;background:var(--accent);color:var(--tp-white);font-size:var(--t-label);font-weight:800}
 .t-fx .fx-rt{margin:12px 0 0;font-size:var(--t-lead);line-height:1.42;font-weight:800;color:var(--tp-ink);word-break:keep-all}
 .t-fx .fx-rd{margin:8px 0 0;font-size:var(--t-body);line-height:1.6;color:var(--text-body);word-break:keep-all}
@@ -26,7 +26,7 @@
 
 /* chat 대화 말풍선 — crs89 */
 .t-fx .fx-chat{max-width:350px;margin:0 auto;padding:18px 14px;border-radius:18px;background:var(--tp-soft);text-align:left;display:flex;flex-direction:column;gap:10px}
-.bg-dark .t-fx .fx-chat{background:rgba(255,255,255,.06)}
+.bg-dark .t-fx .fx-chat{background:var(--tp-box-dark)}
 .t-fx .fx-b{margin:0;max-width:86%;padding:11px 14px;border-radius:16px 16px 16px 4px;background:var(--tp-white);color:var(--tp-ink);font-size:var(--t-body);line-height:1.5;box-shadow:0 2px 8px rgba(35,24,21,.06);word-break:keep-all}
 .t-fx .fx-b.me{align-self:flex-end;border-radius:16px 16px 4px 16px;background:var(--accent);color:var(--tp-white)}
 .t-fx .fx-b .w{display:block;font-size:var(--t-label);font-weight:800;color:var(--accent);margin-bottom:2px}
@@ -42,7 +42,7 @@
 
 /* stp 단계 카드 — crs79 STEP 알약 + 핏크닉 F10 번호 카드 */
 .t-fx .fx-stp{position:relative;max-width:350px;margin:0 auto 12px;padding:18px 18px 18px 18px;border-radius:16px;background:var(--tp-white);box-shadow:0 6px 18px rgba(35,24,21,.06);text-align:left}
-.bg-dark .t-fx .fx-stp{background:rgba(255,255,255,.07);box-shadow:none}
+.bg-dark .t-fx .fx-stp{background:var(--tp-box-dark);box-shadow:none}
 .t-fx .fx-sn{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--tp-tint);color:var(--accent);font-size:var(--t-label);font-weight:800}
 .t-fx .fx-st{margin:10px 0 0;font-size:var(--t-lead);font-weight:800;line-height:1.4;color:var(--tp-ink)}
 .t-fx .fx-sd{margin:4px 0 0;font-size:var(--t-body);line-height:1.55;color:var(--text-body);word-break:keep-all}
@@ -77,7 +77,7 @@
 
 /* pc 비교 카드 · mc 흰 숫자 카드 — crs113·crs114 */
 .t-fx .fr-r:has(.fx-pc){display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px;margin-left:auto;margin-right:auto}
-.t-fx .fx-pc{padding:18px 10px;border-radius:16px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.14)}
+.t-fx .fx-pc{padding:18px 10px;border-radius:16px;background:var(--tp-box-dark);border:1.5px solid rgba(255,255,255,.14)}
 .t-fx .fx-pc.ours{border-color:var(--accent)}
 .t-fx .fx-pc .k{margin:0;font-size:var(--t-body);font-weight:800;color:var(--text-on-dark)}
 .t-fx .fx-pc .s{margin:6px 0 0;font-size:var(--t-label);line-height:1.45;color:var(--text-on-dark-sub);word-break:keep-all}
@@ -96,7 +96,7 @@
 /* ph2 전후 사진 — 핏크닉 fc1s10 */
 .t-fx .fx-ph{margin:0 auto 18px;max-width:360px}
 .t-fx .fx-ph img,.t-fx .fx-slot{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
-.t-fx .fx-slot{background:rgba(255,255,255,.08) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5'><rect x='3' y='6' width='18' height='14' rx='2'/><circle cx='12' cy='13' r='3.5'/><path d='M8 6l1.5-2h5L16 6'/></svg>") center/48px no-repeat}
+.t-fx .fx-slot{background:var(--tp-box-dark) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5'><rect x='3' y='6' width='18' height='14' rx='2'/><circle cx='12' cy='13' r='3.5'/><path d='M8 6l1.5-2h5L16 6'/></svg>") center/48px no-repeat}
 .t-fx .fx-ph figcaption{margin-top:10px;font-size:var(--t-sub);font-weight:700;color:var(--tp-ink)}
 .bg-dark .t-fx .fx-ph figcaption{color:var(--text-on-dark)}
 .t-fx .fx-ph:first-child figcaption{color:var(--text-body)}
@@ -136,7 +136,7 @@
 .t-fx .fx-vs .r small{display:block;margin-top:8px;font-size:var(--t-body);font-weight:400;color:var(--text-body)}
 
 /* pts POINT 카드 — crs77 */
-.t-fx .fx-pt{display:flex;align-items:center;gap:12px;max-width:350px;margin:0 auto 10px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);text-align:left}
+.t-fx .fx-pt{display:flex;align-items:center;gap:12px;max-width:350px;margin:0 auto 10px;padding:14px 16px;border-radius:14px;background:var(--tp-box-dark);text-align:left}
 .t-fx .fx-pt .pn{flex:none;font-size:var(--t-label);font-weight:800;color:var(--accent);letter-spacing:.04em}
 .t-fx .fx-pt p{margin:0;font-size:var(--t-sub);font-weight:700;line-height:1.45;color:var(--text-on-dark);word-break:keep-all}
 .bg-white .t-fx .fx-pt,.bg-warm .t-fx .fx-pt{background:var(--tp-white)} .bg-white .t-fx .fx-pt p,.bg-warm .t-fx .fx-pt p{color:var(--tp-ink)}
@@ -155,7 +155,7 @@
 .bg-white .t-fx .circ,.bg-warm .t-fx .circ{background:var(--tp-tint)}
 /* duo 대비 두 문단 — crs29·crs37 아는 사람/모르는 사람 */
 .t-fx .duo{display:grid;gap:14px;max-width:350px;margin-left:auto;margin-right:auto}
-.t-fx .duo .ln{padding:18px 14px;border-radius:14px;background:rgba(255,255,255,.08)}
+.t-fx .duo .ln{padding:18px 14px;border-radius:14px;background:var(--tp-box-dark)}
 .t-fx .duo .ln+.ln{background:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
 .bg-white .t-fx .duo .ln,.bg-warm .t-fx .duo .ln{background:var(--tp-white)}
 .bg-white .t-fx .duo .ln+.ln,.bg-warm .t-fx .duo .ln+.ln{background:none;box-shadow:inset 0 0 0 1px var(--tp-line2)}
@@ -297,3 +297,7 @@
 /* 12/03 s10-2 끝: 가는 세로선 이음(기준표 B8, 부품 crs77) + 「회사 성장의 치트키,」 작게 */
 #s10-2 .dm-tail::before{content:"";display:block;width:1px;height:52px;background:currentColor;opacity:.35;margin:0 auto 34px}
 #s10-2 .dm-tl{font-size:var(--t-sub,18px);opacity:.8;margin-bottom:6px}
+/* 12/03 「격차는 지금도 벌어지는 중입니다」 띠: 사다리꼴(지영님 12:14 「살짝 사다리꼴 느낌」) */
+#s1-2b .warn .ln{border-radius:0;clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);padding:10px 30px 12px}
+/* 12/03 히어로 「삭제」 위 흰 방점(지영님 12:22) */
+.dotm{text-emphasis:filled circle #fff;-webkit-text-emphasis:filled circle #fff;text-emphasis-position:over right;-webkit-text-emphasis-position:over right}

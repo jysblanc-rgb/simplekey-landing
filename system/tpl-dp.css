@@ -99,7 +99,7 @@
 .t-case2 .c2-lab{line-height:1.5;padding:4px 14px}
 .t-case2 .c2-big{margin-top:8px}
 .t-case2 .c2-big small{font-size:var(--t-main);font-weight:800;color:var(--text-on-dark);margin-left:4px}
-.t-case2 .c2-shot.dash{border:2px dashed rgba(232,114,0,.75);border-radius:12px;padding:6px;background:rgba(255,255,255,.04);box-shadow:none;margin-top:36px}   /* crs9·crs14 점선 테두리(하늘색 → 강조색), 큰 줄 → 캡처 약 35 */
+.t-case2 .c2-shot.dash{border:2px dashed rgba(232,114,0,.75);border-radius:12px;padding:6px;background:var(--tp-box-dark);box-shadow:none;margin-top:36px}   /* crs9·crs14 점선 테두리(하늘색 → 강조색), 큰 줄 → 캡처 약 35 */
 .t-case2 .c2-shot.dash img{border-radius:6px}
 .t-case2 .c2-q{margin:8px 0 0;padding:12px 14px;background:var(--tp-white);color:var(--tp-ink);border-radius:8px;font-size:var(--t-body);font-weight:700;line-height:1.5;text-align:center;word-break:keep-all}   /* 3535_00 확대 띠 = 그림 밑(B4) */
 .t-case2 .c2-q+.c2-q{margin-top:6px}
@@ -118,7 +118,7 @@
 .bg-dark .t-fr .ln.tp-hand{color:rgba(255,255,255,.85)}
 .t-fr .dot2{position:relative;display:inline-block}.t-fr .dot2::before{content:"• •";position:absolute;left:0;right:0;top:-.55em;text-align:center;font-size:.5em;letter-spacing:.2em;color:var(--accent);font-family:Pretendard,sans-serif}   /* crs13 핵심어 위 점 2개 */
 .t-fr .fr-emoimg{display:block;width:96px;height:96px;margin:0 auto 14px}
-.t-fr .fr-x{display:flex;gap:12px;align-items:flex-start;max-width:340px;margin:0 auto 10px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.06);text-align:left;font-size:var(--t-body);line-height:1.5;color:var(--text-on-dark-sub);word-break:keep-all}
+.t-fr .fr-x{display:flex;gap:12px;align-items:flex-start;max-width:340px;margin:0 auto 10px;padding:14px 16px;border-radius:12px;background:var(--tp-box-dark);text-align:left;font-size:var(--t-body);line-height:1.5;color:var(--text-on-dark-sub);word-break:keep-all}
 .t-fr .fr-x i{flex:none;font-style:normal;font-weight:900;color:#D9342B;line-height:1.5}
 .t-fr .fr-x span{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.35)}   /* 핏크닉 F12 착각 카드 ✕ */
 .t-fr .fr-shot{margin:0 auto 16px;max-width:320px;border:2px dashed rgba(232,114,0,.8);border-radius:12px;padding:6px;background:var(--tp-white)}
@@ -146,7 +146,7 @@
 .t-case2 .c2-shot.dash{max-width:290px}   /* crs9 캡처 폭 56~72% → 글:그림 비율 맞춤(B9) */
 .t-case2 .c2-q{padding:10px 12px}
 .t-fr .fr-x span{text-decoration:none;color:var(--text-on-dark)}
-#s1-3c .fr-cmp{margin-top:20px;padding:18px 12px;border-radius:14px;background:rgba(255,255,255,.06);gap:12px}#s1-3c .fr-cmp .s16{font-size:var(--t-sub);text-decoration:line-through;opacity:.7}#s1-3c .fr-cmp .s26{font-size:var(--t-word)}#s1-3c .fr-cmp .s20{font-size:var(--t-main)}   /* crs38 빙산 대비 = 작은 것 vs 큰 것 */
+#s1-3c .fr-cmp{margin-top:20px;padding:18px 12px;border-radius:14px;background:var(--tp-box-dark);gap:12px}#s1-3c .fr-cmp .s16{font-size:var(--t-sub);text-decoration:line-through;opacity:.7}#s1-3c .fr-cmp .s26{font-size:var(--t-word)}#s1-3c .fr-cmp .s20{font-size:var(--t-main)}   /* crs38 빙산 대비 = 작은 것 vs 큰 것 */
 .t-fr .fr-shotrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scrollbar-width:none;align-items:flex-start}.t-fr .fr-shotrow::-webkit-scrollbar{display:none}
 .t-fr .fr-shotrow .fr-shot{flex:0 0 70%;margin:0;scroll-snap-align:center}   /* 옆 캡처는 30% 보이게(B5 기준) */
 .t-host .hs-ph{background:var(--tp-tint)}.t-host .hs-ph img{object-fit:cover;object-position:50% 0;transform:translateY(14px)}   /* crs20 색 원 + 누끼 */
@@ -166,7 +166,7 @@
 .t-demo .dm-h{font-size:var(--t-word);font-weight:900;line-height:1.22;letter-spacing:-.03em}   /* 둘레 줄 44 (레퍼런스 히어로 둘레 줄도 큰 제목급: 핏크닉 fc1s1 「2주 만에 광고비 0원」 폭 85%) */
 .t-demo .dm-h b{font-size:var(--t-hero);line-height:1.15;margin:8px 0 6px;letter-spacing:-.03em}
 .t-demo .dm-ch{margin:56px 0 0;font-size:var(--t-sub);font-weight:700;color:var(--text-on-dark-sub);text-align:center}.t-demo .dm-ch+.dm-sw{margin-top:16px}   /* crs3 카드 위 머리 띠 = 이어 붙이기 18 */
-.t-demo .dm-st{list-style:none;margin:20px auto 0;padding:6px 20px;max-width:342px;border-radius:16px;background:rgba(255,255,255,.07);text-align:left}
+.t-demo .dm-st{list-style:none;margin:20px auto 0;padding:6px 20px;max-width:342px;border-radius:16px;background:var(--tp-box-dark);text-align:left}
 .t-demo .dm-st li{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2px 10px;padding:16px 0}.t-demo .dm-st li+li{border-top:1px solid rgba(255,255,255,.12)}
 .t-demo .dm-st .k{grid-column:1;font-size:var(--t-body);color:var(--text-on-dark-sub)}
 .t-demo .dm-st b{grid-column:1/3;font-size:var(--t-word);line-height:1.1;font-weight:900;color:var(--accent);letter-spacing:-.02em}
@@ -182,7 +182,7 @@
 /* 12/01 세스 검수 2차 */
 .t-demo .dm-sw{gap:48px}   /* B5: 멈췄을 때 옆 카드 0% (카드 342 + 양옆 24 여백 → 간격 48이면 이웃이 화면 밖) */
 #s1-3c .fr-cmp{align-items:center;gap:14px;padding:22px 12px}
-#s1-3c .fr-cmp .s16{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.08);font-size:var(--t-sub);text-decoration:none;opacity:1;color:var(--text-on-dark-sub)}
+#s1-3c .fr-cmp .s16{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--tp-box-dark);font-size:var(--t-sub);text-decoration:none;opacity:1;color:var(--text-on-dark-sub)}
 #s1-3c .fr-cmp .s20{display:grid;place-items:center;width:150px;height:150px;border-radius:50%;background:var(--tp-orange);color:var(--tp-white);font-size:var(--t-main);font-weight:900;line-height:1.25;text-align:center;padding:10px;word-break:keep-all}   /* crs38 빙산: 보이는 작은 것(새 툴) < 아래 큰 것(일을 넘기는 법) = 원 크기로 대비 */
 #s1-3c .fr-cmp .s20{width:160px;height:160px}
 /* t-firms ## 11 다시(21:05): 이상한 s02 로고 마퀴 + crs20 숫자 카드 + crs6 칩 */
@@ -223,7 +223,7 @@
 /* 1-1 옆 회사 vs 나: crs113 두 카드 나란히 */
 .t-pain .pn-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:36px auto 0;max-width:342px}
 .t-pain .pn-pc{border-radius:14px;padding:16px 12px 18px;text-align:center;background:var(--tp-white);color:var(--tp-ink)}
-.t-pain .pn-pc+.pn-pc{background:rgba(255,255,255,.08);color:var(--text-on-dark);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.t-pain .pn-pc+.pn-pc{background:var(--tp-box-dark);color:var(--text-on-dark);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
 .t-pain .pn-pc .w{display:inline-block;font-size:var(--t-label);font-weight:800;padding:4px 10px;border-radius:999px;background:var(--tp-cream);color:var(--tp-ink);margin-bottom:10px}
 .t-pain .pn-pc+.pn-pc .w{background:var(--tp-orange);color:var(--tp-white)}
 .t-pain .pn-pc p{margin:0;font-size:var(--t-body);font-weight:700;line-height:1.5;word-break:keep-all}

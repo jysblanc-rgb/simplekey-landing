@@ -43,7 +43,7 @@ sections:
       - 1인 커머스
     pills:
     - 코딩 1도 몰랐던 대표님들이
-    head: AI 직원으로<br><b>하루 4시간</b>삭제한 방법!
+    head: AI 직원으로<br><b>하루 4시간</b><span class="dotm">삭제</span>한 방법!
     tail_lead: 수많은 대표님들이 지금도
     cards:
     - nm: 문의 관리 대시보드
@@ -1111,12 +1111,14 @@ sections:
   pad: lg
   fields:
     rows:
-    - k: tight
-      ln:
-      - t: 심플키는 이런 마음으로 하고 있습니다
-        c: s16 m
     - ln:
-      - t: <em class="a">시스템</em>만<br>잘 만들면 됩니다
+      - c: s18 m
+        t: 새로운 AI는 앞으로도 계속 나옵니다.<br>하지만 일을 맡기는 법을 익히면,<br>더 이상 두렵지 않으실 거예요.
+    - ln:
+      - c: s26 w8
+        t: 이 클래스가 대표님의<br><em class="a">마지막 AI 교육</em>이 될 수 있게,
+    - ln:
+      - t: “<em class="a">시스템</em>만<br>잘 만들면 됩니다”
         c: s44 w9
     - btn:
         bt: 날짜 고르고 결제하기 →
