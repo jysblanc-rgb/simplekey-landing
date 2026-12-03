@@ -508,6 +508,20 @@ sections:
       - /assets/oneday/m/lg/l25.png
 - pattern: t-fx
   bg: warm
+  id: bnd
+  pad: lg
+  fields:
+    rows:
+    - k: tight
+      ln:
+      - t: 글로비언트 박진식 대표님
+        c: s16 w8 a
+    - shots:
+      - img: /assets/oneday/m/k-beaund.jpg
+        alt: 글로비언트 박진식 대표님 카톡 후기
+        q: 저는 함부로 소개하지 않아요.<br><b>대표님네 컨설팅이<br>솔루션이 될 것 같아서</b><br>연결해 드린 것뿐인걸요
+- pattern: t-fx
+  bg: warm
   id: l36
   pad: lg
   fields:
@@ -604,7 +618,7 @@ sections:
     rows:
     - k: tight
       ln:
-      - t: 이 공식을 대표님 회사에<br>그대로 세팅하는
+      - t: 이 공식을 대표님이 직접<br>회사에 세팅하는
         c: s18 m
     - ln:
       - t: 대표를 위한<br><em class="a">AI 위임 클래스</em>
@@ -620,8 +634,8 @@ sections:
       - t: 하루 뒤, 대표님 회사에 생기는 것
         c: s18 m
     - img1:
-        src: /assets/oneday/demo-report-c.jpg
-        alt: AI 직원이 자동으로 써서 보낸 브리핑 화면
+        src: /assets/oneday/m/morning-brief.jpg
+        alt: AI 직원이 아침 9시에 보낸 아침 브리핑 실제 화면(시연)
     - ln:
       - t: 내 일을 대신하는<br><em class="a">AI 직원 1명</em>
         c: s26 w8
@@ -1044,11 +1058,6 @@ sections:
   pad: lg
   fields:
     rows:
-    - k: tight pl-d
-      pill: FAQ
-    - ln:
-      - t: 자주 묻는 질문
-        c: s26 w8
     - k: tight
       ln:
       - t: 아직 망설여지시나요?

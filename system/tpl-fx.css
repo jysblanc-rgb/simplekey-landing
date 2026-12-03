@@ -270,3 +270,10 @@
 #s9-1 [class*=big],#s9-2 [class*=big]{color:var(--accent)}
 #s9-1 [class*=pre],#s9-2 [class*=pre]{color:var(--tp-body)}
 #s9-1 .zm *,#s9-2 .zm *,#s9-1 [class*=z] b,#s9-2 [class*=z] b{color:var(--tp-ink)}
+
+/* 12/03 숫자표·칩을 뺀 로고 구획에서 빈 상자 숨김 */
+.t-firms .fm-st:empty,.t-firms .fm-chipq:has(.fm-trk:empty){display:none}
+
+/* 12/03 대표 소개 사진 옆 이름 작고 연하게(지영님 캔버스 댓글) */
+#s10-1 .hs-tag{font-size:13px;font-weight:500;opacity:.55}
+#svc .fx-i img{max-width:300px;margin:0 auto;display:block}
