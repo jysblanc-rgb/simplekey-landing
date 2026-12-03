@@ -342,10 +342,10 @@ sections:
   pad: lg
   fields:
     rows:
-    - k: tight
-      ln:
+    - ln:
       - t: 제 이야기를 잠깐 해 볼게요.
         c: s26 w8
+    - vl: 1
     - ln:
       - t: 창업 3~4개월 차,<br>운좋게 당시 하던<br>컨설팅 사업이 잘되면서<br>직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌게 되었어요.
         c: s16 sl
@@ -449,7 +449,7 @@ sections:
       - 병원·치과
       - 학원·헬스장
       - 마케팅 에이전시·광고 대행사
-    tail_lead: ''
+    tail_lead: 회사 성장의 치트키,
     tail: <em>위임 시스템 공식</em>을<br>알게 되었습니다.
     auto: 1000
 - pattern: t-fx

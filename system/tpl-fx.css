@@ -294,3 +294,6 @@
 #s11 .fm-mqs{gap:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
 #s11 .fm-trk{gap:28px;animation-duration:60s}#s11 .fm-mq:nth-child(2) .fm-trk{animation-duration:52s}#s11 .fm-mq:nth-child(3) .fm-trk{animation-duration:66s}#s11 .fm-mq:nth-child(4) .fm-trk{animation-duration:56s}
 #s11 .fm-lg{height:26px}#s11 .fm-lg img{height:22px!important;max-height:22px;width:auto;max-width:92px;object-fit:contain}
+/* 12/03 s10-2 끝: 가는 세로선 이음(기준표 B8, 부품 crs77) + 「회사 성장의 치트키,」 작게 */
+#s10-2 .dm-tail::before{content:"";display:block;width:1px;height:52px;background:currentColor;opacity:.35;margin:0 auto 34px}
+#s10-2 .dm-tl{font-size:var(--t-sub,18px);opacity:.8;margin-bottom:6px}
