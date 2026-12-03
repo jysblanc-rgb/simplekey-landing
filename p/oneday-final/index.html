@@ -3612,7 +3612,6 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
       <p class="od-apply-hint" data-od-hint>날짜를 먼저 골라 주세요</p>
     </div>
     <div data-od-pane="one" hidden></div>
-    <a class="btn-ghost od-kakao" href="#" data-od-kakao="apply" rel="noopener">카카오톡 채널로 먼저 물어보기</a>
   </div>
 </div>
 
@@ -3663,5 +3662,6 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
 
 <script>window.SK_PRODUCT={"key": "oneday", "content": "group-oneday", "id": "oneday", "event_prefix": "Oneday", "config": "/assets/oneday/config.json"};</script>
 <script src="/assets/oneday/oneday.js" defer></script>
+<script>(function(){function t(){var c=document.querySelectorAll('[data-od-apply]');for(var i=0;i<c.length;i++){var p=c[i].querySelector('[data-od-pay]'),h=c[i].querySelector('[data-od-hint]');if(!p||!h)continue;if(p.disabled){h.textContent='날짜를 먼저 골라 주세요';h.style.display='block'}else{h.style.display='none'}}}setInterval(t,300);window.addEventListener('pageshow',t)})();</script>
 </body>
 </html>
