@@ -306,3 +306,5 @@
 /* 12/03 상품 소개·핵심 3 여백: 덩어리 사이 48px(기준표 B8) */
 #svc .fr-r:not(.tight)+.fr-r,#m15 .fr-r:not(.tight)+.fr-r{margin-top:48px}
 #svc .fr-r.tight+.fr-r,#m15 .fr-r.tight+.fr-r{margin-top:14px}
+/* 12/03 핵심 3 「밖에서도 말로 일 시키는 대표」 대비(지영님 c029ca48) */
+#m15 .ln.s20{color:var(--text-on-dark)!important}#m15 .ln.s20 b{color:var(--accent)}
