@@ -298,7 +298,7 @@
 #s10-2 .dm-tail::before{content:"";display:block;width:1px;height:52px;background:currentColor;opacity:.35;margin:0 auto 34px}
 #s10-2 .dm-tl{font-size:var(--t-sub,18px);opacity:.8;margin-bottom:6px}
 /* 12/03 「격차는 지금도 벌어지는 중입니다」 띠: 사다리꼴(지영님 12:14 「살짝 사다리꼴 느낌」) */
-#s1-2b .warn .ln{border-radius:0;clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);padding:10px 30px 12px}
+
 /* 12/03 히어로 「삭제」 위 흰 방점(지영님 12:22) */
 .dotm{text-emphasis:filled circle #fff;-webkit-text-emphasis:filled circle #fff;text-emphasis-position:over right;-webkit-text-emphasis-position:over right}
 /* 12/03 큰 제목 따옴표: 굵은 고딕 따옴표가 쉼표처럼 보여 가는 명조 따옴표로(지영님 12:24) */
@@ -307,4 +307,4 @@
 #svc .fr-r:not(.tight)+.fr-r,#m15 .fr-r:not(.tight)+.fr-r{margin-top:48px}
 #svc .fr-r.tight+.fr-r,#m15 .fr-r.tight+.fr-r{margin-top:14px}
 /* 12/03 핵심 3 「밖에서도 말로 일 시키는 대표」 대비(지영님 c029ca48) */
-#m15 .ln.s20{color:var(--text-on-dark)!important}#m15 .ln.s20 b{color:var(--accent)}
+#m15 .duo .ln.s20{background:#fff!important;color:var(--tp-ink)!important}#m15 .duo .ln.s20 b{color:var(--accent)}
