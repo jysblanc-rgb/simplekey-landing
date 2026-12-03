@@ -301,3 +301,8 @@
 #s1-2b .warn .ln{border-radius:0;clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);padding:10px 30px 12px}
 /* 12/03 히어로 「삭제」 위 흰 방점(지영님 12:22) */
 .dotm{text-emphasis:filled circle #fff;-webkit-text-emphasis:filled circle #fff;text-emphasis-position:over right;-webkit-text-emphasis-position:over right}
+/* 12/03 큰 제목 따옴표: 굵은 고딕 따옴표가 쉼표처럼 보여 가는 명조 따옴표로(지영님 12:24) */
+.qm{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:var(--tp-orange)}
+/* 12/03 상품 소개·핵심 3 여백: 덩어리 사이 48px(기준표 B8) */
+#svc .fr-r:not(.tight)+.fr-r,#m15 .fr-r:not(.tight)+.fr-r{margin-top:48px}
+#svc .fr-r.tight+.fr-r,#m15 .fr-r.tight+.fr-r{margin-top:14px}

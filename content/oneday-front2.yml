@@ -116,7 +116,7 @@ sections:
       v: <em>인건비</em><span class="j">를</span>
       s: 아끼고 있습니다
 - pattern: t-fx
-  bg: white
+  bg: warm
   id: pcard
   pad: lg
   fields:
@@ -132,10 +132,10 @@ sections:
         - sk: 시간
           sv: 10:00~17:00
         - sk: 장소
-          sv: 잠실
+          sv: 잠실 심플키 사무실
         was: ''
-        now: 99만 원
-        tot: 월 82,500원 · 12개월
+        now: 월 82,500원
+        tot: 12개월 할부 · 총 99만 원
     - btn:
         bt: 날짜 고르고 결제하기 →
         bh: '#apply'
@@ -1118,7 +1118,7 @@ sections:
       - c: s26 w8
         t: 이 클래스가 대표님의<br><em class="a">마지막 AI 교육</em>이 될 수 있게,
     - ln:
-      - t: “<em class="a">시스템</em>만<br>잘 만들면 됩니다”
+      - t: <span class="qm">“</span><em class="a">시스템</em>만<br>잘 만들면 됩니다<span class="qm">”</span>
         c: s44 w9
     - btn:
         bt: 날짜 고르고 결제하기 →
