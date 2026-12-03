@@ -161,14 +161,12 @@ sections:
   pad: lg
   fields:
     items:
-    - lab: 모든 일을 직접 더블체크하던<br>스튜디오 대표
-      pre: 매뉴얼로 일을 넘긴 뒤
-      big: “더블체크 안 해도 돼요”
-      img: /assets/oneday/m/k8-dooz.png
-      alt: 스튜디오 대표님 카톡 후기
+    - lab: 클로드 코워크로 보고서만<br>쓰던 대표
+      pre: 노션·슬랙에 손발을 달아 준 뒤
+      big: “제일 큰 변화”
+      img: /assets/oneday/m/k8-cowork.jpg
+      alt: AI 교육 참가 대표님 카톡 후기
       dash: 1
-      z:
-      - 직원들도 <b>자기가 해낼 업무가 딱 있어서</b><br>좋습니다
 - pattern: t-case2
   bg: dark
   id: s5-3
@@ -482,33 +480,62 @@ sections:
     rows:
     - dir: l
       logos:
-      - /assets/oneday/m/lg/l01.png
-      - /assets/oneday/m/lg/l02.png
-      - /assets/oneday/m/lg/l03.png
-      - /assets/oneday/m/lg/l04.png
-      - /assets/oneday/m/lg/l05.png
-      - /assets/oneday/m/lg/l06.png
-      - /assets/oneday/m/lg/l07.png
-      - /assets/oneday/m/lg/l08.png
-      - /assets/oneday/m/lg/l09.png
-      - /assets/oneday/m/lg/l10.png
-      - /assets/oneday/m/lg/l11.png
-      - /assets/oneday/m/lg/l12.png
-      - /assets/oneday/m/lg/l13.png
+      - /assets/oneday/m/lg-trim/l01.png
+      - /assets/oneday/m/lg-trim/l05.png
+      - /assets/oneday/m/lg-trim/l09.png
+      - /assets/oneday/m/lg-trim/l13.png
+      - /assets/oneday/m/lg-trim/l17.png
+      - /assets/oneday/m/lg-trim/l21.png
+      - /assets/oneday/m/lg-trim/l25.png
+      - /assets/oneday/m/lg-trim/l01.png
+      - /assets/oneday/m/lg-trim/l05.png
+      - /assets/oneday/m/lg-trim/l09.png
+      - /assets/oneday/m/lg-trim/l13.png
+      - /assets/oneday/m/lg-trim/l17.png
+      - /assets/oneday/m/lg-trim/l21.png
+      - /assets/oneday/m/lg-trim/l25.png
     - dir: r
       logos:
-      - /assets/oneday/m/lg/l14.png
-      - /assets/oneday/m/lg/l15.png
-      - /assets/oneday/m/lg/l16.png
-      - /assets/oneday/m/lg/l17.png
-      - /assets/oneday/m/lg/l18.png
-      - /assets/oneday/m/lg/l19.png
-      - /assets/oneday/m/lg/l20.png
-      - /assets/oneday/m/lg/l21.png
-      - /assets/oneday/m/lg/l22.png
-      - /assets/oneday/m/lg/l23.png
-      - /assets/oneday/m/lg/l24.png
-      - /assets/oneday/m/lg/l25.png
+      - /assets/oneday/m/lg-trim/l02.png
+      - /assets/oneday/m/lg-trim/l06.png
+      - /assets/oneday/m/lg-trim/l10.png
+      - /assets/oneday/m/lg-trim/l14.png
+      - /assets/oneday/m/lg-trim/l18.png
+      - /assets/oneday/m/lg-trim/l22.png
+      - /assets/oneday/m/lg-trim/l02.png
+      - /assets/oneday/m/lg-trim/l06.png
+      - /assets/oneday/m/lg-trim/l10.png
+      - /assets/oneday/m/lg-trim/l14.png
+      - /assets/oneday/m/lg-trim/l18.png
+      - /assets/oneday/m/lg-trim/l22.png
+    - dir: l
+      logos:
+      - /assets/oneday/m/lg-trim/l03.png
+      - /assets/oneday/m/lg-trim/l07.png
+      - /assets/oneday/m/lg-trim/l11.png
+      - /assets/oneday/m/lg-trim/l15.png
+      - /assets/oneday/m/lg-trim/l19.png
+      - /assets/oneday/m/lg-trim/l23.png
+      - /assets/oneday/m/lg-trim/l03.png
+      - /assets/oneday/m/lg-trim/l07.png
+      - /assets/oneday/m/lg-trim/l11.png
+      - /assets/oneday/m/lg-trim/l15.png
+      - /assets/oneday/m/lg-trim/l19.png
+      - /assets/oneday/m/lg-trim/l23.png
+    - dir: r
+      logos:
+      - /assets/oneday/m/lg-trim/l04.png
+      - /assets/oneday/m/lg-trim/l08.png
+      - /assets/oneday/m/lg-trim/l12.png
+      - /assets/oneday/m/lg-trim/l16.png
+      - /assets/oneday/m/lg-trim/l20.png
+      - /assets/oneday/m/lg-trim/l24.png
+      - /assets/oneday/m/lg-trim/l04.png
+      - /assets/oneday/m/lg-trim/l08.png
+      - /assets/oneday/m/lg-trim/l12.png
+      - /assets/oneday/m/lg-trim/l16.png
+      - /assets/oneday/m/lg-trim/l20.png
+      - /assets/oneday/m/lg-trim/l24.png
 - pattern: t-fx
   bg: warm
   id: bnd
