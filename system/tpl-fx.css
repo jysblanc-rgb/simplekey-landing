@@ -277,3 +277,11 @@
 /* 12/03 대표 소개 사진 옆 이름 작고 연하게(지영님 캔버스 댓글) */
 #s10-1 .hs-tag{font-size:13px;font-weight:500;opacity:.55}
 #svc .fx-i img{max-width:300px;margin:0 auto;display:block}
+/* 12/03 캔버스 댓글: 채석장 제목 덜 강조·끝줄 더 강조·업종 칩 밝은 바탕에서 읽히게 */
+#s10-2 .dm-h{font-size:var(--t-main);font-weight:800}
+#s10-2 .dm-tb{font-size:var(--t-word);font-weight:900;line-height:1.25;letter-spacing:-.03em}#s10-2 .dm-tb em{color:var(--accent);font-style:normal}
+#s10-2 .dm-chip{background:var(--tp-white);color:var(--tp-ink);font-weight:700;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+#s10-2 .dm-mq.r .dm-chip{background:none;color:var(--tp-ink);box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.28)}
+/* 성과 카드: 기간 줄을 브랜드 바로 밑으로 */
+#res .fx-mc{display:flex;flex-direction:column;align-items:flex-start}#res .fx-mc .mp{order:0}#res .fx-mc .mf{order:1;margin-top:8px;font-weight:700}#res .fx-mc .mv{order:2;margin-top:4px}
+#l36 .fx-i img[src*="bali-duo"],#l36 .fx-i img[src*="bali-chat"]{border-radius:0;box-shadow:none;background:none}

@@ -346,7 +346,7 @@ sections:
     - k: tight
       ln:
       - t: 제 이야기를 잠깐 해 볼게요.
-        c: s18 m
+        c: s26 w8
     - ln:
       - t: 창업 3~4개월 차,<br>운좋게 당시 하던<br>컨설팅 사업이 잘되면서<br>직장인 때 못 벌던 돈을<br><b>한 달에</b> 벌게 되었어요.
         c: s16 sl
@@ -359,12 +359,13 @@ sections:
     - ln:
       - t: 수십 명의 대기자가 있었지만,<br>더 이상 받을 수가 없었어요.
         c: s20 w8
-    - img1:
-        src: /assets/oneday/m/er-iv.jpg
-        alt: 응급실에서 수액을 맞던 날
     - ln:
       - t: <em class="a">결국 번아웃이<br>오기 직전,</em>
         c: s26 w8
+    - img1:
+        src: /assets/oneday/m/er-iv.jpg
+        alt: 응급실에서 수액을 맞던 날
+        cap: 그 무렵, 응급실에서
     - ln:
       - t: 일을 도와줄 직원을 채용하고<br>업무를 하나씩 넘기기 시작했어요.
         c: s16 sl
@@ -475,7 +476,7 @@ sections:
   id: s11
   pad: lg
   fields:
-    head: 그리고 수십 억대부터<br>수백 억 회사 <em>대표님들이<br>직접 찾아오는 회사</em>가<br>되었습니다.
+    head: 그리고 수십 억대부터<br>수백 억 회사 대표님들이<br>직접 찾아오고, 소개해 주는<br><em>입소문 나는 회사</em>가<br>되었습니다.
     rows:
     - dir: l
       logos:
@@ -546,10 +547,10 @@ sections:
       - t: 말 한마디로 홈페이지를 수정했어요.
         c: s18
     - img1:
-        src: /assets/oneday/m/bali-photo.jpg
-        alt: 발리 비치클럽 수영장과 바다
+        src: /assets/oneday/m/bali-duo.png
+        alt: 발리 비치클럽 수영장과 빌라에서 노트북으로 일하는 모습
     - img1:
-        src: /assets/oneday/m/bali-chat.jpg
+        src: /assets/oneday/m/bali-chat.png
         alt: 텔레그램으로 비서 봇에게 홈페이지 후기 업로드를 맡긴 실제 대화
         cap: 발리에서 보낸 실제 대화
     - k: mt48
@@ -562,7 +563,7 @@ sections:
       - t: 저만 된 게 아니에요.
         c: s18 m
     - ln:
-      - t: 같은 공식으로 AI 직원에게 일을 넘긴<br><em class="a">1인 대표님들도 그랬어요.</em>
+      - t: 같은 공식을 배운<br><em class="a">1인 대표님들도 그랬어요.</em>
         c: s20 w8
 - pattern: t-case2
   bg: warm
@@ -571,8 +572,8 @@ sections:
   fields:
     items:
     - lab: 1인 이커머스 대표님
-      pre: 직원 없이 혼자 쇼핑몰을 돌리던
-      main: 워크숍 12일 만에<br>재고·주문·CS·SNS를<br>스스로 넘겼습니다
+      pre: 직원 없이 혼자 쇼핑몰을 돌리던 대표님도
+      main: 워크숍 12일 만에<br>재고·주문·CS·SNS를<br>AI 직원에게 넘겼습니다
       vid: /assets/oneday/m/review-portrin-720.mp4
       poster: /assets/oneday/m/review-portrin-720-poster.jpg
       ctl: 1
