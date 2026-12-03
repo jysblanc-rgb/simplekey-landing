@@ -293,7 +293,7 @@
 /* 12/03 로고 4줄: 작게·높이 같게·양 끝 흐리게 사라짐(지영님 12:08) */
 #s11 .fm-mqs{gap:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
 #s11 .fm-trk{gap:28px;animation-duration:60s}#s11 .fm-mq:nth-child(2) .fm-trk{animation-duration:52s}#s11 .fm-mq:nth-child(3) .fm-trk{animation-duration:66s}#s11 .fm-mq:nth-child(4) .fm-trk{animation-duration:56s}
-#s11 .fm-lg{height:26px}#s11 .fm-lg img{height:22px!important;max-height:22px;width:auto;max-width:92px;object-fit:contain}
+
 /* 12/03 s10-2 끝: 가는 세로선 이음(기준표 B8, 부품 crs77) + 「회사 성장의 치트키,」 작게 */
 #s10-2 .dm-tail::before{content:"";display:block;width:1px;height:52px;background:currentColor;opacity:.35;margin:0 auto 34px}
 #s10-2 .dm-tl{font-size:var(--t-sub,18px);opacity:.8;margin-bottom:6px}
@@ -308,3 +308,6 @@
 #svc .fr-r.tight+.fr-r,#m15 .fr-r.tight+.fr-r{margin-top:14px}
 /* 12/03 핵심 3 「밖에서도 말로 일 시키는 대표」 대비(지영님 c029ca48) */
 #m15 .duo .ln.s20{background:#fff!important;color:var(--tp-ink)!important}#m15 .duo .ln.s20 b{color:var(--accent)}
+
+/* 12/03 로고 벽: 우리 웹사이트 로고만, 흰 칩에 같은 크기로 감싸 흐르게(레퍼런스 클래스101 cl1s6, 지영님 13:12) */
+#s11 .fm-trk{gap:10px}#s11 .fm-lg{flex:none;width:104px;height:48px;padding:9px 12px;box-sizing:border-box;border-radius:10px;background:#fff;display:grid;place-items:center}#s11 .fm-lg img{max-width:80px!important;max-height:28px!important;width:auto;height:auto;object-fit:contain}
