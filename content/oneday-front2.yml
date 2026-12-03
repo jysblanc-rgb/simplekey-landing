@@ -516,8 +516,15 @@ sections:
     rows:
     - k: tight
       ln:
-      - t: 연 매출 200억대 뷰티 커머스 대표님은<br>지인 대표님들께 직접 심플키를 소개해 주셨어요
-        c: s18 w8
+      - t: 대표님이 대표님을 데려옵니다
+        c: s18 m
+    - k: tight
+      ln:
+      - t: 연 매출 200억대 뷰티 커머스<br>대표님 한 분의 소개로
+        c: s20 w8
+    - ln:
+      - t: <em class="a">4곳 넘는 회사</em>가<br>심플키와 계약했어요
+        c: s26 w9
     - k: tight
       ln:
       - t: 글로비언트 박진식 대표님
@@ -574,10 +581,9 @@ sections:
     items:
     - lab: 1인 이커머스 대표님
       pre: 직원 없이 혼자 쇼핑몰을 돌리던 대표님도
-      main: 워크숍 12일 만에<br>재고·주문·CS·SNS를<br>AI 직원에게 넘겼습니다
+      main: 워크숍 12일 만에<br>발주·재고관리·CS·인스타 운영을<br>AI 직원에게 넘겼습니다
       vid: /assets/oneday/m/review-portrin-720.mp4
       poster: /assets/oneday/m/review-portrin-720-poster.jpg
-      ctl: 1
       alt: 1인 이커머스 대표님 미팅 영상 후기
       z:
       - 이게 없었으면<br><b>사업을 하고 있을까</b>
@@ -634,20 +640,6 @@ sections:
     - ln:
       - t: 시행착오는 제가 다 겪었어요.<br>대표님은 <b>딱 하루만</b> 비우시면 됩니다.
         c: s16 m
-    - k: mt48 tight
-      ln:
-      - t: 하루는 이렇게 진행돼요
-        c: s18 m
-    - stp:
-      - sn: 오전
-        st: 넘길 일 고르기
-        sd: 대표님만 붙잡고 있던 일 중에서
-      - sn: 오후
-        st: 내 AI 직원 세팅
-        sd: 코딩 없이 내 회사 일로
-      - sn: 끝
-        st: 첫 자동 업무 완성
-        sd: 다음 날 아침부터 돌아가게
     - vl: 1
     - k: tight
       ln:
@@ -769,11 +761,11 @@ sections:
         - 언제 어디서나 말로 지시
     - k: mt48 tight shotlab
       ln:
-      - t: 교육회사 운영 대표님 · 원데이 참가
+      - t: 기업 교육 운영사 대표님 · 원데이 참가
         c: s13 m
     - shots:
       - img: /assets/oneday/m/k8-voice-cut.png
-        alt: 교육회사 운영 대표님 카톡 후기
+        alt: 기업 교육 운영사 대표님 카톡 후기
         q: 이동하면서도 오디오로<br><b>언제든 편하게 일을 시킬 수 있다니</b>
     - ln:
       - t: 클래스에서 모든 방법을<br>알려드릴게요
@@ -907,7 +899,7 @@ sections:
         c: s18 w8 a
       chk:
         ci:
-        - 1인 기업부터 직원 10명 회사까지,<br>내가 빠지면 멈추는 대표님
+        - 1인 기업부터 직원 10명 회사까지,<br>내가 빠지면 모든 게 멈추는 대표님
         - AI를 써 봤지만<br>내 일은 줄지 않았던 대표님
         - 직원에게 맡겼다가<br>결국 다시 하게 되는 대표님
     - k: fitbox no
