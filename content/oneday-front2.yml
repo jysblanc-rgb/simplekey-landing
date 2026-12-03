@@ -167,6 +167,9 @@ sections:
       img: /assets/oneday/m/k8-voice2.jpg
       alt: AI 교육 참가 대표님 카톡 후기
       dash: 1
+      z:
+      - 클로드 코워크로는 보고서 같은<br>단순 사무 업무만 처리했는데
+      - 텔레그램으로 업무를 지시할 수 있는 게<br><b>진짜 혁명</b>이에요
 - pattern: t-case2
   bg: dark
   id: s5-3
