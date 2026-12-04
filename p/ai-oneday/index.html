@@ -3684,5 +3684,6 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
 <script>(function(){var bar=document.getElementById('odSticky'),first=document.querySelector('main section'),ap=document.getElementById('apply');if(!bar||!first||!ap||!('IntersectionObserver' in window))return;var past=false,at=false;function u(){bar.hidden=!(past&&!at);document.body.classList.toggle('od-has-sticky',!bar.hidden)}new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(first);new IntersectionObserver(function(e){at=e[0].isIntersecting;u()},{threshold:0.05}).observe(ap)})();</script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-od-cta=eb-pay]');if(a&&window.fbq)fbq('track','InitiateCheckout',{content_name:'group-oneday-earlybird',value:770000,currency:'KRW',source:'eb'})});</script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-od-cta=eb],[data-od-cta=price],[data-od-cta=sticky-eb]');if(a&&window.fbq)fbq('trackCustom','ApplyScroll',{source:a.getAttribute('data-od-cta')})});</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-od-cta=faq-kakao]');if(a&&window.fbq)fbq('track','Contact',{source:'oneday-faq'})});</script>
 </body>
 </html>
