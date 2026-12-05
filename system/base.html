@@ -65,7 +65,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 Cal("init", "10min", {origin:"https://app.cal.com"});
 // 주소창 UTM을 예약으로 전달 (cal.com 인라인 임베드는 호스트 UTM을 자동 전달하지 않음. 메인 index.html과 동일 방식)
 var calCfg = {layout:"month_view"};
-(function(){ var q = new URLSearchParams(location.search); ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){ var v = q.get(k); if(v) calCfg[k] = v; }); })();
+(function(){
+      // 주소창 utm 을 sessionStorage(od_utm, 상세페이지와 같은 칸)에 저장해, 다른 페이지로 옮겨 가도 예약에 넘긴다
+      var KEYS = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"], saved = {};
+      try { saved = JSON.parse(sessionStorage.getItem("od_utm") || "{}"); } catch (e) {}
+      var q = new URLSearchParams(location.search);
+      KEYS.concat(["fbclid"]).forEach(function(k){ var v = q.get(k); if (v) saved[k] = v; });
+      try { sessionStorage.setItem("od_utm", JSON.stringify(saved)); } catch (e) {}
+      KEYS.forEach(function(k){ if (saved[k]) calCfg[k] = saved[k]; });
+    })();
 Cal.ns["10min"]("inline", {elementOrSelector:"#cal-embed", config:calCfg, calLink:"simplekey/10min"});
 Cal.ns["10min"]("ui", {styles:{branding:{brandColor:"#E87200"}},hideEventTypeDetails:false,layout:"month_view"});
 </script>

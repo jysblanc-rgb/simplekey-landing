@@ -2783,6 +2783,25 @@ body{margin:0}
 .skp .fr-dots{display:none!important}
 .skp .dotm,.skp .dotm i{text-emphasis:none!important;-webkit-text-emphasis:none!important}
 #yt .ytw{max-width:358px;margin:0 auto;text-align:center}#yt .yt-pill{display:inline-block;margin:0 0 14px;padding:5px 14px;border-radius:999px;background:#FF0033;color:#fff;font-size:13px;font-weight:800;letter-spacing:.08em}#yt .yt-h{margin:0;font-size:26px;line-height:1.4;font-weight:500;color:#231815}#yt .yt-h b{font-weight:800}#yt .yt-sub{margin:12px 0 24px;font-size:16px;color:#6E5D48}#yt .yt-sub b{color:#E87200}#yt .yt-card{position:relative;display:block;width:100%;padding:0;border:0;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.18)}#yt .yt-card img,#yt .yt-card iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}#yt .yt-play{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;}#yt .yt-cap{margin:14px 0 0;font-size:16px;font-weight:700;line-height:1.5;color:#231815}#yt .yt-ch{display:flex;align-items:center;gap:10px;margin:0 0 12px;text-align:left}#yt .yt-av{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;object-fit:cover}#yt .yt-cn{display:flex;flex-direction:column;line-height:1.35}#yt .yt-cn b{font-size:15px;color:#231815}#yt .yt-cn span{font-size:13px;color:#6E5D48}#yt .yt-cn em{font-style:normal;font-weight:800;color:#E87200}#apply .od-apply.card{padding:26px 20px 22px!important;border-radius:20px}#apply .od-apply-name{margin:0 0 18px;font-size:18px;font-weight:800;line-height:1.4}#apply .od-apply-label{margin:0 0 10px}#apply .od-dates-pick{display:grid;gap:10px;margin-bottom:18px}#apply .od-dates-pick>*{padding:14px 16px!important;border-radius:14px}#apply .od-apply-price{padding:14px 0;border-top:1px solid #EBE3D8;border-bottom:1px solid #EBE3D8}#apply .od-apply-facts{margin:14px 0}#apply .od-apply-deadline{margin:14px 0 12px;padding:10px;border-radius:10px;text-align:center}#apply .od-pay{display:block;width:100%;padding:18px 0!important;font-size:18px;border-radius:999px}#apply .od-apply-hint{margin:10px 0 14px;text-align:center}#apply .od-kakao{display:block;padding:14px 0!important;text-align:center;border-radius:999px}#apply .container-narrow{padding:0 16px}
+/* 얼리버드 하나로 (2026-12-05) : 날짜·99만 카드는 숨기고 얼리버드 상자만 */
+#apply.eb-only .od-apply.card[data-od-apply]{display:none}
+#apply .ebx-d{margin:0 0 12px;font-size:13px;color:#C9BBAE}
+#apply .ebx-kakao{display:block;margin-top:14px;font-size:15px;font-weight:700;color:#C9BBAE;text-decoration:underline;text-underline-offset:3px}
+.od-aside .ebx{margin:0}
+
+/* 월 단위 가격이 가장 크게 (2026-12-05) */
+#apply .ebx-p{font-size:15px}#apply .ebx-p .ebx-m{display:block;font-size:44px;line-height:1.1;font-weight:900;color:#fff;letter-spacing:-.03em}#apply .ebx-p small{margin-top:6px}
+.mbar .p{font-size:28px;line-height:1.1}
+.r.pay .pm{text-align:right}.r.pay .pm b{display:block;font-size:1.1em;font-weight:900;white-space:nowrap}.r.pay .pm small{display:block;font-size:.72em;font-weight:600;opacity:.75}
+#apply .od-apply-price{display:flex;flex-direction:column}
+#apply .od-apply-price .row.inst{order:1;display:flex;justify-content:space-between;align-items:baseline;padding:6px 0}
+#apply .od-apply-price .row.inst span{font-size:14px;color:#6E6259}
+#apply .od-apply-price .row.inst b{font-size:36px;line-height:1.1;font-weight:900;color:#E87200;letter-spacing:-.03em}
+#apply .od-apply-price .row.now{order:2;display:flex;justify-content:space-between;align-items:baseline}
+#apply .od-apply-price .row.now span,#apply .od-apply-price .row.now strong{font-size:13px;font-weight:600;color:#6E6259}
+#apply .od-apply-price .row:not(.inst):not(.now){order:3;display:flex;justify-content:space-between}
+#apply .od-apply-price .row:not(.inst):not(.now) span,#apply .od-apply-price .row:not(.inst):not(.now) s{font-size:12px;color:#8C7D72}
+
 #svc .s2 .st.ov{padding-top:64px!important;background:linear-gradient(180deg,rgba(23,16,13,0) 0%,rgba(23,16,13,.9) 32%,rgba(23,16,13,.97) 60%)!important}
 #odSticky{position:fixed;left:0;right:0;bottom:0;z-index:90}#odSticky[hidden]{display:none!important}.mbar{display:flex;align-items:center;gap:12px;max-width:640px;margin:0 auto;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#231815;box-shadow:0 -6px 20px rgba(0,0,0,.25)}.mbar .l{flex:1;min-width:0}.mbar .t{margin:0;font-size:13px;color:#C9BBAE;font-weight:600}.mbar .p{margin:2px 0 0;font-size:20px;font-weight:900;color:#fff;letter-spacing:-.02em}.mbar .p s{font-size:13px;color:#8C7D72;font-weight:600;margin-right:6px}.mbar a{flex:none;padding:15px 22px;border-radius:999px;background:#E87200;color:#fff;font-size:17px;font-weight:900;text-decoration:none}body.od-has-sticky{padding-bottom:84px}
 #apply .ebx{margin:0 0 16px;padding:22px 20px;border-radius:20px;background:#231815;color:#fff;text-align:center}#apply .ebx-t{margin:0;font-size:14px;font-weight:800;color:#E87200}#apply .ebx-p{margin:6px 0 14px;font-size:30px;font-weight:900}#apply .ebx-p s{font-size:15px;color:#8C7D72;font-weight:600;margin-right:6px}#apply .ebx-p small{display:block;font-size:14px;color:#C9BBAE;font-weight:600}#apply .ebx-btn{display:block;padding:17px 0;border-radius:999px;background:#E87200;color:#fff;font-size:18px;font-weight:900;text-decoration:none}#apply .ebx-n{margin:10px 0 0;font-size:13px;color:#C9BBAE}
@@ -2829,7 +2848,7 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
 <div class="tp t-eb tp-c"><div class="tw">
 <span class="eb-pill">첫 공식 기수 오픈 특별 할인</span>
 <span class="eb-gift" aria-hidden="true">🎁</span>
-<h2 class="eb-h">선착순 2명 마감</h2>
+<h2 class="eb-h">선착순 2명 · 남은 자리 2</h2>
 <div class="eb-card">
 <div class="eb-lad"><div class="eb-row"><span class="k">정가</span><span class="v">1,200,000원</span></div><div class="eb-row"><span class="k">1기 오픈가</span><span class="v">990,000원</span></div></div>
 <div class="eb-now"><span class="k">얼리버드 할인가</span><span class="v">770,000<small>원</small></span><span class="eb-bd">36%</span></div>
@@ -2838,7 +2857,7 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
 <p class="eb-plus-h">여기에</p>
 <div class="eb-plus"><div class="eb-pi">위임 마스터 스킬팩 3종</div><div class="eb-pi">수석 비서 지침서 원본</div><div class="eb-pi">끝난 뒤 2주 카카오톡 Q&amp;A</div></div>
 <p class="eb-plus-t">까지 <em>모두 포함</em></p>
-<a class="eb-btn" href="#apply" data-btn="eb" data-od-cta="eb">선착순 2명 마감 →</a>
+<a class="eb-btn" href="#apply" data-btn="eb" data-od-cta="eb">얼리버드로 신청하기 →</a>
 </div></div>
 
 </section>
@@ -3602,18 +3621,18 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
 <div class="r x"><span>반복 업무에 쓴 내 시간</span><span>480시간</span></div>
 <div class="loss"><p class="lk">매년 그냥 나가는 돈</p><p class="lv">8,400만 원</p><p class="lt">+ 내 시간 480시간</p></div>
 <div class="arr2"><i class="dn"></i><span>AI 직원에게 넘기면</span></div>
-<div class="r pay"><span>AI 위임 클래스 <em>1회</em></span><span>99만 원</span></div>
+<div class="r pay"><span>AI 위임 클래스 <em>1회</em></span><span class="pm"><b>월 64,167원</b><small>12개월 · 총 77만 원 <s>정가 99만</s></small></span></div>
 <div class="gain"><p class="gk">ROAS</p><p class="gv">8,000%</p><p class="gt">일주일이면 수업료를 뽑아요</p><p class="gs">8,400만 원 ÷ 52주 = 주 약 160만 원</p></div>
 <div class="bc"></div><p class="ty">*** 감사합니다 ***</p>
 </div><p class="grow">직원 1명 기준이 이 정도예요.<b>AI 직원은 무제한으로<br>채용이 가능하다는 사실!</b></p>
-<div class="card"><span class="pp">12개월 할부</span><p class="t">한 번에 내지 않아도 돼요</p><p class="big"><small>월 </small>82,500<small>원</small></p><p class="f">990,000원 ÷ 12개월</p></div><p class="grow g3">직원 한 명 월급의<b>단 3%도 안 되는 비용으로</b><span class="go">지금 바로 시작하세요</span></p>
+<div class="card"><span class="pp">12개월 할부</span><p class="t">한 번에 내지 않아도 돼요</p><p class="big"><small>월 </small>64,167<small>원</small></p><p class="f">770,000원 ÷ 12개월 · <s>정가 990,000원</s></p></div><p class="grow g3">직원 한 명 월급의<b>단 3%도 안 되는 비용으로</b><span class="go">지금 바로 시작하세요</span></p>
 <a class="btn" href="#apply" data-od-cta="price">날짜 고르고 결제하기 →</a></div></section>
-<section id="apply" class="sec bg-warm2 pad-lg" data-pattern="od-apply">
+<section id="apply" class="sec bg-warm2 pad-lg eb-only" data-pattern="od-apply">
 <!-- 그룹 원데이 · 진행 방식·가격(신청 카드): 받는 방식·날짜 선택·남은 자리·값·할부·시간·정원·장소·마감·결제하기·카톡 상담.
      값은 /assets/oneday/config.json 에서 읽는다(oneday.js). 데스크톱에서는 이 카드가 오른쪽 따라오는 카드로도 한 번 더 나온다 -->
 <div class="container-narrow">
   <h2 class="sec-title">진행 방식·가격</h2>
-  <div class="ebx"><p class="ebx-t">얼리버드 · 선착순 2명</p><p class="ebx-p"><s>99만</s>77만 원 <small>월 64,167원</small></p><a class="ebx-btn" href="https://www.latpeed.com/products/QK5qT/pay?theme=dark" data-od-cta="eb-pay">얼리버드로 결제하기</a><p class="ebx-n">참석 날짜는 결제 화면에서 고르세요</p></div><div class="od-apply card" data-od-apply="main">
+  <div class="ebx"><p class="ebx-t">선착순 2명 · 남은 자리 2</p><p class="ebx-p"><b class="ebx-m">월 64,167원</b><small>12개월 할부 · 총 77만 원 (정가 99만)</small></p><p class="ebx-n ebx-d">참석 날짜는 결제 화면에서 12/12·12/19 중 고르세요</p><a class="ebx-btn" href="https://www.latpeed.com/products/QK5qT/pay?theme=dark" data-od-cta="eb-pay">얼리버드로 신청하기 →</a><a class="ebx-kakao" href="#" data-od-kakao="eb-box" rel="noopener">망설여지면 카톡으로 물어보기</a></div><div class="od-apply card" data-od-apply="main">
     <p class="od-apply-name">대표를 위한 AI 위임 클래스 (ft. 클로드코드)</p>
     <div class="od-type" data-od-type hidden></div>
     <div data-od-pane="group">
@@ -3675,13 +3694,13 @@ if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es)
   <div style="margin-top:4px">Copyright © 2026 심플키. All rights reserved.</div>
 </footer>
 
-<div class="od-sticky" id="odSticky" hidden><div class="mbar"><div class="l"><p class="t">얼리버드 · 선착순 2명</p><p class="p"><s>99만</s>77만 원</p></div><a href="#apply" data-od-cta="sticky-eb">1초 신청하기</a></div><span hidden data-od-sticky-price></span><span hidden data-od-sticky-seats></span></div>
+<div class="od-sticky" id="odSticky" hidden><div class="mbar"><div class="l"><p class="t">얼리버드 · 선착순 2명</p><p class="p">월 64,167원</p></div><a href="#apply" data-od-cta="sticky-eb">1초 신청하기</a></div><span hidden data-od-sticky-price></span><span hidden data-od-sticky-seats></span></div>
 
 <script>window.SK_PRODUCT={"key": "oneday", "content": "group-oneday", "id": "oneday", "event_prefix": "Oneday", "config": "/assets/oneday/config.json"};</script>
 <script src="/assets/oneday/oneday.js" defer></script>
 <script>(function(){function t(){var c=document.querySelectorAll('[data-od-apply]');for(var i=0;i<c.length;i++){var p=c[i].querySelector('[data-od-pay]'),h=c[i].querySelector('[data-od-hint]');if(!p||!h)continue;if(p.disabled){h.textContent='날짜를 먼저 골라 주세요';h.style.display='block'}else{h.style.display='none'}}}setInterval(t,300);window.addEventListener('pageshow',t)})();</script>
 <script>document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('[data-yt]');if(!c)return;c.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+c.dataset.yt+'?autoplay=1&playsinline=1&rel=0&modestbranding=1&fs=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';if(window.fbq)fbq('trackCustom','OnedayYoutubePlay',{video:c.dataset.yt})});</script>
 <script>(function(){var bar=document.getElementById('odSticky'),first=document.querySelector('main section'),ap=document.getElementById('apply');if(!bar||!first||!ap||!('IntersectionObserver' in window))return;var past=false,at=false;function u(){bar.hidden=!(past&&!at);document.body.classList.toggle('od-has-sticky',!bar.hidden)}new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(first);new IntersectionObserver(function(e){at=e[0].isIntersecting;u()},{threshold:0.05}).observe(ap)})();</script>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-od-cta=eb-pay]');if(a&&window.fbq)fbq('track','InitiateCheckout',{content_name:'group-oneday-earlybird',value:770000,currency:'KRW',source:'eb'})});</script>
+
 </body>
 </html>

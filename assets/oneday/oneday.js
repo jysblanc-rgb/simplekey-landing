@@ -51,7 +51,16 @@
       return u.toString();
     } catch (e) { return url; }
   }
-  function kakaoUrl() { var c = state.cfg; return (isMobile() ? c.kakao_url : (c.kakao_url_pc || c.kakao_url)) || ""; }
+  function kakaoUrl() { var c = state.cfg; var u = (isMobile() ? c.kakao_url : (c.kakao_url_pc || c.kakao_url)) || ""; return u ? withParams(u) : ""; }
+  /* 밖으로 나가는 모든 링크(래피드·카톡·simplekey.kr 홈·상담)에 주소창 utm 을 붙인다. #·메일·전화는 제외 */
+  function setupOutbound() {
+    $all("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href") || "";
+      if (!h || h.charAt(0) === "#" || /^(mailto:|tel:|javascript:)/i.test(h)) return;
+      if (!(/^https?:\/\//i.test(h) || h.charAt(0) === "/")) return;
+      a.setAttribute("href", withParams(h));
+    });
+  }
 
   /* ---------- 날짜 상태 ---------- */
   function sessionState(s) {
@@ -184,7 +193,8 @@
 
   /* ---------- 데스크톱 오른쪽 따라오는 카드: 아래쪽 신청 카드를 그대로 베껴 넣는다 ---------- */
   function setupAside() {
-    var aside = $("#odAside"), src = $('[data-od-apply="main"]');
+    var aside = $("#odAside"), src = $('[data-od-apply="main"]'), eb = $(".ebx");
+    if (aside && eb) { aside.appendChild(eb.cloneNode(true)); return; } /* 얼리버드 상자만 쓰는 판 */
     if (!aside || !src) return;
     var copy = src.cloneNode(true);
     copy.dataset.odApply = "aside";
@@ -236,6 +246,18 @@
     });
   }
 
+  /* ---------- 얼리버드 결제하기: 추적을 보낸 뒤 250ms 기다렸다가 래피드로 이동 (페이지 닫힘으로 추적이 끊기지 않게) ---------- */
+  function setupEarlybird() {
+    $all("[data-od-cta=eb-pay]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        track("track", "InitiateCheckout", { content_name: CONTENT + "-earlybird", content_ids: [PID + "-earlybird"], value: 770000, currency: "KRW", source: "eb" });
+        var url = withParams(a.href);
+        setTimeout(function () { location.href = url; }, 250);
+      });
+    });
+  }
+
   function init() {
     passParams();
     setupVideos();
@@ -249,6 +271,8 @@
         track("track", "ViewContent", { content_name: CONTENT, content_ids: [PID], value: cfg.price_now, currency: "KRW" });
         if (!cfg.sessions || !cfg.sessions.length) { setupOpenSale(); return; }
         setupAside();
+        setupOutbound();
+        setupEarlybird();
         $all("[data-od-apply]").forEach(function (card) {
           setupType(card);
           var pay = $("[data-od-pay]", card); if (pay) pay.addEventListener("click", onPay);
