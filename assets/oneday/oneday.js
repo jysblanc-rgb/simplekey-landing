@@ -225,7 +225,7 @@
     var bar = $("#odSticky"), hero = $("#top"), apply = $("#apply");
     if (!bar || !hero || !apply || !("IntersectionObserver" in window)) return;
     var pastHero = false, atApply = false;
-    function upd() { bar.hidden = !(pastHero && !atApply); document.body.classList.toggle("od-has-sticky", !bar.hidden); }
+    function upd() { bar.hidden = false; document.body.classList.toggle("od-has-sticky", !bar.hidden); }
     new IntersectionObserver(function (es) { pastHero = !es[0].isIntersecting; upd(); }).observe(hero);
     new IntersectionObserver(function (es) { atApply = es[0].isIntersecting; upd(); }, { threshold: 0.05 }).observe(apply);
   }
@@ -248,10 +248,10 @@
 
   /* ---------- 얼리버드 결제하기: 추적을 보낸 뒤 250ms 기다렸다가 래피드로 이동 (페이지 닫힘으로 추적이 끊기지 않게) ---------- */
   function setupEarlybird() {
-    $all("[data-od-cta=eb-pay]").forEach(function (a) {
+    $all("[data-od-cta=eb-pay],[data-od-direct]").forEach(function (a) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
-        track("track", "InitiateCheckout", { content_name: CONTENT + "-earlybird", content_ids: [PID + "-earlybird"], value: 770000, currency: "KRW", source: "eb" });
+        track("track", "InitiateCheckout", { content_name: CONTENT + "-earlybird", content_ids: [PID + "-earlybird"], value: 770000, currency: "KRW", source: a.getAttribute("data-od-cta") === "eb-pay" ? "eb" : a.getAttribute("data-od-cta") });
         var url = withParams(a.href);
         setTimeout(function () { location.href = url; }, 250);
       });
