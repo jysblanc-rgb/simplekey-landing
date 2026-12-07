@@ -259,12 +259,13 @@
   }
 
   /* ---------- 구획 도달·머문 시간·클릭 자리·이탈 지점 추적 (2026-12-07) ----------
+     구획은 순서 번호가 아니라 구획 고유 id 로 센다(순서를 바꿔도 이름이 안 바뀐다. section_idx 는 그 시점 위치 참고값).
      개인정보 없음: 구획 번호·구획 이름·초·자리 이름만 보낸다.
      GA4(구글 태그 G-EPJTL1TF4X, GTM 경유)는 이벤트 이름 안에 값을 넣어 보내 맞춤 정의 없이도 이름별 건수·value 합으로 읽는다.
-       od_v_<번호>_<구획>  구획에 처음 도달(건수 = 도달 방문)
-       od_t_<번호>_<구획>  그 구획에 머문 초(value = 초, 페이지를 떠날 때 한 번)
+       od_v_<구획id>  구획에 처음 도달(건수 = 도달 방문)
+       od_t_<구획id>  그 구획에 머문 초(value = 초, 페이지를 떠날 때 한 번)
        od_c_<자리>         버튼·링크 클릭(자리 이름)
-       od_x_<번호>_<구획>  마지막으로 본 구획(떠나는 순간 화면 가운데 구획)
+       od_x_<구획id>  마지막으로 본 구획(떠나는 순간 화면 가운데 구획)
      메타 픽셀은 OnedaySectionView / OnedaySectionTime / OnedayClick / OnedayExit 로 같은 값을 파라미터와 함께 보낸다. */
   function slug(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, ""); }
   function gaSend(name, params) {
@@ -274,14 +275,13 @@
     } catch (e) {}
     try { (window.__odEvents = window.__odEvents || []).push({ kind: "ga", name: name.slice(0, 40), params: params, at: Date.now() }); } catch (e) {}
   }
-  function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function setupSectionTracking() {
     var secs = $all("main.od-main > section, footer.od-footer");
     if (!secs.length || !("IntersectionObserver" in window)) return;
     var info = secs.map(function (el, i) { return { el: el, idx: i + 1, id: slug(el.id) || ("sec" + (i + 1)), seen: false, inview: false, sec: 0 }; });
     var byEl = new Map(); info.forEach(function (x) { byEl.set(x.el, x); });
     var maxIdx = 0, started = Date.now(), exitSent = false;
-    function nm(x) { return pad2(x.idx) + "_" + x.id; }
+    function nm(x) { return x.id; }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         var x = byEl.get(en.target); if (!x) return;
