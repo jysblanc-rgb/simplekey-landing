@@ -258,8 +258,94 @@
     });
   }
 
+  /* ---------- 구획 도달·머문 시간·클릭 자리·이탈 지점 추적 (2026-12-07) ----------
+     개인정보 없음: 구획 번호·구획 이름·초·자리 이름만 보낸다.
+     GA4(구글 태그 G-EPJTL1TF4X, GTM 경유)는 이벤트 이름 안에 값을 넣어 보내 맞춤 정의 없이도 이름별 건수·value 합으로 읽는다.
+       od_v_<번호>_<구획>  구획에 처음 도달(건수 = 도달 방문)
+       od_t_<번호>_<구획>  그 구획에 머문 초(value = 초, 페이지를 떠날 때 한 번)
+       od_c_<자리>         버튼·링크 클릭(자리 이름)
+       od_x_<번호>_<구획>  마지막으로 본 구획(떠나는 순간 화면 가운데 구획)
+     메타 픽셀은 OnedaySectionView / OnedaySectionTime / OnedayClick / OnedayExit 로 같은 값을 파라미터와 함께 보낸다. */
+  function slug(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, ""); }
+  function gaSend(name, params) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      (function () { window.dataLayer.push(arguments); })("event", name.slice(0, 40), params);
+    } catch (e) {}
+    try { (window.__odEvents = window.__odEvents || []).push({ kind: "ga", name: name.slice(0, 40), params: params, at: Date.now() }); } catch (e) {}
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function setupSectionTracking() {
+    var secs = $all("main.od-main > section, footer.od-footer");
+    if (!secs.length || !("IntersectionObserver" in window)) return;
+    var info = secs.map(function (el, i) { return { el: el, idx: i + 1, id: slug(el.id) || ("sec" + (i + 1)), seen: false, inview: false, sec: 0 }; });
+    var byEl = new Map(); info.forEach(function (x) { byEl.set(x.el, x); });
+    var maxIdx = 0, started = Date.now(), exitSent = false;
+    function nm(x) { return pad2(x.idx) + "_" + x.id; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var x = byEl.get(en.target); if (!x) return;
+        x.inview = en.isIntersecting && (en.intersectionRatio >= 0.25 || en.intersectionRect.height >= window.innerHeight * 0.4);
+        if (x.inview && !x.seen) {
+          x.seen = true; if (x.idx > maxIdx) maxIdx = x.idx;
+          gaSend("od_v_" + nm(x), { section_idx: x.idx, section_id: x.id, page: PID });
+          try { if (typeof fbq === "function") fbq("trackCustom", EV + "SectionView", { section_idx: x.idx, section_id: x.id }); } catch (e) {}
+        }
+      });
+    }, { threshold: [0, 0.1, 0.25, 0.4, 0.6, 1] });
+    info.forEach(function (x) { io.observe(x.el); });
+    setInterval(function () {
+      if (document.visibilityState !== "visible") return;
+      info.forEach(function (x) { if (x.inview) x.sec += 1; });
+    }, 1000);
+    function currentSection() {
+      var mid = window.innerHeight / 2, best = null;
+      info.forEach(function (x) { var r = x.el.getBoundingClientRect(); if (r.top <= mid && r.bottom >= mid) best = x; });
+      if (best) return best;
+      var seen = info.filter(function (x) { return x.seen; });
+      return seen.length ? seen[seen.length - 1] : null;
+    }
+    function flush() {
+      var last = currentSection();
+      info.forEach(function (x) {
+        if (x.sec > 0) {
+          gaSend("od_t_" + nm(x), { section_idx: x.idx, section_id: x.id, value: x.sec, page: PID });
+          try { if (typeof fbq === "function") fbq("trackCustom", EV + "SectionTime", { section_idx: x.idx, section_id: x.id, seconds: x.sec }); } catch (e) {}
+          x.sec = 0;
+        }
+      });
+      if (!exitSent && last) {
+        exitSent = true;
+        var total = Math.round((Date.now() - started) / 1000);
+        gaSend("od_x_" + nm(last), { section_idx: last.idx, section_id: last.id, max_idx: maxIdx, value: total, page: PID });
+        try { if (typeof fbq === "function") fbq("trackCustom", EV + "Exit", { last_idx: last.idx, last_id: last.id, max_idx: maxIdx, seconds: total }); } catch (e) {}
+      }
+    }
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") flush(); });
+    window.addEventListener("pagehide", flush);
+    window.__odFlush = flush;
+    /* 클릭 자리: 버튼·링크 어디를 눌렀나(자리 이름만) */
+    document.addEventListener("click", function (e) {
+      var t = e.target && e.target.closest ? e.target.closest("a,button,summary,[data-od-cta],[data-od-kakao],[data-od-pay]") : null;
+      if (!t) return;
+      var slot = t.getAttribute("data-od-cta") || t.getAttribute("data-od-kakao") || (t.hasAttribute("data-od-pay") ? "pay" : "") || t.getAttribute("data-btn") || "";
+      var kind = t.hasAttribute("data-od-kakao") ? "kakao" : t.hasAttribute("data-od-pay") ? "pay" : t.hasAttribute("data-od-cta") ? "cta" : t.tagName === "A" ? "link" : "button";
+      if (!slot) {
+        if (t.tagName === "A") {
+          var h = t.getAttribute("href") || "";
+          try { var u = new URL(h, location.href); slot = u.origin === location.origin ? (u.hash ? "hash_" + u.hash.slice(1) : "path_" + u.pathname) : u.hostname + u.pathname; } catch (er) { slot = "link"; }
+        } else slot = t.id || t.className || t.tagName;
+      }
+      slot = slug(slot).slice(0, 26) || "x";
+      var sec = t.closest("main.od-main > section, footer.od-footer"), x = sec ? byEl.get(sec) : null;
+      gaSend("od_c_" + slot, { slot: slot, kind: kind, section_idx: x ? x.idx : 0, section_id: x ? x.id : "outside", page: PID });
+      try { if (typeof fbq === "function") fbq("trackCustom", EV + "Click", { slot: slot, kind: kind, section_idx: x ? x.idx : 0, section_id: x ? x.id : "outside" }); } catch (er) {}
+    }, true);
+  }
+
   function init() {
     passParams();
+    setupSectionTracking();
     setupVideos();
     $all("[data-od-cta]").forEach(function (a) {
       a.addEventListener("click", function () { track("trackCustom", EV + "ApplyClick", { source: a.dataset.odCta }); });
