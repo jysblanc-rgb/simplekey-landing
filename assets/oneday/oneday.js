@@ -268,12 +268,31 @@
        od_x_<구획id>  마지막으로 본 구획(떠나는 순간 화면 가운데 구획)
      메타 픽셀은 OnedaySectionView / OnedaySectionTime / OnedayClick / OnedayExit 로 같은 값을 파라미터와 함께 보낸다. */
   function slug(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, ""); }
-  function gaSend(name, params) {
+  var GA_ID = "G-EPJTL1TF4X";
+  function cookie(n) { var m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
+  /* GTM 컨테이너에는 od_ 이벤트를 GA4 로 넘기는 태그가 없어서(2026-12-07 실측: dataLayer 로는 page_view·user_engagement 만 나감),
+     같은 GA4 속성(G-EPJTL1TF4X)으로 구글 태그가 쓰는 수집 주소에 직접 보낸다. 고객 식별은 구글 태그가 이미 만든 _ga 쿠키 값만 쓴다(새 식별자 없음). */
+  function gaDirect(name, params) {
     try {
-      window.dataLayer = window.dataLayer || [];
-      (function () { window.dataLayer.push(arguments); })("event", name.slice(0, 40), params);
+      var ga = cookie("_ga").split("."); if (ga.length < 4) return;
+      var cid = ga[2] + "." + ga[3];
+      var sm = cookie("_ga_" + GA_ID.slice(2)).match(/GS1\.1\.(\d+)|GS2\.1\.s(\d+)/);
+      var sid = sm ? (sm[1] || sm[2]) : "";
+      var q = ["v=2", "tid=" + GA_ID, "cid=" + encodeURIComponent(cid), "en=" + encodeURIComponent(name), "dl=" + encodeURIComponent(location.href), "dt=" + encodeURIComponent(document.title), "ul=" + encodeURIComponent(navigator.language || "ko"), "_et=1"];
+      if (sid) { q.push("sid=" + sid, "sct=1", "seg=1"); }
+      Object.keys(params).forEach(function (k) {
+        var v = params[k]; if (v === undefined || v === null) return;
+        q.push((typeof v === "number" ? "epn." : "ep.") + encodeURIComponent(k) + "=" + encodeURIComponent(v));
+      });
+      var url = "https://www.google-analytics.com/g/collect?" + q.join("&");
+      if (!(navigator.sendBeacon && navigator.sendBeacon(url, ""))) fetch(url, { method: "POST", keepalive: true, mode: "no-cors" });
     } catch (e) {}
-    try { (window.__odEvents = window.__odEvents || []).push({ kind: "ga", name: name.slice(0, 40), params: params, at: Date.now() }); } catch (e) {}
+  }
+  function gaSend(name, params) {
+    name = name.slice(0, 40);
+    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, params)); } catch (e) {}
+    gaDirect(name, params);
+    try { (window.__odEvents = window.__odEvents || []).push({ kind: "ga", name: name, params: params, at: Date.now() }); } catch (e) {}
   }
   function setupSectionTracking() {
     var secs = $all("main.od-main > section, footer.od-footer");
