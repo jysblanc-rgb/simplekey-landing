@@ -102,14 +102,14 @@
     var pay = $("[data-od-pay]", card), hint = $("[data-od-hint]", card), dl = $("[data-od-deadline]", card), cur = current(), open = anyOpen();
     if (!pay) return;
     if (!pay.dataset.label) { pay.dataset.label = pay.textContent; if (hint) hint.dataset.pick = hint.textContent; }
-    if (dl) dl.textContent = cur ? "결제 마감 " + cur.deadline_label : cfg.sessions.map(function (s) { return short(s.label) + " 회차 " + s.deadline_label; }).join(" · ") + "까지 결제";
+    if (dl) dl.textContent = cur ? "결제 마감 " + cur.deadline_label : cfg.sessions.map(function (s) { return short(s.label) + " 회차 " + s.deadline_label; }).join(", ") + "까지 결제";
     pay.classList.toggle("od-waitlist", !open);
     if (!open) { pay.disabled = !kakaoUrl(); pay.textContent = "다음 기수 알림 받기"; if (hint) hint.textContent = "1기 신청이 마감되었습니다"; return; }
     pay.textContent = pay.dataset.label;
     if (!cur) { pay.disabled = true; if (hint) hint.textContent = hint.dataset.pick; return; }
     if (!cur.pay_url) { pay.disabled = true; if (hint) hint.textContent = "결제 화면 연결 전입니다 (미리보기)"; return; }
     pay.disabled = false;
-    if (hint) hint.textContent = cur.label + " " + (cur.time || "") + " · 결제는 래피드 결제 화면에서 진행됩니다";
+    if (hint) hint.textContent = cur.label + " " + (cur.time || "") + ", 결제는 래피드 결제 화면에서 진행됩니다";
   }
 
   function render() {
@@ -119,7 +119,7 @@
     var bar = $("#odSticky");
     if (bar) {
       $("[data-od-sticky-price]", bar).textContent = "1기 " + man(state.cfg.price_now);
-      $("[data-od-sticky-seats]", bar).textContent = state.cfg.sessions.map(function (s) { var st = sessionState(s); return short(s.label) + " " + (st.open ? "남은 자리 " + st.left : "마감"); }).join(" · ");
+      $("[data-od-sticky-seats]", bar).textContent = state.cfg.sessions.map(function (s) { var st = sessionState(s); return short(s.label) + " " + (st.open ? "남은 자리 " + st.left : "마감"); }).join(", ");
     }
   }
 
