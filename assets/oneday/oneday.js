@@ -272,9 +272,10 @@
   function cookie(n) { var m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
   /* GTM 컨테이너에는 od_ 이벤트를 GA4 로 넘기는 태그가 없어서(2026-12-07 실측: dataLayer 로는 page_view·user_engagement 만 나감),
      같은 GA4 속성(G-EPJTL1TF4X)으로 구글 태그가 쓰는 수집 주소에 직접 보낸다. 고객 식별은 구글 태그가 이미 만든 _ga 쿠키 값만 쓴다(새 식별자 없음). */
-  function gaDirect(name, params) {
+  function gaDirect(name, params, tries) {
     try {
-      var ga = cookie("_ga").split("."); if (ga.length < 4) return;
+      var ga = cookie("_ga").split(".");
+      if (ga.length < 4) { if ((tries || 0) < 8) setTimeout(function () { gaDirect(name, params, (tries || 0) + 1); }, 700); return; } /* 첫 방문은 쿠키가 잠시 뒤에 생긴다 */
       var cid = ga[2] + "." + ga[3];
       var sm = cookie("_ga_" + GA_ID.slice(2)).match(/GS1\.1\.(\d+)|GS2\.1\.s(\d+)/);
       var sid = sm ? (sm[1] || sm[2]) : "";
