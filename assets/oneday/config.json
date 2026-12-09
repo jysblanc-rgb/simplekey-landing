@@ -1,9 +1,9 @@
 {
-  "_설명": "그룹 원데이 신청 영역의 값. 이 파일만 고치면 페이지에 바로 반영된다(빌드 필요 없음). sold = 그 날짜에 결제 완료된 사람 수. pay_url = 래피드 결제 주소(비어 있으면 결제 버튼이 잠긴다). kakao_url = 카카오톡 채널 상담 주소. kakao_url = 휴대폰용(채팅 바로 열림), kakao_url_pc = PC용(채널 홈). time_label·place = 신청 카드의 시간·장소 줄. sessions[].short = 하단바·카운트다운에 쓰는 짧은 날짜. seats_left = 남은 자리(하단 띠 「선착순 N자리」). pay_url_earlybird = 하단바 회차 고르기에서 넘어가는 결제 주소.",
-  "updated": "2026-12-09 14:40 (세스 seth-ad-system: 12/12 회차 삭제, 회차·마감·남은 자리 한 곳 기준)",
+  "_설명": "그룹 원데이 신청 영역의 값. 이 파일만 고치면 페이지에 바로 반영된다(빌드 필요 없음). sold = 그 날짜에 결제 완료된 사람 수. pay_url = 래피드 결제 주소(비어 있으면 결제 버튼이 잠긴다). kakao_url = 카카오톡 채널 상담 주소. kakao_url = 휴대폰용(채팅 바로 열림), kakao_url_pc = PC용(채널 홈). time_label·place = 신청 카드의 시간·장소 줄. sessions[].short = 하단바·카운트다운에 쓰는 짧은 날짜. earlybird = 얼리버드 블록(마감·가격·결제 주소·남은 자리).",
+  "updated": "2026-12-09 15:05 세스 seth-ad-system: 회차 12/19·1/9·1/23(래피드 XiESp), 얼리버드 블록 분리",
   "product": "대표를 위한 AI 위임 클래스 (ft. 클로드코드)",
   "price_was": 1200000,
-  "price_now": 770000,
+  "price_now": 990000,
   "installment_months": 12,
   "capacity": 5,
   "time_label": "오전 10시 ~ 오후 5시",
@@ -17,7 +17,7 @@
       "deadline": "2026-12-17T23:59:59+09:00",
       "deadline_label": "12/17(목) 밤",
       "sold": 0,
-      "pay_url": "https://www.latpeed.com/products/QK5qT/pay?theme=dark"
+      "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark"
     },
     {
       "id": "0109",
@@ -27,7 +27,7 @@
       "deadline": "2027-01-07T23:59:59+09:00",
       "deadline_label": "1/7(목) 밤",
       "sold": 0,
-      "pay_url": "https://www.latpeed.com/products/QK5qT/pay?theme=dark"
+      "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark"
     },
     {
       "id": "0123",
@@ -37,7 +37,7 @@
       "deadline": "2027-01-21T23:59:59+09:00",
       "deadline_label": "1/21(목) 밤",
       "sold": 0,
-      "pay_url": "https://www.latpeed.com/products/QK5qT/pay?theme=dark"
+      "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark"
     }
   ],
   "kakao_url": "https://pf.kakao.com/_NxjnPxj/chat",
@@ -51,7 +51,14 @@
     "pay_url": "",
     "use_kakao": true
   },
-  "pay_url_earlybird": "https://www.latpeed.com/products/QK5qT/pay?theme=dark",
-  "seats_left": 2,
-  "seats_note": "래피드 QK5qT 수량 한도 7 - 결제 5 = 2 (12/09 14:3x 공개 페이지 실측). 결제가 늘면 이 값만 고친다."
+  "pay_url": "https://www.latpeed.com/products/XiESp/pay?theme=dark",
+  "earlybird": {
+    "session": "1219",
+    "deadline": "2026-12-12T23:59:00+09:00",
+    "deadline_label": "12/12(토) 23:59",
+    "price": 770000,
+    "pay_url": "https://www.latpeed.com/products/QK5qT/pay?theme=dark",
+    "seats_left": 2,
+    "_설명": "얼리버드 77만(래피드 QK5qT, 선착순). deadline이 지나면 페이지가 얼리버드 구획·선착순 띠·카운트다운을 내리고 99만(XiESp)으로 바뀐다. seats_left = 래피드 QK5qT 수량 한도 7 - 결제 5(12/09 14:36 실측), 결제가 늘면 이 값만 고친다. 근거 = 그룹 원데이 결정 원장 18행(12/09 10:56)·54행(12/03 13:58)"
+  }
 }
