@@ -110,6 +110,9 @@ def build_page(yml_path):
     data = yaml.safe_load(pathlib.Path(yml_path).read_text(encoding="utf-8"))
     page = data.get("page", {})
     slug = page.get("slug") or pathlib.Path(yml_path).stem
+    if page.get("skip_build"):   # skip_build: true = 출력 파일을 손으로 관리 중(예: 리다이렉트). 자동 조립이 덮어쓰지 않게 건너뛴다
+        print(f"  · {yml_path} 건너뜀 (skip_build)")
+        return
     out_dir = ROOT / page.get("out", f"p/{slug}")
     if not str(out_dir.resolve()).startswith(str(ROOT.resolve()) + "/"):
         sys.exit(f"[빌드 실패] 출력 경로가 저장소 바깥: {out_dir}")
