@@ -28,7 +28,9 @@ jobs:
       - name: 픽셀·GTM 전수 가드 (라이브 루트 포함 · 하나라도 없으면 발행 중단)
         run: |
           set -e
-          for f in index.html $(find p -name index.html 2>/dev/null); do
+          # 조립 페이지 = content/*.yml 이 만드는 <slug>/index.html (12/15 /p/ 제거). p/ 폴더는 옛 주소 이동 파일만 있어 추적 코드를 넣지 않는다(sk-redirect 표시로 건너뜀)
+          for f in index.html $(find . -mindepth 2 -maxdepth 2 -name index.html -not -path "./p/*" -not -path "./about/*" -not -path "./contact/*" -not -path "./review/*" -not -path "./assets/*" -not -path "./.git/*"); do
+            if grep -q 'name="sk-redirect"' "$f"; then echo "· 이동 파일 건너뜀: $f"; continue; fi
             grep -q "647144813979261" "$f" || { echo "❌ Meta Pixel 누락: $f"; exit 1; }
             grep -q "GTM-WX8R8ZB" "$f" || { echo "❌ GTM 누락: $f"; exit 1; }
             echo "✓ $f"
@@ -37,6 +39,6 @@ jobs:
         run: |
           git config user.name "simplekey-builder"
           git config user.email "ceo@simplekey.kr"
-          git add p/
+          git add -A -- . ':!p'
           git diff --cached --quiet || git commit -m "build: 상세페이지 자동 조립 (content 변경 반영)"
           git push

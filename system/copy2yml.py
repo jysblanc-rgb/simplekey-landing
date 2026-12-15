@@ -240,7 +240,7 @@ def main():
     ap.add_argument("--head", help="page 칸과 맨 뒤에 붙일 구획(신청 카드·하단 바)이 든 yml")
     ap.add_argument("--answers", help="개요표 답 파일. 「## 웹 설정」 절에서 머리 파일·products.yml·config.json 을 먼저 만든다(system/product_init.py)")
     ap.add_argument("--out", help="비우면 content/<주소>.yml")
-    ap.add_argument("--slug", help="페이지 주소 /p/<slug>/ (머리 파일 값보다 먼저)")
+    ap.add_argument("--slug", help="페이지 주소 /<slug>/ (머리 파일 값보다 먼저)")
     a = ap.parse_args()
     if a.answers:
         sys.path.insert(0, str(Path(__file__).parent)); import product_init

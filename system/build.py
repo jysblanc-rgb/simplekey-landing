@@ -10,7 +10,7 @@
   content/<페이지>.yml  = 카피 + 섹션 선택 (대표·비개발자 편집 영역)
   system/patterns/*.html = 섹션 패턴 템플릿 (13섹션 × A/B/C variant)
   system/base.html       = 페이지 스켈레톤 (Pixel·GTM·SEO·cal — 보호 영역)
-  출력 = p/<slug>/index.html
+  출력 = <slug>/index.html (주소 simplekey.kr/<slug>/, 옛 /p/<slug>/ 는 리다이렉트)
 
 안전 장치: 빌드 후 Meta Pixel(647144813979261)·GTM(GTM-WX8R8ZB) 존재를 기계 검증.
 하나라도 없으면 빌드 실패(exit 1) — 파일을 쓰지 않는다.
@@ -25,6 +25,8 @@ PATTERNS = SYSTEM / "patterns"
 CONTENT = ROOT / "content"
 
 PIXEL_ID = "647144813979261"
+# 페이지 주소(slug)로 쓰면 안 되는 이름 = 사이트 뼈대 폴더
+RESERVED_SLUGS = {"p", "assets", "system", "content", "about", "contact", "review", "biz", ".github"}
 GTM_ID = "GTM-WX8R8ZB"
 
 # ---------- 미니 템플릿 엔진 (mustache 부분집합) ----------
@@ -113,7 +115,10 @@ def build_page(yml_path):
     if page.get("skip_build"):   # skip_build: true = 출력 파일을 손으로 관리 중(예: 리다이렉트). 자동 조립이 덮어쓰지 않게 건너뛴다
         print(f"  · {yml_path} 건너뜀 (skip_build)")
         return
-    out_dir = ROOT / page.get("out", f"p/{slug}")
+    # 주소 = simplekey.kr/<slug>/ (12/15 /p/ 제거. 옛 /p/<slug>/ 는 p/ 폴더의 리다이렉트 파일이 새 주소로 보낸다)
+    if slug in RESERVED_SLUGS:
+        sys.exit(f"[빌드 실패] 주소 「{slug}」는 사이트 폴더 이름과 겹쳐요. 다른 slug를 쓰세요: {sorted(RESERVED_SLUGS)}")
+    out_dir = ROOT / page.get("out", slug)
     if not str(out_dir.resolve()).startswith(str(ROOT.resolve()) + "/"):
         sys.exit(f"[빌드 실패] 출력 경로가 저장소 바깥: {out_dir}")
 
@@ -145,7 +150,7 @@ def build_page(yml_path):
     if not re.fullmatch(r"base(-[a-z0-9]+)?\.html", base_name) or not (SYSTEM / base_name).exists():
         sys.exit(f"[빌드 실패] 스켈레톤 없음 또는 이름 규칙 위반: {base_name}")
     base = (SYSTEM / base_name).read_text(encoding="utf-8")
-    canonical = page.get("canonical", f"https://simplekey.kr/p/{slug}/")
+    canonical = page.get("canonical", f"https://simplekey.kr/{slug}/")
     if page.get("unconfirmed") and not page.get("noindex", True):   # 그림 줄처럼 화면 표시가 없는 「확인 전」도 발행을 막는다
         sys.exit(f"[빌드 멈춤] {slug}: 공개 빌드인데 카피 판에 「확인 전」 줄이 {len(page['unconfirmed'])}개 남아 있어요 (카피 판 줄 번호)\n  · " + " / ".join(str(x) for x in page["unconfirmed"]))
     TOKEN = "⟦확인 전⟧"

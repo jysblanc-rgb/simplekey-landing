@@ -5,7 +5,7 @@ page:
   nav_cta: 결제하기
   title: 대표를 위한 AI 위임 클래스 (ft. 클로드코드) · 심플키
   description: 내 일을 넘겨받는 AI 직원을 내 손으로 세우는 하루. 1기 모집! 12월 12일(토) · 12월 19일(토) 오전 10시~오후 5시
-  canonical: https://simplekey.kr/p/oneday/
+  canonical: https://simplekey.kr/oneday/
   sections_from: oneday.yml
   extra_css:
     - /system/oneday-rc.css

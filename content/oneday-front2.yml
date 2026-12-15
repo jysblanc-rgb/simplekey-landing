@@ -1121,7 +1121,7 @@ sections:
         c: s13 m
     - btn:
         bt: 날짜 고르고 결제하기 →
-        bh: /p/oneday/#apply
+        bh: /oneday/#apply
         bid: apply
     - k: mt48
       ln:
