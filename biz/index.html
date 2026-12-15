@@ -179,6 +179,17 @@ a{color:inherit}
 .inst-nums div{background:var(--brown);border-radius:14px;padding:16px 14px;color:#e8ddd6;font-size:14px;line-height:1.45}
 .inst-nums b{display:block;color:var(--orange);font-size:26px;font-weight:800}
 
+
+/* 교육·워크숍 후기 */
+.rvs{max-width:1080px;margin:52px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.rv{background:#fff;border:1px solid var(--g200);border-radius:18px;padding:30px 28px;display:flex;flex-direction:column}
+.rv q{quotes:none;font-size:18px;font-weight:700;line-height:1.6;color:var(--ink);flex:1}
+.rv q::before{content:"“";display:block;color:var(--orange);font-size:44px;font-weight:800;line-height:.8;margin-bottom:8px}
+.rv .who{margin-top:18px;padding-top:14px;border-top:1px solid var(--g200);display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--text)}
+.rv .who b{background:var(--brown);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+.rv .who i{font-style:normal;background:var(--orange-tint);color:#B85A00;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+@media(max-width:820px){.rvs{grid-template-columns:1fr}.rv q{font-size:17px}}
+
 /* FAQ */
 .faq{max-width:820px;margin:48px auto 0}
 .faq details{background:#fff;border:1px solid var(--g200);border-radius:14px;margin-bottom:12px}
@@ -192,6 +203,7 @@ a{color:inherit}
 .final{background:var(--brown);color:#fff;text-align:center;padding:110px 24px}
 .final h2{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.35;letter-spacing:-1px}
 .final h2 b{color:var(--orange)}
+.pdf-note{margin-top:28px;color:#bcaca3;font-size:15px}
 .final .sub{margin-top:16px;color:#cfc2b9;font-size:clamp(16px,2vw,19px)}
 .ways{max-width:920px;margin:48px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
 .way{display:block;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:24px 22px;transition:.2s}
@@ -256,7 +268,7 @@ a{color:inherit}
   <p class="sub">2022년부터 <b>중소기업 150곳+</b>의 일을 넘길 수 있게 설계해 온 방식 그대로,<br class="pc"> 우리 회사 일을 다시 짜서 AI에게 넘기는 법을 가르칩니다.</p>
   <div class="btns">
     <a class="btn btn-main" href="#contact" data-ev="biz_hero_cta">출강 상담 신청하기</a>
-    <a class="btn btn-line" href="/biz/simplekey-ai-delegation.pdf" target="_blank" rel="noopener" data-ev="biz_pdf">교육 안내서 받기 (PDF)</a>
+    <a class="btn btn-line" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_pdf_kakao">교육 안내서 받기 (카톡)</a>
   </div>
   <div class="hero-stats">
     <div><b>150<em>곳+</em></b><span>함께 일을 설계한 중소기업</span></div>
@@ -377,7 +389,18 @@ a{color:inherit}
   </div>
 </section>
 
-<!-- 9. 후기 자리: 지영님 컨펌 뒤에만 넣는다 (후보는 스레드 보고에). 컨펌 전엔 화면에 안 나옴 -->
+<!-- 9. 후기: 매출 성과 말고 「교육·워크숍을 받아 보니 어땠나」 말만 골랐다 (출처 = 볼트 「0 후기·포트폴리오 표 (정본)」, 모두 지영님 확정 또는 계약서 공개 동의분. 표기는 메인 페이지 카톡 후기처럼 업종으로) -->
+<section class="sec bg-cream" id="reviews">
+  <span class="eyebrow-d">REVIEW</span>
+  <h2 class="sec-title">교육·컨설팅을 받은 분들이<br>직접 남긴 말</h2>
+  <p class="sec-sub">기능을 배우는 시간이 아니라, 우리 회사 일에 바로 적용하는 시간이었다는 말이 가장 많아요.</p>
+  <div class="rvs">
+    <div class="rv"><q>심플키 교육을 들으면서 단순히 기능만 배우는 게 아니라, 실무에서 어떻게 활용해야 효율적인지에 대해 많이 배울 수 있었던 시간이었습니다.</q><div class="who"><b>피부과 · 30인+</b><i>직원 교육</i></div></div>
+    <div class="rv"><q>진짜 핵심은 "툴이 아니라 시스템"이라는 걸 느꼈어요.</q><div class="who"><b>건기식 브랜드</b><i>업무 시스템 컨설팅</i></div></div>
+    <div class="rv"><q>어떻게 어디서부터 해야하는건지 감이 안오고 너무 막막했습니다. 오늘 심플키만나고 4시간만에 해결이 되었습니다..</q><div class="who"><b>마케팅 회사</b><i>AI 교육</i></div></div>
+    <div class="rv"><q>가장 큰 변화… 전직원 비즈니스 흐름 공유로 회사의 방향성 인지도 UP</q><div class="who"><b>제조공장</b><i>업무 시스템 컨설팅</i></div></div>
+  </div>
+</section>
 
 <!-- 10. 자주 묻는 질문 (근거: 계획 문서 9번 칸 · 팸플릿 하단) -->
 <section class="sec">
@@ -401,7 +424,7 @@ a{color:inherit}
     <a class="way" href="tel:01064418768" data-ev="biz_tel"><span class="k">전화</span><div class="t">010-6441-8768</div><div class="d">심플키 대표 서지영</div></a>
     <a class="way" href="mailto:ceo@simplekey.kr?subject=%5B%EC%B6%9C%EA%B0%95%20%EB%AC%B8%EC%9D%98%5D%20AI%20%EC%9C%84%EC%9E%84%EC%9D%98%20%EA%B8%B0%EC%88%A0" data-ev="biz_mail"><span class="k">메일</span><div class="t">ceo@simplekey.kr</div><div class="d">회사명·대상·인원·희망 시기를 적어 주세요</div></a>
   </div>
-  <div class="btns"><a class="btn btn-line" href="/biz/simplekey-ai-delegation.pdf" target="_blank" rel="noopener" data-ev="biz_pdf_bottom">교육 안내서 받기 (PDF)</a></div>
+  <p class="pdf-note">교육 안내서(PDF)는 카톡으로 문의를 남겨 주시면 보내드려요.</p>
 </section>
 
 <footer class="foot">
