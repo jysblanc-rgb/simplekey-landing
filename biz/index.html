@@ -12,8 +12,7 @@
 <meta property="og:image" content="https://simplekey.kr/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://simplekey.kr/biz/">
-<!-- 초안: 지영님 OK 전까지 검색 비노출. OK 뒤 index, follow 로 바꾸고 sitemap.xml 에 /biz/ 추가 -->
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="index, follow">
 <!-- Meta Pixel (simplekey.kr · 647144813979261) — 수동 삭제 금지 -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -157,6 +156,28 @@ a{color:inherit}
 .cat .meta{margin-top:14px;padding-top:12px;border-top:1px solid var(--g200);font-size:14px;color:var(--g700)}
 .cat .meta b{color:var(--ink)}
 .cat.main{border:2px solid var(--orange)}
+
+
+/* 프로그램 (생각정리클래스 교육 형식 꼴) */
+.tc{text-align:center}
+.tc-lead{color:var(--text);font-size:17px}
+.tc-btn{display:inline-block;margin-top:16px;border:1.5px solid var(--g300);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:11px 26px;border-radius:999px}
+.tc-btn:hover{border-color:var(--orange);color:var(--orange)}
+.tc-h{margin-top:72px;font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.5;color:var(--ink)}
+.tc-h b{color:var(--orange);font-weight:800}
+.tc-row{max-width:1000px;margin:64px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.tc-row.four{max-width:1080px;grid-template-columns:repeat(4,1fr);gap:28px}
+.tc-ic svg{width:76px;height:76px;fill:none;stroke:var(--brown);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.tc-col h3{margin-top:22px;font-size:19px;font-weight:800;line-height:1.45}
+.tc-col h3 span{display:block;color:var(--orange);font-size:15px;margin-bottom:2px}
+.tc-col ul{list-style:none;margin-top:14px}
+.tc-col li{color:var(--text);font-size:15.5px;line-height:1.9}
+.tc-sub{margin-top:72px;font-size:18px;color:var(--ink)}
+.tc-sub b{color:var(--orange)}
+.tc-mini{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tc-mini span{border:1px solid var(--g300);border-radius:999px;padding:9px 18px;font-size:15px;font-weight:600;color:var(--ink)}
+.tc-note{margin-top:40px;color:var(--muted);font-size:14.5px}
+@media(max-width:820px){.tc-row,.tc-row.four{grid-template-columns:1fr 1fr;gap:40px 16px}.tc-h{margin-top:56px}}
 
 /* 진행 절차 */
 .steps{max-width:1000px;margin:52px auto 0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
@@ -337,21 +358,19 @@ a{color:inherit}
   <p class="form-note"><b>오프라인 진행 (3~6시간)</b> · 시간과 구성은 협의. 사전 인터뷰로 팀별·회사별 맞춤 커리큘럼을 짜고, 사내에서 쓸 수 있는 AI에 맞춰 실습 방식을 정합니다.</p>
 </section>
 
-<!-- 6. 할 수 있는 교육 (근거: 계획 문서 5번 칸, D26 「해 본 것만」. 세 편 밖 4개 카드는 팸플릿 커리큘럼 줄에서 뽑은 단독 주제 — 지영님 확인 필요) -->
-<section class="sec bg-cream" id="programs">
-  <span class="eyebrow-d">PROGRAMS</span>
-  <h2 class="sec-title">이런 교육을 할 수 있어요</h2>
-  <p class="sec-sub">회사 상황에 맞춰 한 주제만 떼어 특강으로, 또는 묶어서 하루 과정으로 짤 수 있어요.</p>
-  <div class="cats">
-    <div class="cat main"><span class="tag">대표·사장님</span><h3>AI 위임의 기술 · 대표편</h3><p>사장이 없어도 돌아가는 회사 만들기</p><div class="meta"><b>남는 것</b> 위임 목록 · 30일 위임 로드맵</div></div>
-    <div class="cat main"><span class="tag">팀장·경영진</span><h3>AI 위임의 기술 · 팀장편</h3><p>팀 일을 AI에게 넘기는 법</p><div class="meta"><b>남는 것</b> 팀 위임 설계도</div></div>
-    <div class="cat main"><span class="tag">팀 단위</span><h3>AI 위임의 기술 · 실무자편</h3><p>하루 4시간 반복 업무 삭제하기</p><div class="meta"><b>남는 것</b> 팀 업무 지도 · 팀 공용 AI 스킬</div></div>
-    <div class="cat"><span class="tag">대표·직원</span><h3>나만의 AI 비서 만들기</h3><p>내 일을 대신하는 AI 비서를 직접 세팅해 봅니다.</p><div class="meta"><b>남는 것</b> 바로 쓰는 AI 비서</div></div>
-    <div class="cat"><span class="tag">팀 단위</span><h3>병목 찾기 워크숍</h3><p>팀 일을 꺼내 놓고 어디서 막히는지 함께 찾습니다.</p><div class="meta"><b>남는 것</b> 병목 목록 · 넘길 곳</div></div>
-    <div class="cat"><span class="tag">대표·실무자</span><h3>업무 매뉴얼 만들기</h3><p>머릿속에만 있던 일을 남에게 넘길 수 있는 매뉴얼로.</p><div class="meta"><b>남는 것</b> 업무 매뉴얼</div></div>
-    <div class="cat"><span class="tag">실무자</span><h3>반복 업무 AI 자동화</h3><p>매일 하는 반복 업무를 골라 AI에게 넘겨 봅니다.</p><div class="meta"><b>남는 것</b> 넘긴 업무 목록</div></div>
-    <div class="cat" style="background:var(--brown);border-color:var(--brown)"><span class="tag">맞춤</span><h3 style="color:#fff">우리 회사 맞춤 과정</h3><p style="color:#cfc2b9">사전 인터뷰로 팀 상황을 듣고 주제와 시간을 같이 정해요.</p><div class="meta" style="border-color:rgba(255,255,255,.16);color:#cfc2b9"><b style="color:#fff">시간</b> 2시간 특강 · 3시간 · 하루</div></div>
+<!-- 6. 2시간 특강 (12/15 지영님: 위 세 편은 그대로, 이 칸만 복주환 생각정리클래스 출강요청 「교육 형식」 꼴로. 가운데 제목 + 아이콘 칸(아이콘 · 굵은 이름 · 짧은 줄) + 위에 맞춤 교육 한 줄·안내서 버튼.
+     주제 근거 = 팸플릿 D27 커리큘럼 줄에서 떼어 낸 단독 주제, 시간 = 계획 문서 2시간 특강) -->
+<section class="sec tc bg-cream" id="programs">
+  <p class="tc-lead">기관·회사에 필요한 주제를 골라 맞춤형 교육을 진행합니다.</p>
+  <a class="tc-btn" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_pdf_kakao">교육 안내서 받기</a>
+  <h2 class="tc-h">한 주제만 떼어<br><b>2시간 특강</b>으로도 진행합니다.</h2>
+  <div class="tc-row four">
+    <div class="tc-col"><div class="tc-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="20" width="36" height="28" rx="8"/><circle cx="25" cy="34" r="3"/><circle cx="39" cy="34" r="3"/><path d="M32 12v8M26 56h12"/></svg></div><h3>나만의 AI 비서 만들기</h3><ul><li>대표·직원</li><li>2시간 특강</li><li>내 일을 대신하는 AI 비서를</li><li>직접 세팅해 봐요</li></ul></div>
+    <div class="tc-col"><div class="tc-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14h44l-16 18v18l-12 6V32z"/></svg></div><h3>병목 찾기 워크숍</h3><ul><li>팀 단위</li><li>2시간 특강</li><li>팀 일을 펼쳐 놓고</li><li>어디서 막히는지 찾아요</li></ul></div>
+    <div class="tc-col"><div class="tc-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h20l10 10v38H18z"/><path d="M38 8v10h10M25 30h16M25 38h16M25 46h10"/></svg></div><h3>업무 매뉴얼 만들기</h3><ul><li>대표·실무자</li><li>2시간 특강</li><li>머릿속 일을 남에게 넘길 수 있는</li><li>매뉴얼로 만들어요</li></ul></div>
+    <div class="tc-col"><div class="tc-ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M48 24a18 18 0 0 0-32-4M16 40a18 18 0 0 0 32 4"/><path d="M14 12v8h8M50 52v-8h-8"/></svg></div><h3>반복 업무 AI 자동화</h3><ul><li>실무자</li><li>2시간 특강</li><li>매일 하는 반복 업무를 골라</li><li>AI에게 넘겨 봐요</li></ul></div>
   </div>
+  <p class="tc-note">오프라인 출강 · 최대 20명 · 위 세 과정과 묶어 하루 과정으로도 짤 수 있어요</p>
 </section>
 
 <!-- 7. 진행 절차 (근거: 제안서 05장, 계획 문서 퍼널) -->
