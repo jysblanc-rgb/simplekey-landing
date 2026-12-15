@@ -16,7 +16,7 @@
 
 1. `content/기존.yml` 복제 → 카피를 새 상품에 맞게 교체.
 2. 섹션 패턴은 옵시디언 「심플키 상세페이지 마스터 섹션 패턴 (피그마 골격·정본)」의 13섹션 A/B/C 기준으로 선택. 고가 컨설팅 디폴트 = hero-a → problem-a → agitate-b → solution-a → trust-a → how-a → proof-a → offer-c → objection-a → urgency-a → cta-a → faq-b → final-a.
-3. `python3 system/build.py` → `p/<slug>/index.html` 생성.
+3. `python3 system/build.py` → `<slug>/index.html` 생성 (주소 simplekey.kr/<slug>/. 옛 /p/<slug>/ 는 p/ 폴더의 리다이렉트 파일이 새 주소로 보냄).
 4. 검토 전 `noindex: true` 유지. 지영님 컨펌 후 false.
 5. `git push` = 발행. 발행 후 Pixel Helper로 픽셀 확인.
 
@@ -43,5 +43,5 @@ app.pagescms.org → GitHub 로그인 → 이 저장소 선택 → 「상세페�
 
 ```
 cd ~/Documents/simplekey-landing && python3 -m http.server 8732
-→ http://localhost:8732/p/consulting/
+→ http://localhost:8732/oneday/
 ```
