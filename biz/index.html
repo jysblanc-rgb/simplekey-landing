@@ -463,15 +463,15 @@ a{color:inherit}
   <form class="rq" id="rq-form" novalidate>
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="rq-grid">
-      <label class="full">회사·기관 이름<em>*</em><input name="company" required maxlength="60" placeholder="예: ○○상공회, ○○주식회사"></label>
-      <label>담당자 이름<em>*</em><input name="name" required maxlength="30"></label>
-      <label>휴대폰<em>*</em><input name="phone" type="tel" required inputmode="tel" pattern="0[0-9\-\s]{8,12}" placeholder="010-0000-0000"></label>
-      <label class="full">이메일<em>*</em><input name="email" type="email" required placeholder="안내서를 받으실 메일"></label>
-      <label>교육 대상<em>*</em><select name="audience" required><option value="">고르기</option><option>대표·사장님</option><option>팀장·리더</option><option>실무 직원</option><option>협회·모임 회원 대표</option><option>기타</option></select></label>
-      <label>예상 인원<em>*</em><input name="headcount" type="number" min="1" max="500" required placeholder="숫자"></label>
-      <label>희망 시기<em>*</em><select name="timing" required><option value="">고르기</option><option>이번 달</option><option>1~2개월 안</option><option>3개월 뒤</option><option>아직 모름</option></select></label>
-      <label>교육 예산<em>*</em><select name="budget" required><option value="">고르기</option><option>확보됨</option><option>견적 보고 정함</option><option>무료·재능기부 희망</option></select></label>
-      <label class="full">문의 내용 (선택)<textarea name="message" rows="3" maxlength="1000" placeholder="교육 목적, 장소, 궁금한 점"></textarea></label>
+      <label class="full"><span class="lb">회사·기관 이름<em>*</em></span><input name="company" required maxlength="60" placeholder="예: ○○상공회, ○○주식회사"></label>
+      <label><span class="lb">담당자 이름<em>*</em></span><input name="name" required maxlength="30"></label>
+      <label><span class="lb">휴대폰<em>*</em></span><input name="phone" type="tel" required inputmode="tel" pattern="0[0-9\-\s]{8,12}" placeholder="010-0000-0000"></label>
+      <label class="full"><span class="lb">이메일<em>*</em></span><input name="email" type="email" required placeholder="안내서를 받으실 메일"></label>
+      <label><span class="lb">교육 대상<em>*</em></span><select name="audience" required><option value="">고르기</option><option>대표·사장님</option><option>팀장·리더</option><option>실무 직원</option><option>협회·모임 회원 대표</option><option>기타</option></select></label>
+      <label><span class="lb">예상 인원<em>*</em></span><input name="headcount" type="number" min="1" max="500" required placeholder="숫자"></label>
+      <label><span class="lb">희망 시기<em>*</em></span><select name="timing" required><option value="">고르기</option><option>이번 달</option><option>1~2개월 안</option><option>3개월 뒤</option><option>아직 모름</option></select></label>
+      <label><span class="lb">교육 예산<em>*</em></span><select name="budget" required><option value="">고르기</option><option>확보됨</option><option>견적 보고 정함</option><option>무료·재능기부 희망</option></select></label>
+      <label class="full"><span class="lb">문의 내용 (선택)</span><textarea name="message" rows="3" maxlength="1000" placeholder="교육 목적, 장소, 궁금한 점"></textarea></label>
     </div>
     <label class="agree"><input type="checkbox" name="agree" value="동의" required> 개인정보 수집·이용에 동의해요 <span>(목적: 교육 상담·견적 안내 · 항목: 회사·이름·휴대폰·이메일 · 보관: 1년 뒤 파기)</span></label>
     <p class="rq-err" id="rq-err" role="alert"></p>
