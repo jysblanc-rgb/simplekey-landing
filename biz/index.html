@@ -269,6 +269,15 @@ a{color:inherit}
 .rq-done .rq-small{margin:14px 0 0;font-size:14px;color:#a89890}
 @media(max-width:820px){.rq{padding:24px 18px}.rq-grid{grid-template-columns:1fr}}
 
+/* 대상별 바로가기: 대표·팀장·실무자가 첫 화면에서 자기 과정을 바로 찾게 (12/16 검수: 대표편이 세 화면 아래라 끌림 약함) */
+.aud{max-width:820px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.aud a{display:block;text-align:left;text-decoration:none;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;font-size:15px;font-weight:700;line-height:1.4;transition:.2s}
+.aud a:hover{border-color:var(--orange);background:rgba(232,114,0,.12)}
+.aud a span{display:block;color:var(--orange);font-size:13px;font-weight:800;margin-bottom:4px}
+.trk{scroll-margin-top:90px}
+@media(max-width:820px){.aud{grid-template-columns:1fr;margin-top:30px}.aud a{padding:12px 16px}}
+/* 카톡 떠 있는 버튼: 요청서 구역에서는 숨김(모바일에서 입력 칸·감사 화면 글자를 가림) */
+.kakao-fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
 /* 바닥글 */
 .foot{background:#1a120f;color:#fff;padding:54px 24px 110px}
 .foot .logo{font-size:18px;font-weight:800;letter-spacing:.5px}
@@ -324,6 +333,11 @@ a{color:inherit}
     <a class="btn btn-main" href="#request" data-req="1" data-ev="biz_hero_cta">출강 요청하기</a>
   </div>
   <p class="note">요청서를 남기시면 대표가 직접 검토하고 카카오톡 채널로 연락드려요</p>
+  <nav class="aud" aria-label="대상별 과정">
+    <a href="#t-ceo" data-ev="biz_aud_ceo"><span>대표·사장님</span>사장이 없어도 돌아가는 회사 만들기 →</a>
+    <a href="#t-lead" data-ev="biz_aud_lead"><span>팀장·리더</span>팀 일을 AI에게 넘기는 법 →</a>
+    <a href="#t-staff" data-ev="biz_aud_staff"><span>실무자·팀</span>하루 4시간 반복 업무 삭제하기 →</a>
+  </nav>
   <div class="hero-stats">
     <div><b>150<em>곳+</em></b><span>함께 일을 설계한 중소기업</span></div>
     <div><b class="txt">패스트캠퍼스</b><span>클로드 AI 비서 강의 강사</span></div>
@@ -370,17 +384,17 @@ a{color:inherit}
   <h2 class="sec-title">누가 듣나요?<br>대상에 맞는 과정을 고르세요</h2>
   <p class="sec-sub">과정마다 주요 커리큘럼은 같고, 대상별로 맞춤화합니다. (협의 후 결정)</p>
   <div class="tracks">
-    <div class="trk">
+    <div class="trk" id="t-ceo">
       <div class="trk-hd"><span class="k">대표편</span><h3>사장이 없어도<br>돌아가는 회사 만들기</h3><span class="who">1~10인 사장님·대표</span></div>
       <ol><li><i>1</i>내 업무 꺼내놓기</li><li><i>2</i>내가 할 일과 넘길 일 가르기</li><li><i>3</i>넘길 일 매뉴얼 작성 실습</li><li><i>4</i>반복 업무 AI한테 맡겨보기</li><li><i>5</i>향후 30일 위임 로드맵 세우기</li></ol>
       <div class="out"><b>교육 산출물</b>위임 목록 · 업무 매뉴얼 · 30일 위임 로드맵</div>
     </div>
-    <div class="trk">
+    <div class="trk" id="t-lead">
       <div class="trk-hd"><span class="k">팀장편</span><h3>팀 일을<br>AI에게 넘기는 법</h3><span class="who">팀장·관리자·경영진</span></div>
       <ol><li><i>1</i>일을 나눴는데 왜 더 바쁠까?</li><li><i>2</i>사람과 AI 역할 나누기</li><li><i>3</i>팀 업무 AI한테 맡겨보기</li><li><i>4</i>AI에게 지시하고 보고받는 팀 규칙</li><li><i>5</i>다음 분기 실천 계획 수립</li></ol>
       <div class="out"><b>교육 산출물</b>팀 위임 설계도 · 다음 분기 실천 계획</div>
     </div>
-    <div class="trk">
+    <div class="trk" id="t-staff">
       <div class="trk-hd"><span class="k">실무자편</span><h3>하루 4시간<br>반복 업무 삭제하기</h3><span class="who">팀 단위 (팀장+팀원)</span></div>
       <ol><li><i>1</i>사전 인터뷰로 우리 팀 맞춤 설계</li><li><i>2</i>팀 일 꺼내놓고 병목 진단</li><li><i>3</i>내가 할 일과 AI 몫 나누기</li><li><i>4</i>내 반복 업무 AI에 넘겨 보기</li><li><i>5</i>팀 표준화와 실천 계획 수립</li></ol>
       <div class="out"><b>교육 산출물</b>팀 업무 지도 · 팀 공용 AI 스킬 · 실천 계획</div>
@@ -557,6 +571,9 @@ var REQUEST_ENDPOINT='https://script.google.com/macros/s/AKfycbxlEPEPRN1NQucUku4
     (window.dataLayer=window.dataLayer||[]).push({event:'biz_request_submit'});
   }
 })();
+/* 요청서 구역이 보이면 카톡 떠 있는 버튼 숨김 */
+(function(){var fab=document.querySelector('.kakao-fab'),c=document.getElementById('contact');if(!fab||!c||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(es){es.forEach(function(e){fab.classList.toggle('hide',e.isIntersecting);});},{threshold:0.05}).observe(c);})();
 /* 버튼 누름을 GTM으로 보냄(전환 확인용). 픽셀 맞춤 이벤트는 문의 버튼만 */
 document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){
   var ev=a.getAttribute('data-ev');(window.dataLayer=window.dataLayer||[]).push({event:'biz_click',biz_button:ev});
