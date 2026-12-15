@@ -420,6 +420,10 @@ a{color:inherit}
 </a>
 
 <script>
+/* 출강 요청서(구글폼). 폼 공개 전엔 빈 칸으로 둬서 「상담 신청」 버튼이 아래 문의 칸(#contact)으로 간다.
+   지영님이 폼을 공개하면 아래 줄에 응답 주소만 넣는다: https://docs.google.com/forms/d/1WWtQDcDUgz-KSQj5zAFdSnqssxtj12MXCBffwhO3fgs/viewform */
+var FORM_URL='';
+if(FORM_URL){document.querySelectorAll('[data-ev=biz_nav_cta],[data-ev=biz_hero_cta]').forEach(function(a){a.href=FORM_URL;a.target='_blank';a.rel='noopener';});}
 /* 버튼 누름을 GTM으로 보냄(전환 확인용). 픽셀 맞춤 이벤트는 문의 버튼만 */
 document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('click',function(){
   var ev=a.getAttribute('data-ev');(window.dataLayer=window.dataLayer||[]).push({event:'biz_click',biz_button:ev});
