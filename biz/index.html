@@ -75,6 +75,12 @@ a{color:inherit}
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:40px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;font-size:18px;padding:18px 34px;border-radius:999px;transition:.2s}
 .btn-main{background:var(--orange);color:#fff;box-shadow:0 14px 34px rgba(232,114,0,.32)}
+.btn-kakao{background:#FEE500;color:#191919;box-shadow:0 14px 34px rgba(254,229,0,.28)}
+.btn-kakao:hover{background:#F5DC00;transform:translateY(-2px)}
+.btn .kk,.cta .kk{width:24px;height:24px;flex:none}
+.nav .cta.cta-kakao{background:#FEE500;color:#191919;display:inline-flex;align-items:center;gap:6px}
+.nav .cta.cta-kakao:hover{background:#F5DC00}
+.nav .cta .kk{width:18px;height:18px}
 .btn-main:hover{background:var(--orange-hover);transform:translateY(-2px)}
 .btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
 .btn-line:hover{border-color:#fff}
@@ -281,18 +287,18 @@ a{color:inherit}
 
 <nav class="nav">
   <a class="logo" href="/">SIMPLE KEY<span class="dot">.</span><small>기업·기관 교육</small></a>
-  <a class="cta" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_nav_cta">출강 문의</a>
+  <a class="cta cta-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_nav_cta"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡 출강 문의</a>
 </nav>
 
 <!-- 1. 첫 화면 (근거: 확정 팸플릿 표지 D27) -->
 <header class="hero">
-  <span class="eyebrow">기업 · 기관 · 단체 AI 교육 출강</span>
-  <p class="lead">대표·사장님 대상 AI 특강,<br><b>강사 찾고 계신가요?</b></p>
+  <span class="eyebrow">대표 · 팀장 · 실무자 대상</span>
+  <p class="lead">기업·기관 AI 교육 출강,<br><b>강사 찾고 계신가요?</b></p>
   <h1>AI 위임의 기술<span class="dot">.</span></h1>
   <div class="bar"></div>
-  <p class="sub">AI 쓰는 법이 아니라, <b>일을 AI에게 넘기는 법</b>.<br>교육이 끝나면 각자 넘길 일 목록을 들고 돌아갑니다.</p>
+  <p class="sub">AI 쓰는 법이 아니라, <b>일을 AI에게 넘기는 법</b>.<br>교육이 끝나면 바로 쓸 결과물을 들고 돌아갑니다.</p>
   <div class="btns">
-    <a class="btn btn-main" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_hero_cta">카톡으로 출강 문의하기</a>
+    <a class="btn btn-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_hero_cta"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡으로 출강 문의하기</a>
   </div>
   <p class="note">문의하시면 교육 안내서(PDF)를 보내드려요</p>
   <div class="hero-stats">
@@ -316,9 +322,9 @@ a{color:inherit}
   <span class="eyebrow-d">PROBLEM</span>
   <h2 class="sec-title">AI 교육은 들었는데,<br>업무가 줄어들지 않습니다</h2>
   <div class="pain">
-    <div><span>01</span>도구 사용법은 배웠는데 다음 날 하던 대로 일해요</div>
-    <div><span>02</span>무슨 일을 AI에게 맡겨야 할지 정하지 못했어요</div>
-    <div><span>03</span>한두 사람만 잘 쓰고 팀의 일하는 방식은 그대로예요</div>
+    <div><span>01</span>직원들이 사용법은 배웠는데, 다음 날 하던 대로 일해요</div>
+    <div><span>02</span>무슨 일을 AI에게 맡길지 못 정한 채 교육이 끝나요</div>
+    <div><span>03</span>한두 사람만 잘 쓰고, 조직의 일하는 방식은 그대로예요</div>
   </div>
   <p class="pain-foot">문제는 도구가 아니라 <b>일을 넘기는 방법</b>입니다.</p>
 </section>
@@ -357,7 +363,7 @@ a{color:inherit}
       <div class="out"><b>교육 산출물</b>팀 업무 지도 · 팀 공용 AI 스킬 · 실천 계획</div>
     </div>
   </div>
-  <div class="midcta"><p>어느 편이 우리 팀에 맞는지 모르겠다면, 인원과 상황만 알려 주세요.</p><a class="btn btn-main" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_mid_curriculum">우리 회사 맞춤 구성 물어보기</a></div>
+  <div class="midcta"><p>어느 과정이 맞을지 모르겠다면, 대상과 인원만 알려 주세요.</p><a class="btn btn-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_mid_curriculum"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>우리 회사 맞춤 구성 물어보기</a></div>
   <p class="form-note"><b>오프라인 진행 (3~6시간)</b> · 시간과 구성은 협의. 사전 인터뷰로 팀별·회사별 맞춤 커리큘럼을 짜고, 사내에서 쓸 수 있는 AI에 맞춰 실습 방식을 정합니다.</p>
 </section>
 
@@ -366,7 +372,7 @@ a{color:inherit}
   <span class="eyebrow-d">PROCESS</span>
   <h2 class="sec-title">문의부터 실천까지, 이렇게 진행해요</h2>
   <div class="steps">
-    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>카톡·전화·메일로 편하게 남겨 주세요. 1영업일 안에 답드려요.</p></div>
+    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>카톡으로 편하게 남겨 주세요. 1영업일 안에 답드려요.</p></div>
     <div class="step"><span class="n">STEP 2</span><h3>사전 인터뷰</h3><p>회사의 AI 환경과 고민을 질문지로 확인해요.</p></div>
     <div class="step"><span class="n">STEP 3</span><h3>맞춤 구성</h3><p>대상·인원·시간에 맞춰 커리큘럼과 실습을 짜요.</p></div>
     <div class="step"><span class="n">STEP 4</span><h3>출강</h3><p>오프라인으로 찾아가 실제로 넘겨 보는 실습까지.</p></div>
@@ -410,7 +416,7 @@ a{color:inherit}
     <div class="rv"><q>어떻게 어디서부터 해야하는건지 감이 안오고 너무 막막했습니다. 오늘 심플키만나고 4시간만에 해결이 되었습니다..</q><div class="who"><b>마케팅 회사</b><i>AI 교육</i></div></div>
     <div class="rv"><q>가장 큰 변화… 전직원 비즈니스 흐름 공유로 회사의 방향성 인지도 UP</q><div class="who"><b>제조공장</b><i>업무 시스템 컨설팅</i></div></div>
   </div>
-  <div class="midcta"><p>우리 직원들에게도 맞을지, 상담에서 먼저 확인해 보세요.</p><a class="btn btn-main" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_mid_review">우리 회사 맞춤 구성 물어보기</a></div>
+  <div class="midcta"><p>우리 직원·회원에게도 맞을지, 상담에서 먼저 확인해 보세요.</p><a class="btn btn-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_mid_review"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>우리 회사 맞춤 구성 물어보기</a></div>
 </section>
 
 <!-- 10. 자주 묻는 질문 (근거: 계획 문서 9번 칸 · 팸플릿 하단) -->
@@ -429,9 +435,9 @@ a{color:inherit}
 
 <!-- 11. 마지막 (근거: 제안서 확정 제목 · 팸플릿 하단 연락처) -->
 <section class="final" id="contact">
-  <h2>우리 팀은 어떤 업무부터<br><b>AI에 맡기면</b> 좋을까요?</h2>
+  <h2>교육 대상과 인원만 알려 주세요.<br><b>맞는 과정</b>을 골라 드릴게요</h2>
   <p class="sub">카톡으로 남겨 주시면 1영업일 안에 답드려요.</p>
-  <div class="btns"><a class="btn btn-main" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_kakao">카톡으로 출강 문의하기</a></div>
+  <div class="btns"><a class="btn btn-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_kakao"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡으로 출강 문의하기</a></div>
   <p class="pdf-note">대상·인원·희망 시기만 알려 주시면 교육 안내서(PDF)와 함께 답드려요.</p>
 </section>
 
