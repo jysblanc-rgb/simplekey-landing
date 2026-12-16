@@ -94,6 +94,10 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   .nav .cta{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:14px;
     padding:11px 20px;border-radius:999px;transition:.2s}
   .nav .cta:hover{background:#cf6500}
+  .nav .nav-r{display:flex;align-items:center;gap:18px}
+  .nav .nav-link{color:#e7ded7;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
+  .nav .nav-link:hover{color:#fff}
+  @media(max-width:480px){.nav .nav-r{gap:12px}.nav .nav-link{font-size:13px}.nav .cta{padding:10px 14px;font-size:13px}}
 
   /* HERO */
   .hero{background:var(--brown);color:#fff;text-align:center;
@@ -504,7 +508,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <nav class="nav">
     <div class="logo">SIMPLE KEY<span class="dot">.</span></div>
-    <a class="cta" href="#booking">무료 상담</a>
+    <div class="nav-r">
+      <a class="nav-link" href="/biz/">기업·기관 교육</a>
+      <a class="cta" href="#booking">무료 상담</a>
+    </div>
   </nav>
 
   <section class="hero">
@@ -962,7 +969,7 @@ document.querySelectorAll('dialog.krv').forEach(function(d){d.addEventListener('
   <footer class="foot">
     <div class="in">
       <div class="logo">SIMPLE KEY<span class="dot">.</span></div>
-      <p class="meta" style="margin-bottom:14px"><a href="/about/" style="color:#e7ded7;text-decoration:none;font-weight:700">회사 소개</a> · <a href="/review/" style="color:#e7ded7;text-decoration:none;font-weight:700">고객 후기·사례</a></p>
+      <p class="meta" style="margin-bottom:14px"><a href="/about/" style="color:#e7ded7;text-decoration:none;font-weight:700">회사 소개</a> · <a href="/review/" style="color:#e7ded7;text-decoration:none;font-weight:700">고객 후기·사례</a> · <a href="/biz/" style="color:#e7ded7;text-decoration:none;font-weight:700">기업·기관 교육</a></p>
       <p class="meta">대표이사 서지영 · 문의 contact@simplekey.kr<br>
         사업자등록번호 772-24-01890 · 통신판매업 신고 2024-서울강남-06693<br>
         서울특별시 송파구 오금로 111, 801-B10호(방이동, 세기빌딩)</p>
