@@ -500,19 +500,24 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   @media(max-width:640px){.fx-links{grid-template-columns:1fr}.fx-name{font-size:26px}.fx-auth{gap:8px}.fx-a{padding:16px 6px 14px}.fx-a .big{font-size:22px}.fx-a .s{font-size:12.5px}.fx-check{padding:18px 16px}.fx-check li{font-size:14.5px}.fx-photo{width:170px;height:170px}}
   .founder .sec-title{font-weight:700;color:#231815}
 </style>
+<link rel="stylesheet" href="/system/site-nav.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WX8R8ZB"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-  <nav class="nav">
-    <div class="logo">SIMPLE KEY<span class="dot">.</span></div>
-    <div class="nav-r">
-      <a class="nav-link" href="/biz/">기업·기관 교육</a>
-      <a class="cta" href="#booking">무료 상담</a>
-    </div>
-  </nav>
+  <!-- 공통 상단 바 (system/site-nav.css·js) -->
+<header class="sk-nav">
+  <a class="sk-logo" href="/" aria-label="심플키 홈"><img src="/assets/logo-sk-white.png" alt="SIMPLE KEY" width="68" height="30"></a>
+  <nav class="sk-menu" aria-label="주 메뉴"><a href="/about/">회사 소개</a><a href="/" aria-current="page">AI 컨설팅</a><a href="/biz/">기업 교육</a><a href="/review/">고객 후기</a><a class="sk-cta cta" href="#booking">무료 상담</a></nav>
+  <button class="sk-tg" type="button" aria-label="메뉴 열기" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+<div class="sk-panel" role="dialog" aria-label="메뉴">
+  <div class="sk-ptop"><a href="/" aria-label="심플키 홈"><img src="/assets/logo-sk-white.png" alt="SIMPLE KEY" width="54" height="24"></a><button class="sk-x" type="button" aria-label="메뉴 닫기">✕</button></div>
+  <nav class="sk-plist" aria-label="주 메뉴"><a href="/about/">회사 소개</a><a href="/" aria-current="page">AI 컨설팅</a><a href="/biz/">기업 교육</a><a href="/review/">고객 후기</a></nav>
+  <div class="sk-pbtns"><a class="sk-pcta" href="#booking">무료 상담 예약하기</a><a class="sk-pkakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="nav_kakao_home"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡으로 문의</a></div>
+</div>
 
   <section class="hero">
     <span class="eyebrow">AI 업무 시스템 전문 컨설팅</span>
@@ -1102,5 +1107,6 @@ document.querySelectorAll('dialog.krv').forEach(function(d){d.addEventListener('
     // 예약 완료 전환은 cal.com 자체 메타픽셀 연동이 'BookingCompleted'(+Lead)를 발화함.
     // 기존 캠페인이 최적화하던 바로 그 이벤트라, 여기서 중복 발화하지 않는다 (이중 집계 방지).
   </script>
+<script src="/system/site-nav.js" defer></script>
 </body>
 </html>

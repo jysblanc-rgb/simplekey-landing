@@ -1,0 +1,35 @@
+/* 심플키 공통 상단 바 (2026-12-16 지영님 확정: 회사 소개 · AI 컨설팅 · 기업 교육 · 고객 후기 · 칼럼, 바 76px) */
+.sk-nav{position:sticky;top:0;z-index:60;height:76px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;padding:0 64px;background:#231815;font-family:Pretendard,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
+.sk-nav *{box-sizing:border-box}
+.sk-nav .sk-logo{display:flex;align-items:center;text-decoration:none}
+.sk-nav .sk-logo img{height:30px;width:auto;display:block}
+.sk-nav .sk-menu{display:flex;align-items:center;gap:44px}
+.sk-nav .sk-menu a{color:#D9CEC6;text-decoration:none;font-size:15px;font-weight:500;letter-spacing:-.2px;position:relative;transition:color .2s}
+.sk-nav .sk-menu a:hover,.sk-nav .sk-menu a[aria-current=page]{color:#fff}
+.sk-nav .sk-menu a[aria-current=page]{font-weight:600}
+.sk-nav .sk-menu a[aria-current=page]:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:#E87200;border-radius:2px}
+.sk-nav .sk-cta{background:#E87200;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 22px;border-radius:999px;white-space:nowrap;transition:background .2s}
+.sk-nav .sk-cta:hover{background:#C55F00}
+.sk-nav .sk-tg{display:none;background:none;border:0;padding:8px;margin-right:-8px;cursor:pointer}
+.sk-nav .sk-tg i{display:block;width:20px;height:1.5px;background:#fff;margin:5px 0;border-radius:2px}
+.sk-panel{display:none}
+@media(max-width:900px){
+  .sk-nav{height:56px;padding:0 22px}
+  .sk-nav .sk-logo img{height:24px}
+  .sk-nav .sk-menu,.sk-nav .sk-cta{display:none}
+  .sk-nav .sk-tg{display:block}
+  .sk-panel{position:fixed;inset:0;z-index:80;background:#231815;flex-direction:column;font-family:Pretendard,"Noto Sans KR","Apple SD Gothic Neo",sans-serif}
+  .sk-panel.open{display:flex}
+  .sk-panel .sk-ptop{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid #3a2f2a}
+  .sk-panel .sk-ptop img{height:24px;display:block}
+  .sk-panel .sk-x{background:none;border:0;color:#fff;font-size:26px;font-weight:300;line-height:1;padding:6px;margin-right:-6px;cursor:pointer}
+  .sk-panel .sk-plist{padding:14px 28px 0}
+  .sk-panel .sk-plist a{display:block;color:#F5F0EA;text-decoration:none;font-size:18px;font-weight:600;padding:17px 0;border-bottom:1px solid #3a2f2a}
+  .sk-panel .sk-plist a[aria-current=page]{color:#E87200}
+  .sk-panel .sk-pbtns{margin-top:auto;padding:24px 24px 32px}
+  .sk-panel .sk-pbtns a{display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-size:16px;font-weight:600;padding:15px;border-radius:12px}
+  .sk-panel .sk-pcta{background:#E87200;color:#fff;margin-bottom:10px}
+  .sk-panel .sk-pkakao{background:#FEE500;color:#191919}
+  .sk-panel .sk-pkakao svg{width:18px;height:18px}
+  body.sk-lock{overflow:hidden}
+}
