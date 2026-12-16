@@ -335,8 +335,8 @@ a{color:inherit}
 .hd-sub b{color:var(--orange)}
 .nav-tg{display:none;background:none;border:0;padding:8px;cursor:pointer}
 .nav-tg i{display:block;width:22px;height:2px;background:#fff;margin:5px 0;border-radius:2px}
-.nav-menu{display:flex;gap:28px;align-items:center}
-.nav-menu a{color:#e9dfd8;text-decoration:none;font-weight:600;font-size:15px}
+.nav-menu{display:flex;gap:36px;align-items:center}
+.nav-menu a{color:#e9dfd8;text-decoration:none;font-weight:600;font-size:16px}
 .nav-menu a:hover{color:#fff}
 .nav-menu a[data-req]{color:var(--orange);font-weight:800}
 .mbar{display:none}
@@ -350,6 +350,11 @@ a{color:inherit}
  .kakao-fab{bottom:72px!important}
  .foot{padding-bottom:140px}
 }
+/* 상단 바: 공식 로고 이미지(드라이브 3. 미디어/4. 로고/심플키 로고(흰색 누끼).png) + 메뉴 */
+.nav{padding:14px 48px;background:rgba(28,18,15,.92)}
+.nav .logo-img{display:flex;align-items:center}
+.nav .logo-img img{height:40px;width:auto;display:block}
+@media(max-width:820px){.nav{padding:12px 18px}.nav .logo-img img{height:34px}}
 /* 바닥글 */
 .foot{background:#1a120f;color:#fff;padding:54px 24px 110px}
 .foot .logo{font-size:18px;font-weight:800;letter-spacing:.5px}
@@ -390,7 +395,7 @@ a{color:inherit}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WX8R8ZB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav class="nav">
-  <a class="logo" href="/">SIMPLE KEY<span class="dot">.</span><small>기업·기관 교육</small></a>
+  <a class="logo logo-img" href="/" aria-label="심플키 홈"><img src="/assets/logo-sk-white.png" alt="SIMPLE KEY" width="96" height="44"></a>
   <button class="nav-tg" type="button" aria-label="메뉴 열기" aria-expanded="false"><i></i><i></i><i></i></button>
   <div class="nav-menu" id="nav-menu">
     <a href="#field">교육 현장</a><a href="#curriculum">과정</a><a href="#instructor">강사</a><a href="#reviews">후기</a><a href="#request" data-req="1" data-ev="biz_nav_cta">출강 요청</a>
