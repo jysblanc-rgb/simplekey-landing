@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>칼럼 · 심플키 | 대표님의 AI 비서실</title>
+<meta name="description" content="회사 시스템, AI 위임, 기업 교육. 150개 넘는 기업과 일하며 정리한 심플키 서지영 대표의 칼럼입니다.">
+<!-- 지영님 확인 전: 검색 제외. 공개 때 index, follow 로 바꾸고 sitemap.xml 에 추가 -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://simplekey.kr/insights/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simplekey.kr/insights/">
+<meta property="og:title" content="칼럼 · 심플키 | 대표님의 AI 비서실">
+<meta property="og:description" content="회사 시스템, AI 위임, 기업 교육. 심플키 서지영 대표의 칼럼입니다.">
+<meta property="og:image" content="https://simplekey.kr/assets/og.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+  :root{--brown:#231815;--brown2:#2f231f;--orange:#E87200;--ink:#231815;--text:#5a4f49;--muted:#8c817b;--cream:#FBF7F1;--cream2:#F3EADE;--line:#ece2d6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  .in{max-width:1040px;margin:0 auto;padding:0 24px}
+
+  /* 대표 글 (레퍼런스 C 첫 띠) */
+  .feat{background:var(--brown);color:#fff;padding:44px 0 56px}
+  .feat .lbl{display:flex;align-items:center;gap:16px;font-size:16px;font-weight:700}
+  .feat .lbl:after{content:"";flex:1;height:1px;background:#4a3d37}
+  .feat .row{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .feat .meta{font-size:13px;color:#b5a89f}
+  .feat .meta b{color:var(--orange);font-weight:700}
+  .feat h2{margin-top:12px;font-size:clamp(23px,3vw,30px);line-height:1.42;font-weight:800;color:var(--orange);text-wrap:balance}
+  .feat p{margin-top:14px;font-size:15px;color:#d9cec6;text-wrap:pretty}
+  .feat .go{display:inline-block;margin-top:24px;font-size:14px;font-weight:700;color:#fff;border-bottom:1px solid #fff;padding-bottom:2px}
+
+  /* 글 그림: 색 바탕 + 제목 (사진 없이 자동) */
+  .th{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;padding:24px 26px;display:flex;flex-direction:column;justify-content:center}
+  .th .tag{position:absolute;top:20px;left:24px;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;border:1px solid currentColor}
+  .th .lg{position:absolute;top:18px;right:22px;height:20px;opacity:.9}
+  .th .tt{font-size:clamp(19px,2.3vw,25px);font-weight:800;line-height:1.42;letter-spacing:-.3px;text-wrap:balance}
+  .th .tt em{font-style:normal;padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .th .key{position:absolute;right:-30px;bottom:-40px;width:180px;height:180px;border-radius:50%;border:2px solid currentColor;opacity:.18}
+  .th .key:before{content:"";position:absolute;inset:26px;border-radius:50%;border:2px solid currentColor}
+  .c-edu{background:var(--orange);color:#fff}.c-edu .tt em{background:var(--brown);color:#fff}
+  .c-ai{background:var(--cream2);color:var(--brown)}.c-ai .tt em{background:var(--orange);color:#fff}
+  .c-sys{background:#fff;color:var(--brown);border:1px solid var(--line)}.c-sys .tt em{background:var(--brown);color:#fff}
+
+  /* 주제 버튼 */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;padding:30px 0 8px}
+  .chip{font:inherit;font-size:14px;font-weight:600;color:var(--text);background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+  .chip[aria-pressed=true]{background:var(--brown);border-color:var(--brown);color:#fff}
+
+  /* 글 카드 2칸 */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px 32px;padding:28px 0 72px}
+  .card .meta{margin-top:16px;font-size:13px;color:var(--muted)}
+  .card .meta span+span:before{content:"|";margin:0 8px;color:#d8ccc2}
+  .card h3{margin-top:6px;font-size:17.5px;font-weight:700;line-height:1.5;text-wrap:balance}
+  .card p{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.6}
+  .card:hover h3{text-decoration:underline;text-underline-offset:3px}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);font-size:15px;padding:40px 0}
+
+  /* 문의 띠 */
+  .cta{background:var(--cream);text-align:center;padding:56px 24px}
+  .cta h2{font-size:clamp(20px,3vw,26px);font-weight:800;text-wrap:balance}
+  .cta p{margin:10px auto 24px;max-width:520px;color:var(--text);font-size:15px}
+  .cta .bt{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .cta .bt a{font-weight:700;font-size:15px;padding:14px 26px;border-radius:999px}
+  .cta .b1{background:var(--orange);color:#fff}
+  .cta .b2{background:#FEE500;color:#191919;display:inline-flex;align-items:center;gap:6px}
+  .cta .b2 svg{width:18px;height:18px}
+  footer{background:#1a110f;color:#9b8f88;text-align:center;padding:36px 24px;font-size:12.5px;line-height:1.9}
+  footer .lg{color:#fff;font-weight:900;letter-spacing:.5px;margin-bottom:10px}
+
+  @media(max-width:768px){
+    .feat{padding:30px 0 40px}
+    .feat .row{grid-template-columns:1fr;gap:22px}
+    .feat .row .th{order:-1}
+    .grid{grid-template-columns:1fr;gap:36px}
+    .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -24px;padding:24px 24px 4px;scrollbar-width:none}
+    .chip{flex:none}
+  }
+</style>
+<link rel="stylesheet" href="/system/site-nav.css">
+</head>
+<body>
+
+<!-- 공통 상단 바 (system/site-nav.css·js) -->
+<header class="sk-nav">
+  <a class="sk-logo" href="/" aria-label="심플키 홈"><img src="/assets/logo-sk-white.png" alt="SIMPLE KEY" width="68" height="30"></a>
+  <nav class="sk-menu" aria-label="주 메뉴"><a href="/about/">회사 소개</a><a href="/">컨설팅</a><a href="/biz/">교육</a><a href="/review/">후기</a><a href="/insights/" aria-current="page">칼럼</a><a class="sk-cta cta" href="/#booking">무료 상담</a></nav>
+  <button class="sk-tg" type="button" aria-label="메뉴 열기" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+<div class="sk-panel" role="dialog" aria-label="메뉴">
+  <div class="sk-ptop"><a href="/" aria-label="심플키 홈"><img src="/assets/logo-sk-white.png" alt="SIMPLE KEY" width="54" height="24"></a><button class="sk-x" type="button" aria-label="메뉴 닫기">✕</button></div>
+  <nav class="sk-plist" aria-label="주 메뉴"><a href="/about/">회사 소개</a><a href="/">컨설팅</a><a href="/biz/">교육</a><a href="/review/">후기</a><a href="/insights/" aria-current="page">칼럼</a></nav>
+  <div class="sk-pbtns"><a class="sk-pcta" href="/#booking">무료 상담 예약하기</a><a class="sk-pkakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="nav_kakao_insights"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡으로 문의</a></div>
+</div>
+
+<main>
+  <!-- 대표 글: 가장 최근 글 1편 -->
+  <section class="feat">
+    <div class="in">
+      <div class="lbl">심플키 칼럼</div>
+      <a class="row" href="/insights/ai-training-not-used/">
+        <div>
+          <div class="meta"><b>기업 교육</b> · 서지영 심플키 대표</div>
+          <h2>AI 교육 했는데 직원들이 안 써요 - 넘길 일부터 정하세요</h2>
+          <p>기업 교육 담당자 53.0%가 AI 교육 뒤 현업 적용에 한계를 느꼈어요. 교육을 다시 하기 전에 회사가 먼저 정할 것.</p>
+          <span class="go">읽어 보기</span>
+        </div>
+        <div class="th c-edu"><span class="tag">기업 교육</span><span class="key"></span><div class="tt">AI 교육 했는데<br>직원들이 안 써요<br><em>넘길 일부터</em> 정하세요</div></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="in">
+    <div class="chips" role="group" aria-label="주제">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">전체</button>
+      <button class="chip" type="button" data-f="sys" aria-pressed="false">회사 시스템</button>
+      <button class="chip" type="button" data-f="ai" aria-pressed="false">AI 위임</button>
+      <button class="chip" type="button" data-f="edu" aria-pressed="false">기업 교육</button>
+    </div>
+
+    <!-- 글 카드: 새 글은 맨 앞에 한 장씩 추가 (data-c = sys | ai | edu) -->
+    <div class="grid" id="list">
+      <a class="card" data-c="edu" href="/insights/ai-training-not-used/">
+        <div class="th c-edu"><span class="tag">기업 교육</span><span class="key"></span><div class="tt">AI 교육 했는데<br>직원들이 안 써요<br><em>넘길 일부터</em> 정하세요</div></div>
+        <div class="meta"><span>기업 교육</span><span>서지영</span></div>
+        <h3>AI 교육 했는데 직원들이 안 써요 - 넘길 일부터 정하세요</h3>
+        <p>교육을 다시 하기 전에 회사가 먼저 정할 것</p>
+      </a>
+      <div class="empty" hidden>이 주제 글은 곧 올라와요.</div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>우리 회사 이야기로 듣고 싶다면</h2>
+    <p>읽다가 떠오른 고민이 있으면 편하게 물어보세요.</p>
+    <div class="bt">
+      <a class="b1" href="/biz/">기업 교육 자세히 보기</a>
+      <a class="b2" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="insights_kakao"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡 채널 추가하고 대화방 열기</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="lg">SIMPLE KEY.</div>
+  대표이사 서지영 · 문의 contact@simplekey.kr<br>
+  사업자등록번호 772-24-01890<br>
+  서울특별시 송파구 오금로 111, 801-B10호(방이동, 세기빌딩)<br><br>
+  Copyright © 2026 심플키 · AI 업무 시스템 컨설팅. All rights reserved.
+</footer>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('#list .card'),empty=document.querySelector('#list .empty');
+  chips.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.dataset.f,n=0;
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    cards.forEach(function(c){var on=f==='all'||c.dataset.c===f;c.hidden=!on;if(on)n++});
+    empty.hidden=n>0;
+  })});
+})();
+</script>
+<script src="/system/site-nav.js" defer></script>
+</body>
+</html>
