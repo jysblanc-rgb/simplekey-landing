@@ -452,6 +452,16 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
 .sc-k,.sc-btn{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;white-space:nowrap}
 .sc-k{background:#FEE500;color:#191919}.sc-btn{background:var(--orange);color:#fff}
 @media(max-width:640px){.sc-tx{display:none}.sc-bt{width:100%}.sc-k,.sc-btn{flex:1;justify-content:center;padding:13px 10px}}
+
+/* 후기 슬라이드: 손가락으로 밀 수 있는 가로 스크롤 + 천천히 자동 흐름(JS) */
+#kakao-review .kr-wrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#kakao-review .kr-wrap::-webkit-scrollbar{display:none}
+#kakao-review .grid.kr-track{animation:none!important;padding:0 24px}
+/* 모바일 줄 끊김 방지 */
+h1,h2,h3,p,li,.vs-r b,.vs-r span,.inst-nums div,.ttl,summary,.out,.rq-done p{text-wrap:balance}
+.inst-nums b{white-space:nowrap}
+.agree .at{display:block;white-space:nowrap;font-weight:600}
+@media(max-width:560px){.inst-nums{grid-template-columns:1fr;gap:8px}.inst-nums div{display:flex;align-items:center;gap:14px;padding:14px 18px;font-size:15px;text-wrap:nowrap;white-space:nowrap}.inst-nums b{font-size:22px;min-width:84px}}
 </style>
 <link rel="stylesheet" href="/system/site-nav.css">
 </head>
@@ -497,9 +507,9 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
   <span class="eyebrow-d">PROBLEM</span>
   <h2 class="sec-title">AI 교육은 들었는데,<br>업무가 줄어들지 않습니다</h2>
   <div class="pain">
-    <div><span>01</span>직원들이 사용법은 배웠는데, 다음 날 하던 대로 일해요</div>
-    <div><span>02</span>무슨 일을 AI에게 맡길지 못 정한 채 교육이 끝나요</div>
-    <div><span>03</span>한두 사람만 잘 쓰고, 조직의 일하는 방식은 그대로예요</div>
+    <div><span>01</span>직원들이 사용법은 배웠는데,<br>다음 날 하던 대로 일해요</div>
+    <div><span>02</span>무슨 일을 AI에게 맡길지<br>못 정한 채 교육이 끝나요</div>
+    <div><span>03</span>한두 사람만 잘 쓰고,<br>조직의 일하는 방식은 그대로예요</div>
   </div>
   <p class="pain-foot">문제는 도구가 아니라 <b>일을 맡기는 방법</b>입니다.</p>
 </section>
@@ -542,7 +552,7 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
       <ul>
         <li><b>현)</b> 심플키 대표 (2022~)<span>AI 업무 시스템 컨설팅 회사</span></li>
         <li><b>현)</b> 패스트캠퍼스 강사 (2026~)<span>「클로드 AI 비서 3명으로 모든 업무 끝! 24시간 돌아가는 에이스팀」</span></li>
-        <li><b>현)</b> 유튜브 「심플키 | 대표님의 AI 비서실」 · 구독자 4천 명</li>
+        <li><b>현)</b> 유튜브 「심플키 | 대표님의 AI 비서실」<span>구독자 4천 명</span></li>
         <li><b>현)</b> AI 비서 교육 과정 운영 (2026~)<span>대표·직원 대상 유료 과정 1~3기</span></li>
         <li><b>현)</b> 기업 출강·고객사 팀 워크숍 (2023~)<span>오프라인 워크숍·직원 교육 100회+</span></li>
       </ul>
@@ -580,8 +590,7 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
 </section>
 <section class="sec bg-cream" id="kakao-review"><span id="reviews"></span>
   <span class="eyebrow-d">REVIEW</span>
-  <h2 class="sec-title">회사·팀 단위로 교육을 받은 분들이<br>직접 남긴 말</h2>
-  <p class="sec-sub">카드를 누르면 카톡 원문을 볼 수 있어요</p>
+  <h2 class="sec-title">심플키 교육을 받은 분들이<br>직접 남긴 후기</h2>
   <div class="kr-wrap"><ul class="grid kr-track">
 <li><button class="card" type="button" data-open="d-emmitt2" aria-label="피부과 직원 교육 후기 원본 보기">
 <span class="shot"><img src="/assets/kakao-review/card-emmitt2.png" alt="" loading="lazy"><span class="quote" style="top:24%">단순히 기능만 배우는 게 아니라, 실무에서 어떻게 활용해야 효율적인지</span></span><span class="tags"><span class="chip">피부과 30인+</span><span class="svc sys">직원 교육</span></span>
@@ -626,9 +635,9 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
 <!-- 7. 진행 절차 (근거: 제안서 05장, 계획 문서 퍼널) -->
 <section class="sec">
   <span class="eyebrow-d">PROCESS</span>
-  <h2 class="sec-title">문의부터 실제 교육까지, 이렇게 진행돼요</h2>
+  <h2 class="sec-title">문의부터 실제 교육까지,<br>이렇게 진행돼요</h2>
   <div class="steps">
-    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>출강 요청서를 남겨 주세요. 대표가 직접 검토하고 연락드려요.</p></div>
+    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>출강 요청서를 남겨 주세요.<br>대표가 직접 검토하고 연락드려요.</p></div>
     <div class="step"><span class="n">STEP 2</span><h3>사전 인터뷰</h3><p>회사의 AI 환경과 고민을 질문지로 확인해요.</p></div>
     <div class="step"><span class="n">STEP 3</span><h3>맞춤 구성</h3><p>대상·인원·시간에 맞춰 커리큘럼과 실습을 짜요.</p></div>
     <div class="step"><span class="n">STEP 4</span><h3>출강 교육</h3><p>회사·기관으로 찾아가 실제 업무로 실습까지 해요.</p></div>
@@ -670,7 +679,7 @@ dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
         <div class="chips" aria-label="자주 쓰는 목적 넣기"><button type="button">직원들이 AI를 실제 업무에 쓰게 하고 싶어요</button><button type="button">반복 업무 시간을 줄이고 싶어요</button><button type="button">팀장·리더의 일 맡기는 방식을 바꾸고 싶어요</button><button type="button">회원사·소상공인 대상 특강이 필요해요</button><button type="button">윗선 보고용 교육 계획이 필요해요</button></div>
         <textarea name="message" rows="4" maxlength="1000" required placeholder="위 예시를 누르거나 직접 적어 주세요. 예: 교육 목적, 희망 장소(우리 회사·외부), 참석자 AI 사용 수준, 꼭 다뤘으면 하는 업무"></textarea></div>
     </div>
-    <label class="agree"><input type="checkbox" name="agree" value="동의" required> 개인정보 수집·이용에 동의해요 <span>(목적: 교육 상담·견적 안내 · 항목: 회사·이름·휴대폰·이메일 · 보관: 1년 뒤 파기)</span></label>
+    <label class="agree"><input type="checkbox" name="agree" value="동의" required><div><b class="at">개인정보 수집·이용에 동의해요</b><span>(목적: 교육 상담·견적 안내 · 항목: 회사·이름·휴대폰·이메일 · 보관: 1년 뒤 파기)</span></div></label>
     <p class="rq-err" id="rq-err" role="alert"></p>
     <button class="btn btn-main rq-btn" type="submit" id="rq-btn">출강 요청서 보내기</button>
   </form>
@@ -781,5 +790,15 @@ document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('c
 <script src="/system/site-nav.js" defer></script>
 <script>document.querySelectorAll('[data-open]').forEach(function(x){x.addEventListener('click',function(){document.getElementById(x.dataset.open).showModal()})});document.querySelectorAll('dialog.krv').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)d.close()})});</script>
 <script>(function(){var b=document.getElementById('stickyCta'),h=document.querySelector('header.hero, .hero'),c=document.getElementById('contact');function u(){var y=window.scrollY,hb=h?h.offsetTop+h.offsetHeight:600,ct=c?c.getBoundingClientRect().top:1e9;b.classList.toggle('show',y>hb-80&&ct>window.innerHeight*.6);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
+<script>/* 후기: 천천히 계속 흐름, 손가락으로 밀면 잠깐 멈췄다 다시 흐름 */
+(function(){var w=document.querySelector('#kakao-review .kr-wrap');if(!w)return;var tr=w.querySelector('.kr-track'),li=tr.children,n=li.length/2;
+function half(){return li[n].offsetLeft-li[0].offsetLeft;}
+var hold=false,t=null,last=null,acc=0,SPEED=0.035;
+function pause(){hold=true;clearTimeout(t);} function resume(ms){clearTimeout(t);t=setTimeout(function(){hold=false;},ms);}
+w.addEventListener('touchstart',pause,{passive:true});w.addEventListener('touchend',function(){resume(2500);},{passive:true});
+w.addEventListener('mouseenter',pause);w.addEventListener('mouseleave',function(){resume(300);});
+w.addEventListener('scroll',function(){var h=half();if(w.scrollLeft<=0)w.scrollLeft+=h;else if(w.scrollLeft>=h*1.5)w.scrollLeft-=h;},{passive:true});
+function step(ts){if(last!==null&&!hold&&!document.hidden){acc+=(ts-last)*SPEED;var d=Math.floor(acc);if(d>0){acc-=d;var h=half();var x=w.scrollLeft+d;if(x>=h)x-=h;w.scrollLeft=x;}}last=ts;requestAnimationFrame(step);}
+w.scrollLeft=1;requestAnimationFrame(step);})();</script>
 </body>
 </html>
