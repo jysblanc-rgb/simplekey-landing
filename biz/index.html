@@ -300,6 +300,29 @@ a{color:inherit}
 .kakao-fab{width:60px;height:60px;padding:0!important;justify-content:center;border-radius:50%}
 .kakao-fab svg{width:30px!important;height:30px!important}
 @media(max-width:820px){.kakao-fab{width:54px;height:54px}.kakao-fab svg{width:27px!important;height:27px!important}}
+/* 교육 현장 구획 (생각정리클래스 꼴, 우리 색) */
+.sec-a{background:#fff;text-align:center;padding:88px 0 80px}
+.ha-title{font-size:clamp(24px,3.2vw,38px);font-weight:800;line-height:1.4;letter-spacing:-.5px;margin:0 24px;color:var(--ink)}
+.ha-title em{font-style:normal;color:var(--orange)}
+.hs{margin-top:44px}
+.hs-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:1080px;margin:0 auto;padding:0 24px;scrollbar-width:none}
+.hs-track::-webkit-scrollbar{display:none}
+.hs-card{flex:0 0 calc((100% - 40px) / 3);height:340px;margin:0;position:relative;border-radius:6px;overflow:hidden;scroll-snap-align:start;background:#222}
+.hs-card img{width:100%;height:100%;object-fit:cover;display:block}
+.hs-card figcaption{position:absolute;inset:auto 0 0 0;padding:70px 28px 26px;text-align:left;background:linear-gradient(transparent,rgba(20,12,10,.82));color:#fff;display:flex;flex-direction:column;gap:6px}
+.hs-tag{align-self:flex-start;background:var(--orange);color:#fff;font-size:12px;font-weight:800;padding:5px 10px;border-radius:3px;margin-bottom:6px}
+.hs-card b{font-size:22px;font-weight:800}
+.hs-card figcaption span:last-child{font-size:14px;color:#eee}
+.hs-dots{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.hs-dots i{width:22px;height:3px;background:#ddd;transition:.2s;cursor:pointer}
+.hs-dots i.on{background:var(--ink)}
+.ha-btns{max-width:420px;margin:44px auto 0;padding:0 24px;display:flex;flex-direction:column;gap:12px}
+.ha-btn{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none}
+.ha-btn svg{width:20px;height:20px}
+.ha-main{background:var(--orange);color:#fff}
+.ha-main:hover{background:var(--orange-hover)}
+.ha-line{border:1.5px solid var(--orange);color:var(--orange);background:#fff}
+@media(max-width:820px){.sec-a{padding:64px 0 56px}.hs{margin-top:32px}.hs-track{gap:14px;padding:0 9%}.hs-card{flex:0 0 82%;scroll-snap-align:center;height:auto;aspect-ratio:4/5}.hs-card b{font-size:19px}.ha-btns{margin-top:34px}}
 /* 바닥글 */
 .foot{background:#1a120f;color:#fff;padding:54px 24px 110px}
 .foot .logo{font-size:18px;font-weight:800;letter-spacing:.5px}
@@ -400,16 +423,22 @@ a{color:inherit}
 </section>
 
 <span id="programs"></span>
-<!-- 4-1. 교육 현장 (사진 = 메인 페이지에 이미 공개된 현장 사진, 얼굴 흐림 처리본) -->
-<section class="sec gal-sec">
-  <span class="eyebrow-d">IN THE ROOM</span>
-  <h2 class="sec-title">교육 현장</h2>
-  <p class="sec-sub">노트북을 펴고 각자 자기 업무를 그 자리에서 AI에게 넘겨 봅니다</p>
-  <div class="gal">
-    <figure class="gcard"><img src="/assets/oneday/m/site-academy-slide.jpg" alt="대표가 직접 진행하는 강의" loading="lazy"><figcaption><span class="gtag">강의</span><b>개념은 짧게, 바로 내 업무로</b><span>대표가 직접 진행하는 강의</span></figcaption></figure>
-    <figure class="gcard"><img src="/assets/oneday/m/site-academy-desk.jpg" alt="각자 반복 업무를 AI에게 넘겨 봐요" loading="lazy"><figcaption><span class="gtag">실습</span><b>노트북을 펴고 그 자리에서</b><span>각자 반복 업무를 AI에게 넘겨 봐요</span></figcaption></figure>
-    <figure class="gcard"><img src="/assets/oneday/m/site-quarry-meeting.jpg" alt="우리 팀 업무로 맞춤 실습" loading="lazy"><figcaption><span class="gtag">팀 워크숍</span><b>회사로 찾아가는 출강</b><span>우리 팀 업무로 맞춤 실습</span></figcaption></figure>
-    <figure class="gcard"><img src="/assets/oneday/m/site-office-meeting.jpg" alt="5~10명 집중 워크숍" loading="lazy"><figcaption><span class="gtag">소규모</span><b>대표·팀장 소수 정예</b><span>5~10명 집중 워크숍</span></figcaption></figure>
+<!-- 4-1. 교육 현장: 생각정리클래스 출강 페이지 구획 꼴 그대로(실적 한 줄 → 현장 사진 카드 슬라이드 → 버튼 두 개), 지영님 12/16 12:24 「가져온걸 본문 섹션으로 추가하고 그대로」, 레퍼런스 = 구획 재료표 tcs1 -->
+<section class="sec-a" id="field">
+  <h2 class="ha-title">150곳 넘는 회사의 일을 설계한<br><em>심플키 「AI 위임의 기술」</em></h2>
+  <div class="hs">
+    <div class="hs-track" id="hs-track">
+      <figure class="hs-card"><img src="/assets/oneday/m/lecture-me.jpg" alt="강의 현장" loading="lazy"><figcaption><span class="hs-tag">강의</span><b>AI 위임의 기술</b><span>대표가 직접 진행하는 기업 출강</span></figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/site-academy-slide.jpg" alt="직원 교육 현장" loading="lazy"><figcaption><span class="hs-tag">직원 교육</span><b>일을 AI에게 넘기는 법</b><span>대표·직원 대상 유료 과정</span></figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/site-academy-desk.jpg" alt="실습 현장" loading="lazy"><figcaption><span class="hs-tag">실습</span><b>그 자리에서 내 업무로</b><span>노트북을 펴고 바로 넘겨 봐요</span></figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/site-quarry-meeting.jpg" alt="팀 워크숍 현장" loading="lazy"><figcaption><span class="hs-tag">팀 워크숍</span><b>회사로 찾아가는 출강</b><span>우리 팀 업무로 맞춤 실습</span></figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/site-office-meeting.jpg" alt="소규모 현장" loading="lazy"><figcaption><span class="hs-tag">소규모</span><b>대표·팀장 집중 워크숍</b><span>소수 정예로 깊게</span></figcaption></figure>
+    </div>
+    <div class="hs-dots" id="hs-dots"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="ha-btns">
+    <a class="ha-btn ha-main" href="#request" data-req="1" data-ev="biz_field_cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>출강 요청서 작성하기</a>
+    <a class="ha-btn ha-line" href="#curriculum" data-ev="biz_field_curriculum">과정 먼저 보기</a>
   </div>
 </section>
 
@@ -605,6 +634,15 @@ var REQUEST_ENDPOINT='https://script.google.com/macros/s/AKfycbxlEPEPRN1NQucUku4
     (window.dataLayer=window.dataLayer||[]).push({event:'biz_request_submit'});
   }
 })();
+/* 교육 현장 사진 슬라이드: 점 표시 + 4초마다 다음 장 */
+(function(){var t=document.getElementById('hs-track');if(!t)return;var cs=t.children,ds=document.getElementById('hs-dots').children,cur=0,timer;
+function mark(){var c=t.scrollLeft+t.clientWidth/2,best=0,bd=1e9;for(var i=0;i<cs.length;i++){var m=cs[i].offsetLeft+cs[i].offsetWidth/2,d=Math.abs(m-c);if(d<bd){bd=d;best=i;}}cur=best;for(var j=0;j<ds.length;j++)ds[j].classList.toggle('on',j===best);}
+function go(i){var c=cs[i];t.scrollTo({left:c.offsetLeft-(t.clientWidth-c.offsetWidth)/2,behavior:'smooth'});}
+t.addEventListener('scroll',function(){clearTimeout(t._s);t._s=setTimeout(mark,80);});
+for(var k=0;k<ds.length;k++)(function(k){ds[k].addEventListener('click',function(){go(k);});})(k);
+t.addEventListener('pointerdown',function(){clearInterval(timer);});
+new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(timer);if(e.isIntersecting)timer=setInterval(function(){go((cur+1)%cs.length);},4000);});},{threshold:.3}).observe(t);
+mark();})();
 /* 문의 예시 칩: 누르면 문의 칸에 한 줄 넣고, 다시 누르면 뺌 */
 document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
   var t=document.querySelector('textarea[name=message]'),line=b.textContent,lines=t.value.split('\n').filter(function(x){return x.trim();});
