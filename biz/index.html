@@ -278,6 +278,24 @@ a{color:inherit}
 @media(max-width:820px){.aud{grid-template-columns:1fr;margin-top:30px}.aud a{padding:12px 16px}}
 /* 카톡 떠 있는 버튼: 요청서 구역에서는 숨김(모바일에서 입력 칸·감사 화면 글자를 가림) */
 .kakao-fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
+/* 첫 화면 현장 사진 배경 + 교육 현장 갤러리 + 문의 예시 칩 (12/16 지영님 피드백) */
+.hero{background:linear-gradient(rgba(35,24,21,.74),rgba(35,24,21,.9)),url(/assets/oneday/m/lecture-me.jpg) center 30%/cover no-repeat var(--brown)}
+.gal{max-width:1080px;margin:36px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gcard{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:#222}
+.gcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gcard:hover img{transform:scale(1.04)}
+.gcard figcaption{position:absolute;inset:auto 0 0 0;padding:60px 24px 22px;background:linear-gradient(transparent,rgba(20,12,10,.88));color:#fff;display:flex;flex-direction:column;gap:4px}
+.gtag{align-self:flex-start;background:var(--orange);color:#fff;font-size:12px;font-weight:800;padding:4px 10px;border-radius:6px;margin-bottom:6px}
+.gcard b{font-size:21px;font-weight:800}
+.gcard figcaption span:last-child{color:#e6dcd6;font-size:14px}
+.sec-sub{text-align:center;color:var(--muted);margin-top:12px;font-size:16px}
+.msg-wrap{display:flex;flex-direction:column;gap:8px;grid-column:1/-1;font-size:15px;font-weight:700;color:var(--ink)}
+.msg-wrap em{color:var(--orange);font-style:normal;margin-left:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:#fff;border:1.5px solid var(--g300);border-radius:999px;padding:7px 12px;cursor:pointer;text-align:left}
+.chips button.on{border-color:var(--orange);background:var(--orange-tint)}
+@media(max-width:820px){.hero{background-position:72% center}}
+@media(max-width:820px){.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:28px -20px 0;padding:0 20px 8px}.gcard{flex:0 0 82%;scroll-snap-align:center;aspect-ratio:4/5}.gcard b{font-size:19px}}
 /* 바닥글 */
 .foot{background:#1a120f;color:#fff;padding:54px 24px 110px}
 .foot .logo{font-size:18px;font-weight:800;letter-spacing:.5px}
@@ -347,7 +365,7 @@ a{color:inherit}
 
 <!-- 2. 로고 띠 (메인 페이지와 같은 고객사 로고) -->
 <section class="logos" aria-label="함께한 회사">
-  <p>이 회사들의 일을 <b>직접 사람과 AI에게 넘겨 봤습니다</b></p>
+  <p>업무 시스템을 <b>함께 설계한 회사들</b></p>
   <div class="mq">
     <img src="/assets/logos-imweb-t/logo01.png" alt=""><img src="/assets/logos-imweb-t/logo02.png" alt=""><img src="/assets/logos-imweb-t/logo03.png" alt=""><img src="/assets/logos-imweb-t/logo04.png" alt=""><img src="/assets/logos-imweb-t/logo05.png" alt=""><img src="/assets/logos-imweb-t/logo06.png" alt=""><img src="/assets/logos-imweb-t/logo07.png" alt=""><img src="/assets/logos-imweb-t/logo08.png" alt=""><img src="/assets/logos-imweb-t/logo09.png" alt=""><img src="/assets/logos-imweb-t/logo10.png" alt=""><img src="/assets/logos-imweb-t/logo11.png" alt=""><img src="/assets/logos-imweb-t/logo12.png" alt=""><img src="/assets/logos-imweb-t/logo13.png" alt=""><img src="/assets/logos-imweb-t/logo14.png" alt="">
     <img src="/assets/logos-imweb-t/logo01.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo02.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo03.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo04.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo05.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo06.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo07.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo08.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo09.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo10.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo11.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo12.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo13.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo14.png" alt="" aria-hidden="true">
@@ -378,6 +396,19 @@ a{color:inherit}
 </section>
 
 <span id="programs"></span>
+<!-- 4-1. 교육 현장 (사진 = 메인 페이지에 이미 공개된 현장 사진, 얼굴 흐림 처리본) -->
+<section class="sec gal-sec">
+  <span class="eyebrow-d">IN THE ROOM</span>
+  <h2 class="sec-title">교육 현장</h2>
+  <p class="sec-sub">노트북을 펴고 각자 자기 업무를 그 자리에서 AI에게 넘겨 봅니다</p>
+  <div class="gal">
+    <figure class="gcard"><img src="/assets/oneday/m/site-academy-slide.jpg" alt="대표가 직접 진행하는 강의" loading="lazy"><figcaption><span class="gtag">강의</span><b>개념은 짧게, 바로 내 업무로</b><span>대표가 직접 진행하는 강의</span></figcaption></figure>
+    <figure class="gcard"><img src="/assets/oneday/m/site-academy-desk.jpg" alt="각자 반복 업무를 AI에게 넘겨 봐요" loading="lazy"><figcaption><span class="gtag">실습</span><b>노트북을 펴고 그 자리에서</b><span>각자 반복 업무를 AI에게 넘겨 봐요</span></figcaption></figure>
+    <figure class="gcard"><img src="/assets/oneday/m/site-quarry-meeting.jpg" alt="우리 팀 업무로 맞춤 실습" loading="lazy"><figcaption><span class="gtag">팀 워크숍</span><b>회사로 찾아가는 출강</b><span>우리 팀 업무로 맞춤 실습</span></figcaption></figure>
+    <figure class="gcard"><img src="/assets/oneday/m/site-office-meeting.jpg" alt="5~10명 집중 워크숍" loading="lazy"><figcaption><span class="gtag">소규모</span><b>대표·팀장 소수 정예</b><span>5~10명 집중 워크숍</span></figcaption></figure>
+  </div>
+</section>
+
 <!-- 5. 세 편 커리큘럼 (근거: 확정 팸플릿 커리큘럼 장 D27, 문구 그대로) -->
 <section class="sec" id="curriculum">
   <span class="eyebrow-d">CURRICULUM</span>
@@ -428,10 +459,9 @@ a{color:inherit}
       <ul>
         <li><b>현)</b> 심플키 대표 (2022~)<span>AI 업무 시스템 컨설팅 회사</span></li>
         <li><b>현)</b> 패스트캠퍼스 강사 (2026~)<span>「클로드 AI 비서 3명으로 모든 업무 끝! 24시간 돌아가는 에이스팀」</span></li>
-        <li><b>현)</b> 유튜브 「심플키 | 대표님의 AI 비서실」</li>
+        <li><b>현)</b> 유튜브 「심플키 | 대표님의 AI 비서실」 · 구독자 4천 명</li>
         <li><b>현)</b> AI 비서 교육 과정 운영 (2026~)<span>대표·직원 대상 유료 과정 1~3기</span></li>
         <li><b>현)</b> 기업 출강·고객사 팀 워크숍 (2023~)<span>오프라인 워크숍·직원 교육 100회+</span></li>
-        <li><b>전)</b> 와이즈버즈·퍼블리 퍼포먼스 마케터</li>
       </ul>
       <div class="inst-nums">
         <div><b>150곳+</b>함께 일을 설계한 중소기업</div>
@@ -485,8 +515,10 @@ a{color:inherit}
       <label><span class="lb">교육 대상<em>*</em></span><select name="audience" required><option value="">고르기</option><option>대표·사장님</option><option>팀장·리더</option><option>실무 직원</option><option>협회·모임 회원 대표</option><option>기타</option></select></label>
       <label><span class="lb">예상 인원<em>*</em></span><input name="headcount" type="number" min="1" max="500" required placeholder="숫자"></label>
       <label><span class="lb">희망 시기<em>*</em></span><select name="timing" required><option value="">고르기</option><option>이번 달</option><option>1~2개월 안</option><option>3개월 뒤</option><option>아직 모름</option></select></label>
-      <label><span class="lb">교육 예산<em>*</em></span><select name="budget" required><option value="">고르기</option><option>확보됨</option><option>견적 보고 정함</option><option>무료·재능기부 희망</option></select></label>
-      <label class="full"><span class="lb">문의 내용 (선택)</span><textarea name="message" rows="3" maxlength="1000" placeholder="교육 목적, 장소, 궁금한 점"></textarea></label>
+      <label><span class="lb">교육 예산<em>*</em></span><select name="budget" required><option value="">고르기</option><option value="확보됨">예산 확보됨</option><option value="견적 보고 정함">견적 받고 정할 예정</option><option value="기관 강사료 기준 있음">기관 강사료 기준이 있음</option><option value="아직 미정">아직 정하지 않음</option></select></label>
+      <div class="full msg-wrap"><span class="lb">교육 목적·문의 내용<em>*</em></span>
+        <div class="chips" aria-label="자주 쓰는 목적 넣기"><button type="button">직원들이 AI를 실제 업무에 쓰게 하고 싶어요</button><button type="button">반복 업무 시간을 줄이고 싶어요</button><button type="button">팀장·리더의 일 맡기는 방식을 바꾸고 싶어요</button><button type="button">회원사·소상공인 대상 특강이 필요해요</button><button type="button">윗선 보고용 교육 계획이 필요해요</button></div>
+        <textarea name="message" rows="4" maxlength="1000" required placeholder="위 예시를 누르거나 직접 적어 주세요. 예: 교육 목적, 희망 장소(우리 회사·외부), 참석자 AI 사용 수준, 꼭 다뤘으면 하는 업무"></textarea></div>
     </div>
     <label class="agree"><input type="checkbox" name="agree" value="동의" required> 개인정보 수집·이용에 동의해요 <span>(목적: 교육 상담·견적 안내 · 항목: 회사·이름·휴대폰·이메일 · 보관: 1년 뒤 파기)</span></label>
     <p class="rq-err" id="rq-err" role="alert"></p>
@@ -571,6 +603,12 @@ var REQUEST_ENDPOINT='https://script.google.com/macros/s/AKfycbxlEPEPRN1NQucUku4
     (window.dataLayer=window.dataLayer||[]).push({event:'biz_request_submit'});
   }
 })();
+/* 문의 예시 칩: 누르면 문의 칸에 한 줄 넣고, 다시 누르면 뺌 */
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
+  var t=document.querySelector('textarea[name=message]'),line=b.textContent,lines=t.value.split('\n').filter(function(x){return x.trim();});
+  var i=lines.indexOf(line); if(i>-1){lines.splice(i,1);b.classList.remove('on');}else{lines.push(line);b.classList.add('on');}
+  t.value=lines.join('\n');
+});});
 /* 요청서 구역이 보이면 카톡 떠 있는 버튼 숨김 */
 (function(){var fab=document.querySelector('.kakao-fab'),c=document.getElementById('contact');if(!fab||!c||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(es){es.forEach(function(e){fab.classList.toggle('hide',e.isIntersecting);});},{threshold:0.05}).observe(c);})();
