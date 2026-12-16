@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI 위임의 기술 · 기업·기관 AI 교육 출강 | 심플키</title>
-<meta name="description" content="AI 교육은 들었는데 업무가 줄지 않았다면. 일을 다시 짜서 AI에게 넘기는 법을 그 자리에서 실습하는 기업·기관 출강 교육. 대표편·팀장편·실무자편, 오프라인 3시간·하루.">
+<meta name="description" content="AI 교육은 들었는데 업무가 줄지 않았다면. 일을 다시 짜서 AI에게 맡기는 법을 그 자리에서 실습하는 기업·기관 출강 교육. 대표편·팀장편·실무자편, 오프라인 3시간·하루.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simplekey.kr/biz/">
 <meta property="og:title" content="AI 위임의 기술 · 기업·기관 AI 교육 출강 | 심플키">
-<meta property="og:description" content="일을 다시 짜서 AI에게 넘기는 법. 중소기업 150곳+의 일을 설계해 온 방식 그대로 가르칩니다.">
+<meta property="og:description" content="일을 다시 짜서 AI에게 맡기는 법. 중소기업 150곳+의 일을 설계해 온 방식 그대로 가르칩니다.">
 <meta property="og:image" content="https://simplekey.kr/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://simplekey.kr/biz/">
@@ -156,8 +156,18 @@ a{color:inherit}
 
 /* 세 편 커리큘럼 */
 .tracks{max-width:1080px;margin:54px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.vs{max-width:960px;margin:48px auto 0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.14)}
+.vs-h,.vs-r{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.3fr);align-items:center}
+.vs-h span{padding:16px 22px;font-size:15px;font-weight:800;color:#bcaca3}
+.vs-h span:last-child{background:var(--orange);color:#fff;font-size:17px}
+.vs-r{border-top:1px solid rgba(255,255,255,.12)}
+.vs-r b{padding:20px 22px;color:#fff;font-size:15px}
+.vs-o{padding:20px 22px;color:#9c8d85;font-size:16px;text-decoration:line-through;text-decoration-color:rgba(255,255,255,.25)}
+.vs-n{padding:20px 22px;background:rgba(232,114,0,.14);color:#fff;font-size:17px;font-weight:800;height:100%;display:flex;align-items:center}
+@media(max-width:820px){.vs-h,.vs-r{grid-template-columns:86px minmax(0,1fr) minmax(0,1.25fr)}.vs-h span,.vs-r b,.vs-o,.vs-n{padding:14px 10px;font-size:13px}.vs-n{font-size:14px}.vs-h span:last-child{font-size:14px}}
 .trk{background:#fff;border:1px solid var(--g200);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(35,24,21,.08)}
 .trk-hd{background:var(--brown);color:#fff;padding:26px 24px}
+.trk-hd .tgt{display:block;margin:-26px -24px 20px;padding:14px 24px;background:var(--orange);color:#fff;font-size:19px;font-weight:800;letter-spacing:-.3px}
 .trk-hd .k{color:var(--orange);font-size:14px;font-weight:800}
 .trk-hd h3{margin-top:8px;font-size:23px;font-weight:800;line-height:1.35}
 .trk-hd .who{display:inline-block;margin-top:14px;background:#fff;color:var(--ink);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
@@ -165,7 +175,7 @@ a{color:inherit}
 .trk li{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed var(--g200);font-size:16px;font-weight:600;line-height:1.45}
 .trk li:last-child{border-bottom:none}
 .trk li i{flex:none;font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.trk .out{background:var(--g50);border-top:1px solid var(--g200);padding:18px 24px;font-size:15px;color:var(--text)}
+.trk .out{min-height:86px;background:var(--g50);border-top:1px solid var(--g200);padding:18px 24px;font-size:15px;color:var(--text)}
 .trk .out b{display:block;color:var(--orange);font-size:14px;margin-bottom:4px}
 .form-note{max-width:1080px;margin:26px auto 0;background:var(--cream);border-radius:14px;padding:20px 24px;color:var(--text);font-size:16px;text-align:center}
 .form-note b{color:var(--ink)}
@@ -203,11 +213,13 @@ a{color:inherit}
 @media(max-width:820px){.tc-row,.tc-row.four{grid-template-columns:1fr 1fr;gap:40px 16px}.tc-h{margin-top:56px}}
 
 /* 진행 절차 */
-.steps{max-width:1000px;margin:52px auto 0;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
-.step{background:#fff;border:1px solid var(--g200);border-top:3px solid var(--orange);border-radius:14px;padding:22px 16px;text-align:center}
-.step .n{color:var(--orange);font-weight:800;font-size:14px}
-.step h3{margin-top:6px;font-size:18px;font-weight:800}
-.step p{margin-top:8px;color:var(--text);font-size:14.5px;line-height:1.55}
+.steps{max-width:1120px;margin:56px auto 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;counter-reset:s}
+.step{position:relative;background:var(--cream);border-radius:20px;padding:30px 18px 28px;text-align:center}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-24px;top:50%;transform:translateY(-50%);color:var(--orange);font-size:22px;font-weight:800}
+.step .n{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#fff;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px}
+.step h3{margin-top:14px;font-size:22px;font-weight:800;color:var(--ink)}
+.step p{margin-top:10px;color:#4a3c34;font-size:15.5px;font-weight:500;line-height:1.6}
+@media(max-width:900px){.step:not(:last-child)::after{display:none}.steps{gap:12px}}
 
 /* 강사 */
 .inst{max-width:980px;margin:52px auto 0;display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
@@ -248,6 +260,7 @@ a{color:inherit}
 .final h2{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.35;letter-spacing:-1px}
 .final h2 b{color:var(--orange)}
 .midcta{max-width:1080px;margin:36px auto 0;text-align:center}
+.mid-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.mid-btns .btn-kakao{display:inline-flex;align-items:center;gap:8px}
 .midcta p{color:var(--text);font-size:17px;font-weight:600;margin-bottom:14px}
 .pdf-note{margin-top:28px;color:#bcaca3;font-size:15px}
 .final .sub{margin-top:16px;color:#cfc2b9;font-size:clamp(16px,2vw,19px)}
@@ -315,6 +328,14 @@ a{color:inherit}
 @media(max-width:820px){.kakao-fab{width:54px;height:54px}.kakao-fab svg{width:27px!important;height:27px!important}}
 /* 교육 현장 구획 (생각정리클래스 꼴, 우리 색) */
 .sec-a{background:#fff;text-align:center;padding:88px 0 80px}
+.ind-grid{list-style:none;max-width:1040px;margin:44px auto 0;padding:0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:left}
+.ind-grid li{background:var(--cream,#F5F0EA);border-radius:16px;padding:22px 22px 24px}
+.ind-grid .ind{display:block;color:var(--orange);font-size:14px;font-weight:800;margin-bottom:8px}
+.ind-grid b{display:block;color:var(--ink);font-size:18px;font-weight:700;line-height:1.5;word-break:keep-all}
+.ind-note{margin:16px 24px 40px;text-align:center;font-size:14px;color:#8a7d75}
+@media(max-width:820px){.ind-grid{grid-template-columns:1fr;gap:10px;margin-top:28px;padding:0 20px}.ind-grid li{padding:16px 18px}.ind-grid b{font-size:16px}}
+.ind-sub{margin:14px 24px 0;font-size:17px;color:#6b5f58}
+.hs-card figcaption.ind-band{padding:14px 22px;background:var(--orange);font-size:20px;font-weight:800;text-align:center;display:block}
 .ha-title{font-size:clamp(24px,3.2vw,38px);font-weight:800;line-height:1.4;letter-spacing:-.5px;margin:0 24px;color:var(--ink)}
 .ha-title em{font-style:normal;color:var(--orange)}
 .hs{margin-top:44px}
@@ -339,6 +360,8 @@ a{color:inherit}
 /* 첫 화면 (도화스피치 꼴 참고: 어두운 강의 사진 + 가운데 질문 + 굵은 소개 세 줄, 비율 = 제목 1 : 소개 0.45) */
 .hero.hero-d{min-height:calc(100vh - 78px);display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 24px;background:linear-gradient(rgba(16,10,8,.78),rgba(16,10,8,.82)),url(/assets/oneday/m/lecture-big.jpg) center 60%/cover no-repeat #1c120f}
 .hd-in{max-width:820px}
+.hd-eb{display:inline-block;color:var(--orange);font-weight:700;font-size:15px;letter-spacing:2px;margin-bottom:26px}
+@media(max-width:820px){.hd-eb{font-size:13px;letter-spacing:1px;margin-bottom:18px}}
 .hd-q{font-size:clamp(30px,3.4vw,46px);font-weight:800;line-height:1.3;letter-spacing:-1px;color:#fff;margin:0}
 .hd-q em{font-style:normal;color:var(--orange)}
 .hd-sub{margin:40px 0 0;font-size:clamp(17px,1.85vw,27px);line-height:1.75;font-weight:700;color:#fff}
@@ -404,6 +427,31 @@ a{color:inherit}
   .kakao-fab{right:14px;bottom:14px;padding:13px 16px 13px 13px;font-size:14px}
 }
 @media(max-width:520px){.cats{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+
+/* 카톡 후기 카드: 메인 홈과 같은 꼴 */
+#kakao-review{--cream2:#EBE3D8;--white:#fff}
+
+#kakao-review{--brown:#231815;--orange:#E87200;--cream:#F5F0EA;--cream2:#EBE3D8;--white:#FFFFFF;--ink:#231815;--text:#6E5D48}
+#kakao-review *{box-sizing:border-box}#kakao-review ul{margin:0;padding:0}
+dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
+#kakao-review .sec{background:var(--cream);padding:100px 24px}#kakao-review .eyebrow-d{display:block;text-align:center;color:var(--orange);font-weight:700;font-size:16px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}#kakao-review .sec-title{text-align:center;font-size:clamp(27px,3.6vw,42px);font-weight:700;letter-spacing:-1px;line-height:1.32;color:var(--ink);text-wrap:balance}#kakao-review .sec-sub{text-align:center;margin-top:14px;font-size:16px;color:var(--text)}#kakao-review .grid{max-width:1120px;margin:56px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;list-style:none}#kakao-review .card{display:flex;flex-direction:column;width:100%;height:100%;text-align:left;font:inherit;color:inherit;background:var(--white);border:1px solid var(--cream2);border-radius:18px;padding:10px 10px 16px;cursor:zoom-in;transition:transform .2s,border-color .2s}#kakao-review .card:hover{transform:translateY(-4px);border-color:var(--orange)}#kakao-review .shot{position:relative;display:block;overflow:hidden;border-radius:10px;line-height:0}#kakao-review .shot img{display:block;width:100%;height:auto}#kakao-review .hl{position:absolute;border:2.5px solid var(--orange);border-radius:3px;pointer-events:none}#kakao-review .ttl{display:block;margin:8px 8px 0;font-size:19px;font-weight:700;letter-spacing:-.5px;line-height:1.35;color:var(--ink)}#kakao-review .ttl b{color:var(--orange);font-weight:700}#kakao-review .sub{display:block;margin:6px 8px 0;font-size:16px;color:var(--text)}#kakao-review .note{max-width:1120px;margin:30px auto 0;text-align:center;font-size:16px;color:var(--text)}dialog.krv{border:none;background:transparent;max-width:min(92vw,720px);max-height:92vh;margin:auto;overflow:visible}dialog.krv::backdrop{background:var(--brown)}dialog.krv .pop{position:relative;line-height:0;border-radius:12px;overflow:hidden}dialog.krv .pop img{display:block;max-height:84vh;max-width:100%;width:auto;height:auto;margin:0 auto}dialog.krv .x{display:block;margin:14px auto 0;background:var(--white);color:var(--ink);border:none;border-radius:999px;padding:10px 26px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}@media(max-width:1000px){#kakao-review .grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){#kakao-review .sec{padding:64px 16px}#kakao-review .grid{gap:12px}#kakao-review .ttl{font-size:16px;margin:12px 4px 0}#kakao-review .sub{font-size:14px;margin:4px 4px 0}#kakao-review .card{padding:8px 8px 12px}}#kakao-review .card b{white-space:nowrap}#kakao-review .shot{background:#f3f3f3;aspect-ratio:640/420}#kakao-review .shot img{width:100%;height:100%;object-fit:contain;object-position:center top}#kakao-review .svc{line-height:1.2;font-size:14px;font-weight:700;padding:6px 11px;border-radius:999px;border:2px solid}#kakao-review .svc.ai{background:#CC4400;border-color:#CC4400;color:#fff}#kakao-review .svc.sys{background:#FDE6D2;border-color:#FDE6D2;color:#B34700}#kakao-review .shot{position:relative}#kakao-review .quote{position:absolute;left:50%;transform:translate(-50%,-50%);width:92%;background:#fff;border:3px solid #E5251E;border-radius:0;padding:6px 10px;font-size:15px;font-weight:500;letter-spacing:-.3px;line-height:1.4;color:#191919;box-shadow:0 2px 8px rgba(0,0,0,.2);word-break:keep-all}#kakao-review .tags{display:flex;gap:6px;margin:14px 8px 0;flex-wrap:wrap}#kakao-review .chip,#kakao-review .svc{display:inline-flex;align-items:center;justify-content:center;line-height:1;}#kakao-review .chip{background:var(--brown);color:#fff;font-size:14px;font-weight:700;padding:6px 11px;border-radius:999px}#kakao-review .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:560px){#kakao-review .chip,#kakao-review .svc{font-size:11px!important;padding:3px 8px!important}#kakao-review .tags{margin:10px 4px 0!important;gap:4px!important}#kakao-review .ttl{font-size:15px!important}#kakao-review .sub{font-size:12px!important}}@media(max-width:1000px){#kakao-review .ttl{font-size:16px!important}#kakao-review .sub{font-size:13px!important}#kakao-review .chip,#kakao-review .svc{font-size:12px!important;padding:4px 9px!important}}@media(max-width:1000px){#kakao-review .quote{font-size:11px!important;line-height:1.35!important;padding:3px 5px!important;width:94%!important;border-width:2px!important}#kakao-review .ttl{white-space:nowrap;overflow:hidden;text-overflow:clip}}@media(max-width:560px){#kakao-review .ttl{font-size:13px!important;letter-spacing:-.3px}#kakao-review .quote{font-size:9.5px!important;width:95%!important}#kakao-review .chip,#kakao-review .svc{font-size:10px!important;padding:3px 7px!important}}
+  
+dialog.krv{--brown:#231815;--white:#fff;--ink:#231815}
+#kakao-review .kr-wrap{overflow:hidden;margin:56px -24px 0;mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
+#kakao-review .grid.kr-track{display:flex;gap:22px;width:max-content;max-width:none;margin:0;animation:kr-slide 40s linear infinite}
+#kakao-review .kr-track:hover{animation-play-state:paused}
+#kakao-review .kr-track>li{flex:0 0 280px}
+@keyframes kr-slide{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 11px))}}
+@media(max-width:560px){#kakao-review .kr-track>li{flex-basis:220px}#kakao-review .grid.kr-track{gap:12px}}
+@media(prefers-reduced-motion:reduce){#kakao-review .kr-track{animation:none}}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:90;background:rgba(35,24,21,.97);border-top:1px solid rgba(255,255,255,.12);transform:translateY(110%);transition:transform .3s ease}
+.sticky-cta.show{transform:translateY(0)}
+.sc-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 22px}
+.sc-tx{display:flex;flex-direction:column;line-height:1.3;color:#fff}.sc-tx b{font-size:15px;font-weight:800}.sc-tx span{font-size:12px;color:#bcaca3}
+.sc-bt{display:flex;gap:10px;flex-shrink:0}
+.sc-k,.sc-btn{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.sc-k{background:#FEE500;color:#191919}.sc-btn{background:var(--orange);color:#fff}
+@media(max-width:640px){.sc-tx{display:none}.sc-bt{width:100%}.sc-k,.sc-btn{flex:1;justify-content:center;padding:13px 10px}}
 </style>
 <link rel="stylesheet" href="/system/site-nav.css">
 </head>
@@ -421,14 +469,15 @@ a{color:inherit}
   <nav class="sk-plist" aria-label="주 메뉴"><a href="/about/">회사 소개</a><a href="/">컨설팅</a><a href="/biz/" aria-current="page">교육</a><a href="/review/">후기</a><a href="https://blog.naver.com/besimple2122" target="_blank" rel="noopener">칼럼</a></nav>
   <div class="sk-pbtns"><a class="sk-pcta" href="#request" data-req="1" data-ev="biz_nav_cta">출강 요청하기</a><a class="sk-pkakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_nav_kakao"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡으로 문의</a></div>
 </div>
-<a class="mbar" href="#request" data-req="1" data-ev="biz_mbar_cta">출강 요청하기</a>
+<div class="sticky-cta" id="stickyCta"><div class="sc-in"><div class="sc-tx"><b>기업·기관 출강 교육 「AI 위임의 기술」</b><span>대표가 직접 검토하고 연락드려요</span></div><div class="sc-bt"><a class="sc-k" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_bar_kakao"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡 상담</a><a class="sc-btn" href="#request" data-req="1" data-ev="biz_bar_cta">출강 요청하기</a></div></div></div>
 
 <!-- 1. 첫 화면 (근거: 확정 팸플릿 표지 D27) -->
 <!-- 1. 첫 화면: 도화스피치 기업 출강 페이지 첫 화면 꼴(강의 사진 화면 가득 + 가운데 큰 질문 카피 + 소개 세 줄), 지영님 12/16 12:52 「걍 5번 레퍼런스 참고해서 진행해」 -->
 <header class="hero hero-d">
   <div class="hd-in">
+    <span class="hd-eb">기업·기관 출강 교육 「AI 위임의 기술」</span>
     <h1 class="hd-q"><em>AI 교육 강사</em><br>찾고 계신가요?</h1>
-    <p class="hd-sub">150곳의 일을 설계한 대표가<br><b>일을 AI에게 넘기는 법</b>을<br>직접 찾아가 가르칩니다.</p>
+    <p class="hd-sub">150곳 회사의 업무 시스템을 만든 대표가<br><b>반복 업무를 AI에게 맡기는 법</b>을<br>직접 찾아가 가르칩니다.</p>
     <a class="btn btn-main hd-cta" href="#request" data-req="1" data-ev="biz_hero_cta">출강 요청하기</a>
   </div>
 </header>
@@ -452,74 +501,44 @@ a{color:inherit}
     <div><span>02</span>무슨 일을 AI에게 맡길지 못 정한 채 교육이 끝나요</div>
     <div><span>03</span>한두 사람만 잘 쓰고, 조직의 일하는 방식은 그대로예요</div>
   </div>
-  <p class="pain-foot">문제는 도구가 아니라 <b>일을 넘기는 방법</b>입니다.</p>
+  <p class="pain-foot">문제는 도구가 아니라 <b>일을 맡기는 방법</b>입니다.</p>
 </section>
 
 <!-- 4. 다른 점 셋 (근거: 제안서) -->
 <section class="sec bg-dark">
   <span class="eyebrow-d">DIFFERENCE</span>
   <h2 class="sec-title">「AI 위임의 기술」은<br>이렇게 다릅니다</h2>
-  <div class="diff">
-    <div><span class="n">01</span><h3>도구 사용법이 아니라<br>업무 흐름부터</h3><p>내 일을 꺼내 놓고, 내가 할 일과 넘길 일을 먼저 가릅니다.</p></div>
-    <div><span class="n">02</span><h3>그 자리에서<br>실제로 넘겨 봅니다</h3><p>사내에서 쓸 수 있는 AI로 반복 업무를 직접 맡겨 보는 실습이 세 편 모두 들어 있어요.</p></div>
-    <div><span class="n">03</span><h3>끝에는<br>실천 계획 한 장</h3><p>교육이 끝나면 30일 위임 로드맵·다음 분기 실천 계획을 들고 돌아갑니다.</p></div>
-  </div>
+  <div class="vs"><div class="vs-h"><span></span><span>보통의 AI 교육</span><span>AI 위임의 기술</span></div><div class="vs-r"><b>가르치는 사람</b><span class="vs-o">AI 도구를 소개하는 강사</span><span class="vs-n">150곳 회사의 업무 시스템을 만든 컨설팅 대표</span></div><div class="vs-r"><b>어디서 시작하나</b><span class="vs-o">도구 기능과 프롬프트</span><span class="vs-n">우리 회사가 지금 하는 일 목록</span></div><div class="vs-r"><b>실습</b><span class="vs-o">모두 같은 예제를 따라 하기</span><span class="vs-n">사전 인터뷰로 고른 우리 회사 실제 업무</span></div><div class="vs-r"><b>끝나고 남는 것</b><span class="vs-o">배운 기능 몇 가지</span><span class="vs-n">맡길 일 목록 · 업무 매뉴얼 · 30일 계획표</span></div></div>
 </section>
 
 <span id="programs"></span>
 <!-- 4-1. 교육 현장: 생각정리클래스 출강 페이지 구획 꼴 그대로(실적 한 줄 → 현장 사진 카드 슬라이드 → 버튼 두 개), 지영님 12/16 12:24 「가져온걸 본문 섹션으로 추가하고 그대로」, 레퍼런스 = 구획 재료표 tcs1 -->
 <section class="sec-a" id="field">
-  <h2 class="ha-title">대표가 직접 찾아가<br><em>그 자리에서 같이 넘겨 봅니다</em></h2>
+  <span class="eyebrow-d">CASE</span>
+  <h2 class="ha-title">업종 가리지 않고 현장을 다니며<br><em>업무 위임 노하우를 완성했습니다</em></h2>
+  <p class="ind-sub">채석장부터 식품 공장, 뷰티 브랜드까지 150곳의 현장에서 찾은 비법, 그대로 알려 드립니다.</p>
   <div class="hs">
     <div class="hs-track" id="hs-track">
-      <figure class="hs-card"><img src="/assets/oneday/m/lecture-me.jpg" alt="강의 현장" loading="lazy"><figcaption><span class="hs-tag">강의</span><b>AI 위임의 기술</b><span>대표가 직접 진행하는 기업 출강</span></figcaption></figure>
-      <figure class="hs-card"><img src="/assets/oneday/m/site-academy-slide.jpg" alt="직원 교육 현장" loading="lazy"><figcaption><span class="hs-tag">직원 교육</span><b>일을 AI에게 넘기는 법</b><span>대표·직원 대상 유료 과정</span></figcaption></figure>
-      <figure class="hs-card"><img src="/assets/oneday/m/site-academy-desk.jpg" alt="실습 현장" loading="lazy"><figcaption><span class="hs-tag">실습</span><b>그 자리에서 내 업무로</b><span>노트북을 펴고 바로 넘겨 봐요</span></figcaption></figure>
-      <figure class="hs-card"><img src="/assets/oneday/m/site-quarry-meeting.jpg" alt="팀 워크숍 현장" loading="lazy"><figcaption><span class="hs-tag">팀 워크숍</span><b>회사로 찾아가는 출강</b><span>우리 팀 업무로 맞춤 실습</span></figcaption></figure>
-      <figure class="hs-card"><img src="/assets/oneday/m/site-office-meeting.jpg" alt="소규모 현장" loading="lazy"><figcaption><span class="hs-tag">소규모</span><b>대표·팀장 집중 워크숍</b><span>소수 정예로 깊게</span></figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-quarry.jpg" alt="채석장" loading="lazy"><figcaption class="ind-band">채석장</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-factory.jpg" alt="식품 공장" loading="lazy"><figcaption class="ind-band">식품 공장</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-print.jpg" alt="인쇄 공장" loading="lazy"><figcaption class="ind-band">인쇄 공장</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-dental.jpg" alt="치과" loading="lazy"><figcaption class="ind-band">치과</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-academy.jpg" alt="학원" loading="lazy"><figcaption class="ind-band">학원</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-ecommerce.jpg" alt="이커머스" loading="lazy"><figcaption class="ind-band">이커머스</figcaption></figure>
+      <figure class="hs-card"><img src="/assets/oneday/m/ind/ind-beauty.jpg" alt="뷰티 브랜드" loading="lazy"><figcaption class="ind-band">뷰티 브랜드</figcaption></figure>
     </div>
-    <div class="hs-dots" id="hs-dots"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hs-dots" id="hs-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
-  <div class="ha-btns">
-    <a class="ha-btn ha-main" href="#request" data-req="1" data-ev="biz_field_cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm17.71-10.21a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>출강 요청서 작성하기</a>
-    <a class="ha-btn ha-line" href="#curriculum" data-ev="biz_field_curriculum">과정 먼저 보기</a>
-  </div>
-</section>
-
-<!-- 5. 세 편 커리큘럼 (근거: 확정 팸플릿 커리큘럼 장 D27, 문구 그대로) -->
-<section class="sec" id="curriculum">
-  <span class="eyebrow-d">CURRICULUM</span>
-  <h2 class="sec-title">누가 듣나요?<br>대상에 맞는 과정을 고르세요</h2>
-  <p class="sec-sub">과정마다 주요 커리큘럼은 같고, 대상별로 맞춤화합니다. (협의 후 결정)</p>
-  <div class="tracks">
-    <div class="trk" id="t-ceo">
-      <div class="trk-hd"><span class="k">대표편</span><h3>사장이 없어도<br>돌아가는 회사 만들기</h3><span class="who">1~10인 사장님·대표</span></div>
-      <ol><li><i>1</i>내 업무 꺼내놓기</li><li><i>2</i>내가 할 일과 넘길 일 가르기</li><li><i>3</i>넘길 일 매뉴얼 작성 실습</li><li><i>4</i>반복 업무 AI한테 맡겨보기</li><li><i>5</i>향후 30일 위임 로드맵 세우기</li></ol>
-      <div class="out"><b>교육 산출물</b>위임 목록 · 업무 매뉴얼 · 30일 위임 로드맵</div>
-    </div>
-    <div class="trk" id="t-lead">
-      <div class="trk-hd"><span class="k">팀장편</span><h3>팀 일을<br>AI에게 넘기는 법</h3><span class="who">팀장·관리자·경영진</span></div>
-      <ol><li><i>1</i>일을 나눴는데 왜 더 바쁠까?</li><li><i>2</i>사람과 AI 역할 나누기</li><li><i>3</i>팀 업무 AI한테 맡겨보기</li><li><i>4</i>AI에게 지시하고 보고받는 팀 규칙</li><li><i>5</i>다음 분기 실천 계획 수립</li></ol>
-      <div class="out"><b>교육 산출물</b>팀 위임 설계도 · 다음 분기 실천 계획</div>
-    </div>
-    <div class="trk" id="t-staff">
-      <div class="trk-hd"><span class="k">실무자편</span><h3>하루 4시간<br>반복 업무 삭제하기</h3><span class="who">팀 단위 (팀장+팀원)</span></div>
-      <ol><li><i>1</i>사전 인터뷰로 우리 팀 맞춤 설계</li><li><i>2</i>팀 일 꺼내놓고 병목 진단</li><li><i>3</i>내가 할 일과 AI 몫 나누기</li><li><i>4</i>내 반복 업무 AI에 넘겨 보기</li><li><i>5</i>팀 표준화와 실천 계획 수립</li></ol>
-      <div class="out"><b>교육 산출물</b>팀 업무 지도 · 팀 공용 AI 스킬 · 실천 계획</div>
-    </div>
-  </div>
-  <div class="midcta"><p>어느 과정이 맞을지 모르겠다면, 대상과 인원만 알려 주세요.</p><a class="btn btn-main" href="#request" data-req="1" data-ev="biz_mid_curriculum">출강 요청하기</a></div>
-  <p class="form-note"><b>오프라인 진행 (3~6시간)</b> · 시간과 구성은 협의. 사전 인터뷰로 팀별·회사별 맞춤 커리큘럼을 짜고, 사내에서 쓸 수 있는 AI에 맞춰 실습 방식을 정합니다.</p>
 </section>
 
 <!-- 8. 강사 소개 (근거: 확정 팸플릿 강사 장 D27) -->
 <section class="sec bg-cream" id="instructor">
   <span class="eyebrow-d">INSTRUCTOR</span>
-  <h2 class="sec-title">150곳 넘는 회사의 일을 직접<br>사람과 AI한테 넘겨 본 사람이 가르칩니다</h2>
+  <h2 class="sec-title">150곳 회사의 일을<br>직접 바꿔 본 사람이 가르칩니다</h2>
   <div class="inst">
     <div class="ph"><img src="/assets/founder.jpg" alt="심플키 대표 서지영"></div>
     <div>
-      <h3>서지영<small>심플키 대표 · 위임 시스템 전문가</small></h3>
+      <h3>서지영<small>심플키 대표 · AI 업무 시스템 전문가</small></h3>
       <ul>
         <li><b>현)</b> 심플키 대표 (2022~)<span>AI 업무 시스템 컨설팅 회사</span></li>
         <li><b>현)</b> 패스트캠퍼스 강사 (2026~)<span>「클로드 AI 비서 3명으로 모든 업무 끝! 24시간 돌아가는 에이스팀」</span></li>
@@ -528,7 +547,7 @@ a{color:inherit}
         <li><b>현)</b> 기업 출강·고객사 팀 워크숍 (2023~)<span>오프라인 워크숍·직원 교육 100회+</span></li>
       </ul>
       <div class="inst-nums">
-        <div><b>150곳+</b>함께 일을 설계한 중소기업</div>
+        <div><b>150곳+</b>업무 시스템을 함께 만든 중소기업</div>
         <div><b>5년차</b>2022년부터 업무 시스템 컨설팅</div>
         <div><b>100회+</b>기업 출강·직원 교육 워크숍</div>
       </div>
@@ -536,35 +555,89 @@ a{color:inherit}
   </div>
 </section>
 
-<!-- 9. 후기: 매출 성과 말고 「교육·워크숍을 받아 보니 어땠나」 말만 골랐다 (출처 = 볼트 「0 후기·포트폴리오 표 (정본)」, 모두 지영님 확정 또는 계약서 공개 동의분. 표기는 메인 페이지 카톡 후기처럼 업종으로) -->
-<section class="sec bg-cream" id="reviews">
-  <span class="eyebrow-d">REVIEW</span>
-  <h2 class="sec-title">교육·컨설팅을 받은 분들이<br>직접 남긴 말</h2>
-  <p class="sec-sub">기능을 배우는 시간이 아니라, 우리 회사 일에 바로 적용하는 시간이었다는 말이 가장 많아요.</p>
-  <div class="rvs">
-    <div class="rv"><q>심플키 교육을 들으면서 단순히 기능만 배우는 게 아니라, 실무에서 어떻게 활용해야 효율적인지에 대해 많이 배울 수 있었던 시간이었습니다.</q><div class="who"><b>피부과 · 30인+</b><i>직원 교육</i></div></div>
-    <div class="rv"><q>진짜 핵심은 "툴이 아니라 시스템"이라는 걸 느꼈어요.</q><div class="who"><b>건기식 브랜드</b><i>업무 시스템 컨설팅</i></div></div>
-    <div class="rv"><q>어떻게 어디서부터 해야하는건지 감이 안오고 너무 막막했습니다. 오늘 심플키만나고 4시간만에 해결이 되었습니다..</q><div class="who"><b>마케팅 회사</b><i>AI 교육</i></div></div>
-    <div class="rv"><q>가장 큰 변화… 전직원 비즈니스 흐름 공유로 회사의 방향성 인지도 UP</q><div class="who"><b>제조공장</b><i>업무 시스템 컨설팅</i></div></div>
+<!-- 5. 세 편 커리큘럼 (근거: 확정 팸플릿 커리큘럼 장 D27, 문구 그대로) -->
+<section class="sec" id="curriculum">
+  <span class="eyebrow-d">CURRICULUM</span>
+  <h2 class="sec-title">누구에게 필요한 교육인가요?<br>대상에 맞는 과정을 고르세요</h2>
+  <p class="sec-sub">세 과정의 뼈대는 같고, 듣는 사람에 맞춰 예시와 실습을 바꿔요. 구성은 상담 때 정해요.</p>
+  <div class="tracks">
+    <div class="trk" id="t-ceo">
+      <div class="trk-hd"><span class="tgt">1인 기업·자영업자·소상공인</span><h3>사장이 없어도<br>돌아가는 회사 만들기</h3></div>
+      <ol><li><i>1</i>내가 하는 일 전부 적어 보기</li><li><i>2</i>직접 할 일과 맡길 일 나누기</li><li><i>3</i>맡길 일의 업무 매뉴얼 써 보기</li><li><i>4</i>반복 업무 AI한테 맡겨보기</li><li><i>5</i>30일 동안 맡길 일 계획 세우기</li></ol>
+      <div class="out"><b>교육 산출물</b>맡길 일 목록 · 업무 매뉴얼 · 30일 계획표</div>
+    </div>
+    <div class="trk" id="t-lead">
+      <div class="trk-hd"><span class="tgt">팀장·관리자·경영진</span><h3>팀 일을<br>AI에게 넘기는 법</h3></div>
+      <ol><li><i>1</i>일을 나눠 줬는데 왜 팀장이 더 바쁠까?</li><li><i>2</i>사람과 AI 역할 나누기</li><li><i>3</i>팀 업무 AI한테 맡겨보기</li><li><i>4</i>AI에게 일 시키는 팀 규칙 만들기</li><li><i>5</i>다음 분기 실행 계획 세우기</li></ol>
+      <div class="out"><b>교육 산출물</b>팀 업무 분담표 · 다음 분기 실행 계획</div>
+    </div>
+    <div class="trk" id="t-staff">
+      <div class="trk-hd"><span class="tgt">팀 단위</span><h3>하루 4시간<br>반복 업무 삭제하기</h3></div>
+      <ol><li><i>1</i>사전 인터뷰로 우리 팀 맞춤 설계</li><li><i>2</i>팀 업무를 적어 보고 막히는 곳 찾기</li><li><i>3</i>내가 할 일과 AI가 할 일 나누기</li><li><i>4</i>내 반복 업무 AI에게 맡겨 보기</li><li><i>5</i>팀 규칙과 실행 계획 세우기</li></ol>
+      <div class="out"><b>교육 산출물</b>팀 업무 목록 · 팀 공용 AI 설정 · 실행 계획</div>
+    </div>
   </div>
-  <div class="midcta"><p>우리 직원·회원에게도 맞을지, 상담에서 먼저 확인해 보세요.</p><a class="btn btn-main" href="#request" data-req="1" data-ev="biz_mid_review">출강 요청하기</a></div>
 </section>
+<section class="sec bg-cream" id="kakao-review"><span id="reviews"></span>
+  <span class="eyebrow-d">REVIEW</span>
+  <h2 class="sec-title">회사·팀 단위로 교육을 받은 분들이<br>직접 남긴 말</h2>
+  <p class="sec-sub">카드를 누르면 카톡 원문을 볼 수 있어요</p>
+  <div class="kr-wrap"><ul class="grid kr-track">
+<li><button class="card" type="button" data-open="d-emmitt2" aria-label="피부과 직원 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-emmitt2.png" alt="" loading="lazy"><span class="quote" style="top:24%">단순히 기능만 배우는 게 아니라, 실무에서 어떻게 활용해야 효율적인지</span></span><span class="tags"><span class="chip">피부과 30인+</span><span class="svc sys">직원 교육</span></span>
+<span class="ttl">기능이 아니라 <b>실무 활용법</b>을 배웠어요</span><span class="sub"><strong>에미뜨의원</strong> 실장님</span></button></li>
+<li><button class="card" type="button" data-open="d-goodfeel" aria-label="마케팅 회사 AI 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-goodfeel.png" alt="" loading="lazy"><span class="quote" style="top:50.1%">근데 오늘 심플키만나고 4시간만에 해결이 되었습니다..</span></span><span class="tags"><span class="chip">마케팅 회사</span><span class="svc sys">AI 교육</span></span>
+<span class="ttl">막막했던 일이 <b>4시간</b> 만에 해결</span><span class="sub"><strong>굿필마케팅 이혜림</strong> 대표님</span></button></li>
+<li><button class="card" type="button" data-open="d-moven" aria-label="이커머스 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-moven.png" alt="" loading="lazy"><span class="quote" style="top:36%">현재 하고있는 업무들을 쪼개보니 이렇게나 많은지도 몰랐으며</span></span><span class="tags"><span class="chip">이커머스</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl">업무를 쪼개 보니 <b>이렇게 많은 줄</b> 몰랐어요</span><span class="sub"><strong>모벤글로벌 명희준</strong> 대표님</span></button></li>
+<li><button class="card" type="button" data-open="d-gng" aria-label="광고대행 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-gng.png" alt="" loading="lazy"><span class="quote" style="top:80%">반복적인 일을 위임하고, 대표는 회사의 제일 중요한 일을 해야하는데</span></span><span class="tags"><span class="chip">광고대행 5인</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl">대표가 <b>맡겨야 할 일</b>이 보였어요</span><span class="sub"><strong>지엔지기획 장진범</strong> 대표님</span></button></li>
+<li><button class="card" type="button" data-open="d-dooz" aria-label="스튜디오 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-dooz.png" alt="" loading="lazy"><span class="quote" style="top:64.2%">특히 제가 계속 더블체크 안해도 되서 좋고</span></span><span class="tags"><span class="chip">스튜디오</span><span class="svc sys">AI 교육</span></span>
+<span class="ttl">더블체크 안 해도 돼서 좋아요</span><span class="sub"><strong>더즈 스튜디오 황시연</strong> 대표님</span></button></li>
+<li><button class="card" type="button" data-open="d-mebl" aria-label="향수 브랜드 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-mebl.png" alt="" loading="lazy"><span class="quote" style="top:40%">심플키 덕분에 업무 흐름에 대해 파악할 수 있게 되었고</span></span><span class="tags"><span class="chip">향수 브랜드</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl"><b>업무 흐름</b>이 한눈에 보였어요</span><span class="sub"><strong>메블릭퍼퓸 이가은</strong> 대표님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-emmitt2" aria-label="피부과 직원 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-emmitt2.png" alt="" loading="lazy"><span class="quote" style="top:24%">단순히 기능만 배우는 게 아니라, 실무에서 어떻게 활용해야 효율적인지</span></span><span class="tags"><span class="chip">피부과 30인+</span><span class="svc sys">직원 교육</span></span>
+<span class="ttl">기능이 아니라 <b>실무 활용법</b>을 배웠어요</span><span class="sub"><strong>에미뜨의원</strong> 실장님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-goodfeel" aria-label="마케팅 회사 AI 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-goodfeel.png" alt="" loading="lazy"><span class="quote" style="top:50.1%">근데 오늘 심플키만나고 4시간만에 해결이 되었습니다..</span></span><span class="tags"><span class="chip">마케팅 회사</span><span class="svc sys">AI 교육</span></span>
+<span class="ttl">막막했던 일이 <b>4시간</b> 만에 해결</span><span class="sub"><strong>굿필마케팅 이혜림</strong> 대표님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-moven" aria-label="이커머스 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-moven.png" alt="" loading="lazy"><span class="quote" style="top:36%">현재 하고있는 업무들을 쪼개보니 이렇게나 많은지도 몰랐으며</span></span><span class="tags"><span class="chip">이커머스</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl">업무를 쪼개 보니 <b>이렇게 많은 줄</b> 몰랐어요</span><span class="sub"><strong>모벤글로벌 명희준</strong> 대표님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-gng" aria-label="광고대행 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-gng.png" alt="" loading="lazy"><span class="quote" style="top:80%">반복적인 일을 위임하고, 대표는 회사의 제일 중요한 일을 해야하는데</span></span><span class="tags"><span class="chip">광고대행 5인</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl">대표가 <b>맡겨야 할 일</b>이 보였어요</span><span class="sub"><strong>지엔지기획 장진범</strong> 대표님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-dooz" aria-label="스튜디오 교육 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-dooz.png" alt="" loading="lazy"><span class="quote" style="top:64.2%">특히 제가 계속 더블체크 안해도 되서 좋고</span></span><span class="tags"><span class="chip">스튜디오</span><span class="svc sys">AI 교육</span></span>
+<span class="ttl">더블체크 안 해도 돼서 좋아요</span><span class="sub"><strong>더즈 스튜디오 황시연</strong> 대표님</span></button></li>
+<li aria-hidden="true"><button tabindex="-1" class="card" type="button" data-open="d-mebl" aria-label="향수 브랜드 워크숍 후기 원본 보기">
+<span class="shot"><img src="/assets/kakao-review/card-mebl.png" alt="" loading="lazy"><span class="quote" style="top:40%">심플키 덕분에 업무 흐름에 대해 파악할 수 있게 되었고</span></span><span class="tags"><span class="chip">향수 브랜드</span><span class="svc sys">팀 워크숍</span></span>
+<span class="ttl"><b>업무 흐름</b>이 한눈에 보였어요</span><span class="sub"><strong>메블릭퍼퓸 이가은</strong> 대표님</span></button></li>
+  </ul></div>
+</section>
+<dialog class="krv" id="d-emmitt2"><div class="pop"><img src="/assets/kakao-review/pop-emmitt2.png" alt="피부과 30인+ 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog><dialog class="krv" id="d-goodfeel"><div class="pop"><img src="/assets/kakao-review/pop-goodfeel.png" alt="마케팅 회사 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog><dialog class="krv" id="d-moven"><div class="pop"><img src="/assets/kakao-review/pop-moven.png" alt="이커머스 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog><dialog class="krv" id="d-gng"><div class="pop"><img src="/assets/kakao-review/pop-gng.png" alt="광고대행 5인 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog><dialog class="krv" id="d-dooz"><div class="pop"><img src="/assets/kakao-review/pop-dooz.png" alt="스튜디오 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog><dialog class="krv" id="d-mebl"><div class="pop"><img src="/assets/kakao-review/pop-mebl.png" alt="향수 브랜드 카톡 원문"></div><form method="dialog"><button class="x" aria-label="닫기">닫기</button></form></dialog>
 
 <!-- 7. 진행 절차 (근거: 제안서 05장, 계획 문서 퍼널) -->
 <section class="sec">
   <span class="eyebrow-d">PROCESS</span>
-  <h2 class="sec-title">문의부터 실천까지, 이렇게 진행해요</h2>
+  <h2 class="sec-title">문의부터 실제 교육까지, 이렇게 진행돼요</h2>
   <div class="steps">
     <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>출강 요청서를 남겨 주세요. 대표가 직접 검토하고 연락드려요.</p></div>
     <div class="step"><span class="n">STEP 2</span><h3>사전 인터뷰</h3><p>회사의 AI 환경과 고민을 질문지로 확인해요.</p></div>
     <div class="step"><span class="n">STEP 3</span><h3>맞춤 구성</h3><p>대상·인원·시간에 맞춰 커리큘럼과 실습을 짜요.</p></div>
-    <div class="step"><span class="n">STEP 4</span><h3>출강</h3><p>오프라인으로 찾아가 실제로 넘겨 보는 실습까지.</p></div>
-    <div class="step"><span class="n">STEP 5</span><h3>실천 계획</h3><p>교육 뒤 바로 쓸 실천 계획을 들고 돌아가요.</p></div>
+    <div class="step"><span class="n">STEP 4</span><h3>출강 교육</h3><p>회사·기관으로 찾아가 실제 업무로 실습까지 해요.</p></div>
+    <div class="step"><span class="n">STEP 5</span><h3>실행 계획</h3><p>30일 동안 AI에게 맡길 일 계획표를 들고 돌아가요.</p></div>
   </div>
 </section>
 
 <!-- 10. 자주 묻는 질문 (근거: 계획 문서 9번 칸 · 팸플릿 하단) -->
-<section class="sec">
+<section class="sec bg-cream">
   <span class="eyebrow-d">FAQ</span>
   <h2 class="sec-title">자주 묻는 질문</h2>
   <div class="faq">
@@ -619,8 +692,7 @@ a{color:inherit}
   </div>
 </footer>
 
-<a class="kakao-fab" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" aria-label="간단한 질문은 카카오톡으로" data-ev="biz_kakao_fab">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg></a>
+
 
 <script>
 /* 네이버 검색광고 전환 추적 (근거: 볼트 「B2B 교육 파워링크 세팅안 (2026-12-15)」 1절 성공 = [출강 상담 신청]·[카톡] 클릭, 「검색광고 실행 체크리스트 (정본)」 wcs.trans 현행판).
@@ -706,5 +778,7 @@ document.querySelectorAll('[data-ev]').forEach(function(a){a.addEventListener('c
 });});
 </script>
 <script src="/system/site-nav.js" defer></script>
+<script>document.querySelectorAll('[data-open]').forEach(function(x){x.addEventListener('click',function(){document.getElementById(x.dataset.open).showModal()})});document.querySelectorAll('dialog.krv').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)d.close()})});</script>
+<script>(function(){var b=document.getElementById('stickyCta'),h=document.querySelector('header.hero, .hero'),c=document.getElementById('contact');function u(){var y=window.scrollY,hb=h?h.offsetTop+h.offsetHeight:600,ct=c?c.getBoundingClientRect().top:1e9;b.classList.toggle('show',y>hb-80&&ct>window.innerHeight*.6);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 </body>
 </html>
