@@ -1106,7 +1106,10 @@ document.querySelectorAll('dialog.krv').forEach(function(d){d.addEventListener('
     Cal.ns["10min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
     // 예약 완료 전환은 cal.com 자체 메타픽셀 연동이 'BookingCompleted'(+Lead)를 발화함.
     // 기존 캠페인이 최적화하던 바로 그 이벤트라, 여기서 중복 발화하지 않는다 (이중 집계 방지).
+    // 네이버 검색광고 전환(lead)은 예약 「완료」 때만 1번 센다. 상담 버튼 클릭은 세지 않는다. 공통 스크립트·계정 번호 = /system/na-conv.js
+    Cal.ns["10min"]("on", {action:"bookingSuccessfulV2", callback:function(){ if(window.naConv){ naConv(); } }});
   </script>
+<script src="/system/na-conv.js"></script>
 <script src="/system/site-nav.js" defer></script>
 </body>
 </html>
