@@ -121,6 +121,21 @@ a{color:inherit}
 .logos{background:#fff;padding:56px 0 52px;overflow:hidden}
 .logos p{text-align:center;color:var(--text);font-size:16px;font-weight:600;margin-bottom:26px}
 .logos p b{color:var(--ink)}
+.clients-title{text-align:center;font-size:26px;font-weight:800;color:var(--ink);margin:0 24px 40px}
+.marquee-wrap{position:relative;width:100%;overflow:hidden;mask-image:linear-gradient(to right,transparent 0%,black 8%,black 92%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0%,black 8%,black 92%,transparent 100%)}
+.marquee-row{margin-bottom:30px}
+.marquee-row:last-child{margin-bottom:0}
+.marquee-track{display:flex;align-items:center;gap:38px;width:max-content}
+.marquee-row:nth-child(1) .marquee-track{animation:marquee-scroll 30s linear infinite}
+.marquee-row:nth-child(2) .marquee-track{animation:marquee-rev 34s linear infinite}
+.marquee-row:nth-child(3) .marquee-track{animation:marquee-scroll 32s linear infinite}
+.marquee-track:hover{animation-play-state:paused}
+.marquee-logo{height:36px;width:auto;object-fit:contain;opacity:.8;flex-shrink:0}
+.marquee-logo-wide{height:auto;width:115px}
+@keyframes marquee-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes marquee-rev{0%{transform:translateX(-50%)}100%{transform:translateX(0)}}
+@media(max-width:768px){.clients-title{font-size:20px;margin-bottom:28px}.marquee-logo{height:28px}.marquee-logo-wide{height:auto;width:90px}.marquee-track{gap:26px}.marquee-row{margin-bottom:22px}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none!important}}
 .mq{display:flex;width:max-content;animation:mq 50s linear infinite}
 .mq img{height:44px;width:auto;margin:0 30px;object-fit:contain;opacity:.9}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -417,25 +432,14 @@ a{color:inherit}
     <a class="btn btn-main hd-cta" href="#request" data-req="1" data-ev="biz_hero_cta">출강 요청하기</a>
   </div>
 </header>
-<section class="hero-strip">
-  <nav class="aud" aria-label="대상별 과정">
-    <a href="#t-ceo" data-ev="biz_aud_ceo"><span>대표·사장님</span>사장이 없어도 돌아가는 회사 만들기 →</a>
-    <a href="#t-lead" data-ev="biz_aud_lead"><span>팀장·리더</span>팀 일을 AI에게 넘기는 법 →</a>
-    <a href="#t-staff" data-ev="biz_aud_staff"><span>실무자·팀</span>하루 4시간 반복 업무 삭제하기 →</a>
-  </nav>
-  <div class="hero-stats">
-    <div><b>150<em>곳+</em></b><span>함께 일을 설계한 중소기업</span></div>
-    <div><b class="txt">패스트캠퍼스</b><span>클로드 AI 비서 강의 강사</span></div>
-    <div><b>100<em>회+</em></b><span>기업 출강·직원 교육 워크숍</span></div>
-  </div>
-</section>
 
 <!-- 2. 로고 띠 (메인 페이지와 같은 고객사 로고) -->
-<section class="logos" aria-label="함께한 회사">
-  <p>업무 시스템을 <b>함께 설계한 회사들</b></p>
-  <div class="mq">
-    <img src="/assets/logos-imweb-t/logo01.png" alt=""><img src="/assets/logos-imweb-t/logo02.png" alt=""><img src="/assets/logos-imweb-t/logo03.png" alt=""><img src="/assets/logos-imweb-t/logo04.png" alt=""><img src="/assets/logos-imweb-t/logo05.png" alt=""><img src="/assets/logos-imweb-t/logo06.png" alt=""><img src="/assets/logos-imweb-t/logo07.png" alt=""><img src="/assets/logos-imweb-t/logo08.png" alt=""><img src="/assets/logos-imweb-t/logo09.png" alt=""><img src="/assets/logos-imweb-t/logo10.png" alt=""><img src="/assets/logos-imweb-t/logo11.png" alt=""><img src="/assets/logos-imweb-t/logo12.png" alt=""><img src="/assets/logos-imweb-t/logo13.png" alt=""><img src="/assets/logos-imweb-t/logo14.png" alt="">
-    <img src="/assets/logos-imweb-t/logo01.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo02.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo03.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo04.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo05.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo06.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo07.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo08.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo09.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo10.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo11.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo12.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo13.png" alt="" aria-hidden="true"><img src="/assets/logos-imweb-t/logo14.png" alt="" aria-hidden="true">
+<section class="logos" aria-label="심플키와 함께한 회사들">
+  <h2 class="clients-title">심플키와 함께한 회사들</h2>
+  <div class="marquee-wrap">
+    <div class="marquee-row"><div class="marquee-track"><img class="marquee-logo" src="/assets/logos-imweb-t/logo01.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo02.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo03.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo04.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo05.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo06.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo07.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo08.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo09.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo28.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo29.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo01.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo02.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo03.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo04.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo05.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo06.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo07.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo08.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo09.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo28.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo29.png" alt="" aria-hidden="true" loading="lazy"></div></div>
+    <div class="marquee-row"><div class="marquee-track"><img class="marquee-logo" src="/assets/logos-imweb-t/logo10.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo11.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo12.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo13.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo14.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo15.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo16.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo17.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo30.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo31.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo10.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo11.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo12.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo13.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo14.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo15.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo16.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo17.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo30.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo31.png" alt="" aria-hidden="true" loading="lazy"></div></div>
+    <div class="marquee-row"><div class="marquee-track"><img class="marquee-logo" src="/assets/logos-imweb-t/logo18.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo19.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo20.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo21.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo23.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo24.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo25.png" alt="" loading="lazy"><img class="marquee-logo marquee-logo-wide" src="/assets/logos-imweb-t/logo26.png" alt="" loading="lazy"><img class="marquee-logo marquee-logo-wide" src="/assets/logos-imweb-t/logo27.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo32.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo33.png" alt="" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo18.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo19.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo20.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo21.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo23.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo24.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo25.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo marquee-logo-wide" src="/assets/logos-imweb-t/logo26.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo marquee-logo-wide" src="/assets/logos-imweb-t/logo27.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo32.png" alt="" aria-hidden="true" loading="lazy"><img class="marquee-logo" src="/assets/logos-imweb-t/logo33.png" alt="" aria-hidden="true" loading="lazy"></div></div>
   </div>
 </section>
 
@@ -465,7 +469,7 @@ a{color:inherit}
 <span id="programs"></span>
 <!-- 4-1. 교육 현장: 생각정리클래스 출강 페이지 구획 꼴 그대로(실적 한 줄 → 현장 사진 카드 슬라이드 → 버튼 두 개), 지영님 12/16 12:24 「가져온걸 본문 섹션으로 추가하고 그대로」, 레퍼런스 = 구획 재료표 tcs1 -->
 <section class="sec-a" id="field">
-  <h2 class="ha-title">150곳 넘는 회사의 일을 설계한<br><em>심플키 「AI 위임의 기술」</em></h2>
+  <h2 class="ha-title">대표가 직접 찾아가<br><em>그 자리에서 같이 넘겨 봅니다</em></h2>
   <div class="hs">
     <div class="hs-track" id="hs-track">
       <figure class="hs-card"><img src="/assets/oneday/m/lecture-me.jpg" alt="강의 현장" loading="lazy"><figcaption><span class="hs-tag">강의</span><b>AI 위임의 기술</b><span>대표가 직접 진행하는 기업 출강</span></figcaption></figure>
@@ -508,19 +512,6 @@ a{color:inherit}
   <p class="form-note"><b>오프라인 진행 (3~6시간)</b> · 시간과 구성은 협의. 사전 인터뷰로 팀별·회사별 맞춤 커리큘럼을 짜고, 사내에서 쓸 수 있는 AI에 맞춰 실습 방식을 정합니다.</p>
 </section>
 
-<!-- 7. 진행 절차 (근거: 제안서 05장, 계획 문서 퍼널) -->
-<section class="sec">
-  <span class="eyebrow-d">PROCESS</span>
-  <h2 class="sec-title">문의부터 실천까지, 이렇게 진행해요</h2>
-  <div class="steps">
-    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>출강 요청서를 남겨 주세요. 대표가 직접 검토하고 연락드려요.</p></div>
-    <div class="step"><span class="n">STEP 2</span><h3>사전 인터뷰</h3><p>회사의 AI 환경과 고민을 질문지로 확인해요.</p></div>
-    <div class="step"><span class="n">STEP 3</span><h3>맞춤 구성</h3><p>대상·인원·시간에 맞춰 커리큘럼과 실습을 짜요.</p></div>
-    <div class="step"><span class="n">STEP 4</span><h3>출강</h3><p>오프라인으로 찾아가 실제로 넘겨 보는 실습까지.</p></div>
-    <div class="step"><span class="n">STEP 5</span><h3>실천 계획</h3><p>교육 뒤 바로 쓸 실천 계획을 들고 돌아가요.</p></div>
-  </div>
-</section>
-
 <!-- 8. 강사 소개 (근거: 확정 팸플릿 강사 장 D27) -->
 <section class="sec bg-cream" id="instructor">
   <span class="eyebrow-d">INSTRUCTOR</span>
@@ -559,6 +550,19 @@ a{color:inherit}
   <div class="midcta"><p>우리 직원·회원에게도 맞을지, 상담에서 먼저 확인해 보세요.</p><a class="btn btn-main" href="#request" data-req="1" data-ev="biz_mid_review">출강 요청하기</a></div>
 </section>
 
+<!-- 7. 진행 절차 (근거: 제안서 05장, 계획 문서 퍼널) -->
+<section class="sec">
+  <span class="eyebrow-d">PROCESS</span>
+  <h2 class="sec-title">문의부터 실천까지, 이렇게 진행해요</h2>
+  <div class="steps">
+    <div class="step"><span class="n">STEP 1</span><h3>문의</h3><p>출강 요청서를 남겨 주세요. 대표가 직접 검토하고 연락드려요.</p></div>
+    <div class="step"><span class="n">STEP 2</span><h3>사전 인터뷰</h3><p>회사의 AI 환경과 고민을 질문지로 확인해요.</p></div>
+    <div class="step"><span class="n">STEP 3</span><h3>맞춤 구성</h3><p>대상·인원·시간에 맞춰 커리큘럼과 실습을 짜요.</p></div>
+    <div class="step"><span class="n">STEP 4</span><h3>출강</h3><p>오프라인으로 찾아가 실제로 넘겨 보는 실습까지.</p></div>
+    <div class="step"><span class="n">STEP 5</span><h3>실천 계획</h3><p>교육 뒤 바로 쓸 실천 계획을 들고 돌아가요.</p></div>
+  </div>
+</section>
+
 <!-- 10. 자주 묻는 질문 (근거: 계획 문서 9번 칸 · 팸플릿 하단) -->
 <section class="sec">
   <span class="eyebrow-d">FAQ</span>
@@ -577,7 +581,7 @@ a{color:inherit}
 <section class="final" id="contact">
   <div id="request"></div>
   <h2>출강 요청서</h2>
-  <p class="sub">남겨 주시면 대표가 직접 검토하고 카카오톡 채널로 연락드려요.<br>교육 안내서는 남겨 주신 메일로 보내드려요.</p>
+  <p class="sub">남겨 주시면 대표가 직접 검토하고 카카오톡으로 연락드려요.<br>교육 안내서는 남겨 주신 메일로 보내드려요.</p>
   <form class="rq" id="rq-form" novalidate>
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="rq-grid">
@@ -599,7 +603,7 @@ a{color:inherit}
   </form>
   <div class="rq-done" id="rq-done" hidden>
     <h3>요청서 잘 받았어요</h3>
-    <p>대표가 직접 검토하고 카카오톡 채널로 연락드릴게요.<br>아래 버튼으로 심플키 채널을 추가하고<br><b>「요청서 보냈어요」</b> 한 줄만 남겨 주세요.</p>
+    <p>대표가 직접 검토하고 카카오톡으로 연락드릴게요.<br>아래 버튼으로 심플키 채널을 추가하고<br><b>「요청서 보냈어요」</b> 한 줄만 남겨 주세요.</p>
     <a class="btn btn-kakao" href="https://pf.kakao.com/_NxjnPxj/chat" target="_blank" rel="noopener" data-ev="biz_channel_add"><svg class="kk" viewBox="0 0 24 24" aria-hidden="true"><path fill="#191919" d="M12 3C6.48 3 2 6.58 2 11c0 2.85 1.86 5.35 4.66 6.77-.2.74-.74 2.68-.85 3.1-.13.52.19.51.4.37.17-.11 2.67-1.81 3.75-2.55.66.1 1.34.15 2.04.15 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카톡 채널 추가하고 대화방 열기</a>
     <p class="rq-small">채널을 추가하지 않으셔도 남겨 주신 휴대폰으로 카카오 알림톡을 보내드려요.</p>
   </div>
