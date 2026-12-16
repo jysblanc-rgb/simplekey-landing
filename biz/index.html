@@ -750,14 +750,15 @@ var REQUEST_ENDPOINT='https://script.google.com/macros/s/AKfycbxlEPEPRN1NQucUku4
     (window.dataLayer=window.dataLayer||[]).push({event:'biz_request_submit'});
   }
 })();
-/* 교육 현장 사진 슬라이드: 점 표시 + 4초마다 다음 장 */
+/* 교육 현장 사진 슬라이드: 점 표시 + 1초마다 다음 장(손으로 넘기면 3초 멈춤) */
 (function(){var t=document.getElementById('hs-track');if(!t)return;var cs=t.children,ds=document.getElementById('hs-dots').children,cur=0,timer;
 function mark(){var c=t.scrollLeft+t.clientWidth/2,best=0,bd=1e9;for(var i=0;i<cs.length;i++){var m=cs[i].offsetLeft+cs[i].offsetWidth/2,d=Math.abs(m-c);if(d<bd){bd=d;best=i;}}cur=best;for(var j=0;j<ds.length;j++)ds[j].classList.toggle('on',j===best);}
 function go(i){var c=cs[i];t.scrollTo({left:c.offsetLeft-(t.clientWidth-c.offsetWidth)/2,behavior:'smooth'});}
 t.addEventListener('scroll',function(){clearTimeout(t._s);t._s=setTimeout(mark,80);});
 for(var k=0;k<ds.length;k++)(function(k){ds[k].addEventListener('click',function(){go(k);});})(k);
-t.addEventListener('pointerdown',function(){clearInterval(timer);});
-new IntersectionObserver(function(es){es.forEach(function(e){clearInterval(timer);if(e.isIntersecting)timer=setInterval(function(){go((cur+1)%cs.length);},4000);});},{threshold:.3}).observe(t);
+var vis=false;function start(){clearInterval(timer);if(vis)timer=setInterval(function(){go((cur+1)%cs.length);},1000);}
+t.addEventListener('pointerdown',function(){clearInterval(timer);clearTimeout(t._r);});t.addEventListener('pointerup',function(){clearTimeout(t._r);t._r=setTimeout(start,3000);});t.addEventListener('touchend',function(){clearTimeout(t._r);t._r=setTimeout(start,3000);},{passive:true});
+new IntersectionObserver(function(es){es.forEach(function(e){vis=e.isIntersecting;start();});},{threshold:.3}).observe(t);
 mark();})();
 /* 모바일 메뉴 열고 닫기 + 요청서 구역에서는 하단 바 숨김 */
 (function(){var tg=document.querySelector('.nav-tg'),m=document.getElementById('nav-menu');if(tg&&m){tg.addEventListener('click',function(){var o=m.classList.toggle('open');tg.setAttribute('aria-expanded',o);});m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');tg.setAttribute('aria-expanded',false);}});}
