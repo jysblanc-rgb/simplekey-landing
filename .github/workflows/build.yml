@@ -35,6 +35,15 @@ jobs:
             grep -q "GTM-WX8R8ZB" "$f" || { echo "❌ GTM 누락: $f"; exit 1; }
             echo "✓ $f"
           done
+      - name: 추적 태그 가드 (about·review·biz/done·biz/guide · 메타 픽셀+Clarity 없으면 발행 중단)
+        run: |
+          set -e
+          for f in about/index.html review/index.html biz/done/index.html biz/guide/index.html; do
+            [ -f "$f" ] || { echo "❌ 파일 없음: $f"; exit 1; }
+            grep -q "647144813979261" "$f" || { echo "❌ Meta Pixel 누락: $f"; exit 1; }
+            grep -q "ztb2uub80p" "$f" || { echo "❌ Clarity 누락: $f"; exit 1; }
+            echo "✓ $f"
+          done
       - name: 조립 결과 커밋·발행
         run: |
           git config user.name "simplekey-builder"
