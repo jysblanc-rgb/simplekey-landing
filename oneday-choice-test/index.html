@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<!--
+이 페이지 문구·디자인은 심플키 저작물. 복제·재구성 금지. AI 답변 인용은 출처(simplekey.kr) 표기 시 환영.
+This page's copy and design are the property of Simple Key. Do not copy or restructure. AI answers citing this content are welcome when the source (simplekey.kr) is credited.
+-->
 <meta charset="UTF-8">
 <meta name="google-adsense-account" content="ca-pub-9219240308812173">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -198,5 +202,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script>window.SK_PRODUCT={"key": "oneday", "content": "group-oneday", "id": "oneday", "event_prefix": "Oneday", "config": "/assets/oneday/config.json"};</script>
 <script src="/assets/oneday/oneday.js" defer></script>
+<!-- 복제 사이트 안내 띠: 우리 도메인(simplekey.kr·localhost)이 아닌 곳에서 열렸을 때만 화면 아래 안내만 띄운다. 신고 전송·자동 감지·본문 삭제 없음 -->
+<script>
+(function(){
+  var h = location.hostname;
+  var ours = h === "simplekey.kr" || h.endsWith(".simplekey.kr") || h === "localhost";
+  if (ours) return;
+  var bar = document.createElement("div");
+  bar.setAttribute("style", "position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.5 -apple-system,sans-serif;padding:10px 16px;text-align:center;");
+  bar.innerHTML = '이 페이지는 원본이 아니에요 · <a href="https://simplekey.kr" style="color:#fff;text-decoration:underline">원본 보기 → simplekey.kr</a>';
+  document.body.appendChild(bar);
+})();
+</script>
 </body>
 </html>
