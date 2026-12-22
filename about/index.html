@@ -46,12 +46,12 @@ h1{font-size:clamp(38px,5.4vw,68px);font-weight:800;line-height:1.22;letter-spac
 .board{max-width:900px;margin:48px auto 0;background:#fff;border:1px solid #e9dfd0;border-top:3px solid var(--orange);border-radius:16px;padding:14px 32px;box-shadow:0 16px 38px rgba(35,24,21,.12)}
 .row{display:grid;grid-template-columns:1.3fr 1fr 2fr .7fr;gap:16px;align-items:center;padding:19px 0;border-top:1px solid #eee4da;font-size:16px;color:var(--text)}.row.h{border:0;color:#8a7a70;font-size:14px;font-weight:700;padding:12px 0}.row b{color:var(--ink)}.row>:last-child{text-align:right}.row em{font-style:normal;font-weight:800;font-size:21px;color:var(--orange)}
 .bar{height:10px;border-radius:9px;background:#EBE3D8;overflow:hidden}.bar i{display:block;height:100%;background:var(--orange);border-radius:9px}
-.eg{text-align:center;margin-top:14px;font-size:13px;color:#8a7a70}
+.eg{text-align:center;margin-top:44px;font-size:15px;color:#6E5D48}.eg b{display:inline-block;background:rgba(232,114,0,.1);color:#B85A00;font-size:13px;padding:4px 12px;border-radius:999px;margin-right:6px}.eg+.board{margin-top:16px}
 .quote{margin-top:44px;text-align:center;font-size:clamp(19px,2.4vw,26px);font-weight:800;line-height:1.5}.attr{margin-top:10px;text-align:center;color:#8a7a70;font-weight:600;font-size:15px}
 .why{max-width:1080px;margin:54px auto 0;display:grid;gap:24px}
 .why article{background:#fff;border:1px solid #ece2d6;border-top:3px solid var(--orange);border-radius:18px;overflow:hidden;box-shadow:0 14px 34px rgba(35,24,21,.1);display:grid;grid-template-columns:.8fr 1.2fr}
 .why img{width:100%;height:100%;min-height:300px;max-height:400px;object-fit:cover;display:block}.why .in{padding:36px 38px;align-self:center}
-.top{display:flex;align-items:center;gap:16px}.bignum{font-size:44px;font-weight:900;color:var(--orange);line-height:1;letter-spacing:-1px}.why h3{font-size:clamp(19px,2vw,24px);font-weight:800;line-height:1.35}
+.top{display:flex;align-items:center;gap:16px}.bignum{font-size:44px;font-weight:900;color:var(--orange);line-height:1;letter-spacing:-1px}.nb{white-space:nowrap}.why h3{text-wrap:balance;font-size:clamp(19px,2vw,24px);font-weight:800;line-height:1.35}
 .why p{margin-top:16px;color:var(--text);font-size:16px;line-height:1.75}.why blockquote{margin-top:20px;padding-top:18px;border-top:1px solid #eee4da;font-weight:700;font-size:16px;line-height:1.6}.why cite{display:block;margin-top:4px;font-style:normal;font-weight:500;color:#8a7a70;font-size:14px}
 .tl{list-style:none;max-width:1080px;margin:64px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
 .tl li{position:relative;padding-top:42px}.tl li::before{content:"";position:absolute;left:0;right:-20px;top:9px;height:3px;background:#EBE3D8}.tl li:last-child::before{right:0}.tl li::after{content:"";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#fff;border:4px solid var(--orange)}.tl .now::after{background:var(--orange);box-shadow:0 0 0 7px rgba(232,114,0,.18)}
@@ -61,6 +61,7 @@ h1{font-size:clamp(38px,5.4vw,68px);font-weight:800;line-height:1.22;letter-spac
 .btn{display:inline-block;margin-top:40px;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:18px 38px;border-radius:999px;box-shadow:0 14px 34px rgba(232,114,0,.35)}.btn:hover{background:#cf6500}
 a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .foot{background:#1a120f;color:#fff;padding:54px 24px}.fin{max-width:1080px;margin:0 auto}.foot .logo{font-size:18px;font-weight:800}.foot p{margin-top:16px;color:rgba(255,255,255,.6);font-size:12.5px;line-height:1.9}
+.foot .fl a{color:#e7ded7;text-decoration:none;font-weight:700}
 @media(max-width:768px){.sec{padding:64px 20px}.hin{grid-template-columns:1fr;gap:0;min-height:0;text-align:center}.htx{padding:56px 0 28px}.hin img{height:400px}.who{margin-top:20px}
 .wide{aspect-ratio:4/3;margin-top:40px}.board{padding:8px 18px}.row{grid-template-columns:1.2fr .9fr 1.2fr .8fr;gap:10px;font-size:14px}.row em{font-size:17px}
 .why article{grid-template-columns:1fr}.why img{min-height:0;height:210px}.why .in{padding:26px 22px}.bignum{font-size:36px}
@@ -115,7 +116,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <img src="/assets/about/founder.webp" alt="팔짱을 낀 심플키 서지영 대표"></div></section>
 
 <section class="sec cream"><span class="eyebrow-d">STORY</span>
-<h2 class="sec-title">대표님들의 시간 관리를 돕던 저에게,<br>정작 <span class="o">제 시간은 없었습니다</span></h2>
+<h2 class="sec-title">대표님들의 <span class="nb">시간 관리를</span> <span class="nb">돕던 저에게,</span><br>정작 <span class="o">제 시간은 없었습니다</span></h2>
 <div class="story">
 <p>2022년, 혼자 시간관리 컨설팅을 시작했습니다. 상담부터 컨설팅, 운영까지 모두 직접 했습니다. 회사를 키우고 싶은 마음에 일을 계속 늘렸고, 결국 주 7일을 일했습니다. 그러던 어느 날 몸이 아파 고객과의 미팅을 미뤄야 했습니다. 그때 처음으로 제가 멈추면 회사도 멈춘다는 사실을 알았습니다.</p>
 <p>그 무렵 매장 수십 개를 운영하는 대표님을 만났습니다. 대표님이 매장에 나가지 않아도 직원들은 목표를 보며 스스로 움직이고 있었습니다. 일하는 방식이 이미 시스템으로 만들어져 있었기 때문입니다.</p>
@@ -129,12 +130,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <h2 class="sec-title">보여야 맡길 수 있고,<br><span class="hl-box">측정해야</span> 나아집니다</h2>
 <div class="lead2"><p>많은 회사의 일이 대표님 머릿속에만 있습니다. 그래서 누가 무엇을 하는지, 어디에서 막혔는지 매번 물어봐야 합니다.</p>
 <p>심플키는 그 일을 모두 꺼내 한눈에 보이게 만듭니다. 목표와 담당자, 진행 상황과 결과가 한곳에서 보입니다. 결과를 숫자로 재면 무엇부터 바꿔야 할지도 분명해집니다. 그러면 대표님은 확인 대신 결정에 집중할 수 있습니다.</p></div>
+<p class="eg"><b>예시</b> 이해를 돕기 위한 예시 화면입니다.</p>
 <div class="board" role="img" aria-label="목표, 담당자, 진행 상황, 결과가 한 줄로 보이는 예시 화면">
 <div class="row h"><span>목표</span><span>담당자</span><span>진행 상황</span><span>결과</span></div>
 <div class="row"><b>신규 상담</b><span>마케팅</span><span class="bar"><i style="width:80%"></i></span><em>80%</em></div>
 <div class="row"><b>고객 답변</b><span>AI</span><span class="bar"><i style="width:95%"></i></span><em>95%</em></div>
 <div class="row"><b>신입 교육</b><span>운영</span><span class="bar"><i style="width:40%"></i></span><em>40%</em></div></div>
-<p class="eg">이해를 돕기 위한 예시 화면입니다.</p>
 <div class="lead2"><p>툴은 언제든 바뀝니다. 하지만 일을 꺼내 기준을 세우고, 결과를 보며 더 낫게 만드는 힘은 남습니다.<br><b>심플키는 그 힘을 시스템 사고라고 부릅니다.</b></p></div>
 <p class="quote">“진짜 핵심은 ‘툴이 아니라 시스템’이라는 걸 느꼈어요.”</p><p class="attr">웰니스엠에스 정재훈 대표님</p></section>
 
@@ -151,7 +152,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 </div></section>
 
 <section class="sec"><span class="eyebrow-d">HISTORY</span>
-<h2 class="sec-title">방법은 달라졌지만, 목적은 언제나<br>대표님이 <span class="o">목표를 이루도록 돕는 것</span>이었습니다</h2>
+<h2 class="sec-title">방법은 달라졌지만, 목적은 언제나<br>대표님이 <span class="o">목표를 이루도록</span> <span class="nb"><span class="o">돕는 것</span>이었습니다</span></h2>
 <ol class="tl"><li><span class="y">창업 전</span><h3>체계 없는 회사를 직접 바꾸다</h3><p>다니던 회사에서 다섯 시간 걸리던 회의를 한 시간 안으로 줄였습니다.</p></li>
 <li><span class="y">2022</span><h3>대표의 시간</h3><p>1:1 목표·시간관리 컨설팅으로 심플키를 시작했습니다.</p></li>
 <li><span class="y">2023</span><h3>회사의 시스템</h3><p>시간관리만으로는 부족하다고 판단해, 컨설팅 범위를 회사의 일하는 방식 전체로 넓혔습니다.</p></li>
@@ -163,6 +164,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 <a class="btn" href="/#booking">10분 무료 상담 신청하기 →</a></section>
 
 <footer class="foot"><div class="fin"><div class="logo">SIMPLE KEY<span class="o">.</span></div>
+<p class="fl"><a href="/about/">회사 소개</a> · <a href="/review/">고객 후기·사례</a> · <a href="/biz/">기업·기관 교육</a></p>
 <p>대표이사 서지영 · 문의 contact@simplekey.kr<br>사업자등록번호 772-24-01890 · 통신판매업 신고 2024-서울강남-06693<br>서울특별시 송파구 오금로 111, 801-B10호(방이동, 세기빌딩)</p>
 <p>Copyright © 2026 심플키 · AI 업무 시스템 컨설팅. All rights reserved.</p></div></footer>
 
