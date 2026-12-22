@@ -3753,5 +3753,12 @@ fetch("/assets/oneday/config.json?t="+Date.now(),{cache:"no-store"}).then(functi
   document.body.appendChild(bar);
 })();
 </script>
+<script src="/system/na-conv.js"></script>
+<script>
+/* 클래스 결제는 래피드(외부)에서 일어나 광고 꼬리표가 안 돌아온다. 그래서 결제 페이지로 넘어가는 순간을 네이버에 「구매 진입」 전환으로 알린다(키워드별 보고서에서 클릭→결제 진입을 본다). 개인정보는 보내지 않는다. (세스 2026-12-22) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="latpeed.com"]');if(!a||!window.naConv)return;
+  try{if(/naver/i.test(new URLSearchParams(location.search).get('utm_source')||'')){naConv('purchase');}}catch(x){}
+},true);
+</script>
 </body>
 </html>
